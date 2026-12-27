@@ -1,0 +1,1196 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>가설흙막이 구조계산서 · MANMIN Ver-6.1</title>
+<meta name="description" content="굴착깊이 · 지층 · 엄지말뚝 · 흙막이 판 · 버팀보 · 지반앵커로 KDS 21 30 00 기준 토압 · 근입 · 부재 · 히빙 · 보일링을 검토하고 A4 구조계산서를 출력 | ARCHITECT KIM MANMIN">
+
+<link rel="canonical" href="https://manminkim-eng.github.io/Temporary-Earth-Retaining/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MANMIN ENGINEERING">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="가설흙막이 구조계산서 · MANMIN Ver-6.1">
+<meta property="og:description" content="굴착깊이 · 지층 · 엄지말뚝 · 흙막이 판 · 버팀보 · 지반앵커로 KDS 21 30 00 기준 토압 · 근입 · 부재 · 히빙 · 보일링을 검토하고 A4 구조계산서를 출력 | ARCHITECT KIM MANMIN">
+<meta property="og:url" content="https://manminkim-eng.github.io/Temporary-Earth-Retaining/">
+<meta property="og:image" content="https://manminkim-eng.github.io/Temporary-Earth-Retaining/og-card.jpg">
+<meta property="og:image:secure_url" content="https://manminkim-eng.github.io/Temporary-Earth-Retaining/og-card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="가설흙막이 구조계산서 · MANMIN Ver-6.1">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="가설흙막이 구조계산서 · MANMIN Ver-6.1">
+<meta name="twitter:description" content="굴착깊이 · 지층 · 엄지말뚝 · 흙막이 판 · 버팀보 · 지반앵커로 KDS 21 30 00 기준 토압 · 근입 · 부재 · 히빙 · 보일링을 검토하고 A4 구조계산서를 출력 | ARCHITECT KIM MANMIN">
+<meta name="twitter:image" content="https://manminkim-eng.github.io/Temporary-Earth-Retaining/og-card.jpg">
+
+<link rel="manifest" href="manifest.json"/>
+<meta name="theme-color" content="#0f766e"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+<meta name="apple-mobile-web-app-title" content="흙막이"/>
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png"/>
+<link rel="apple-touch-icon" sizes="152x152" href="icons/icon-152x152.png"/>
+<link rel="apple-touch-icon" sizes="192x192" href="icons/icon-192x192.png"/>
+<link rel="icon" type="image/x-icon" href="./favicon.ico"/>
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png"/>
+<link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16.png"/>
+<meta name="msapplication-TileColor" content="#0f766e"/>
+<meta name="msapplication-TileImage" content="icons/icon-144x144.png"/>
+
+<link rel="stylesheet" href="./assets/fonts/manmin-fonts.css"/>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="./assets/fonts/mm-font.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" integrity="sha384-ZZ1pncU3bQe8y31yfZdMFdSpttDoPmOZg2wguVK9almUodir1PghgT0eY7Mrty8H" crossorigin="anonymous"></script>
+<style>:root{--d:#2dd4bf;--d-deep:#0f766e;--d-lt:#99f6e4;--d-tint:#ccfbf1;--d-rgb:216,172,80;--fs-badge:11px;--fs-cap:11.5px;--fs-sm:12.5px;--fs-desc:13px;--fs-body:14px;--fs-sec:16px;--fs-card:17px;--fs-stat:20px;}
+
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body,button,input,select,textarea,table,th,td,div,span,p,h1,h2,h3,h4,h5,h6,li,label,strong,em,small
+  {font-family:'Pretendard','Apple SD Gothic Neo','Noto Sans KR Local','Malgun Gothic',sans-serif;}
+body{background:#f4f6f9;color:#1a2744;min-height:100vh;}
+
+.hdr-shell{background:linear-gradient(135deg,#042f2e 0%,#0f766e 50%,#115e59 100%);
+  box-shadow:0 2px 20px rgba(15,118,110,.35);}
+.app-header{background:transparent;color:#fff;}
+.header-inner{max-width:1300px;margin:0 auto;padding:20px 24px 16px;
+  display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+.brand-logo{display:flex;align-items:flex-start;min-width:0;}
+.brand-texts{min-width:0;}
+.hdr-eyebrow{font-size:11px;font-weight:600;opacity:.7;color:#fff;letter-spacing:.15em;line-height:16px;
+  text-transform:uppercase;margin-bottom:6px;}
+.hdr-h1{font-size:26px;font-weight:900;color:#fff;letter-spacing:.04em;line-height:1.2;}
+.hdr-sub{font-size:11px;margin-top:8px;color:#fff;opacity:.85;letter-spacing:.02em;line-height:17px;}
+.hdr-manmin{font-family:'Orbitron',sans-serif!important;font-weight:900;font-size:12px;
+  color:#99f6e4;letter-spacing:.08em;text-shadow:0 0 8px rgba(134,239,172,.6);
+  white-space:nowrap;display:inline-block;line-height:17px;vertical-align:top;}
+.hdr-right-wrap{display:flex;flex-direction:column;align-items:flex-end;gap:6px;
+  padding-bottom:2px;flex-shrink:0;}
+.hdr-right{text-align:right;opacity:.75;color:#fff;font-size:11px;line-height:16px;}   
+.hdr-right strong{font-size:13px;font-weight:700;line-height:19px;}
+.hdr-right em{font-size:11px;color:#99f6e4;font-style:normal;display:block;margin-top:4px;line-height:15px;}
+@media(max-width:768px){ .hdr-right{display:none;} .hdr-right-wrap{gap:0;} }
+@media(max-width:640px){
+  .hdr-h1{font-size:18px;}
+  
+  .header-inner{padding:20px 14px 16px;row-gap:0;}
+  .hdr-right-wrap{padding-bottom:0;}
+  .tab-bar-inner{padding:4px 14px 0;}
+}
+
+.tab-bar{background:transparent;overflow-x:auto;scrollbar-width:none;}   
+.tab-bar::-webkit-scrollbar{display:none;}
+.tab-bar-inner{max-width:1300px;margin:0 auto;padding:4px 24px 0;display:flex;}
+.tb.tb-manual{margin-left:auto;text-decoration:none;white-space:nowrap;}   
+.tb{background:none;border:none;cursor:pointer;color:rgba(255,255,255,.75);font-family:inherit;
+  padding:11px 16px;font-size:13px;font-weight:700;letter-spacing:.02em;line-height:19px;
+  border-bottom:3px solid transparent;   
+  transition:all .15s;display:flex;align-items:center;gap:5px;
+  white-space:nowrap;flex-shrink:0;-webkit-tap-highlight-color:transparent;}
+.tb:hover{color:#fff;background:rgba(255,255,255,.09);}
+.tb.active{color:#fff;background:#0f766e;border-bottom-color:#99f6e4;}
+
+.sum-bar-wrap{background:#0f172a;padding:10px 0;}
+.sum-bar{max-width:1300px;margin:0 auto;padding:0 24px;display:flex;flex-wrap:wrap;gap:14px;}
+.sum-item{font-size:12px;color:#94a3b8;line-height:18px;}
+.sum-item b{font-family:'JetBrains Mono','Pretendard Variable',Pretendard,'Noto Sans KR',monospace;font-weight:700;color:#99f6e4;}
+@media(max-width:640px){.sum-bar{padding:0 14px;}.sum-item{font-size:11px;}}
+
+.pwa-install-banner{
+  background:linear-gradient(135deg,#134e4a 0%,#0f766e 60%,#0e5bc0 100%) !important;
+  border:2px solid rgba(147,197,253,.35) !important;
+  border-radius:20px !important;
+  padding:16px 18px !important;
+  bottom:14px !important;left:14px !important;right:14px !important;
+  box-shadow:0 8px 40px rgba(15,118,110,.5) !important;
+  gap:13px !important;
+  animation:dem-banner-up .4s cubic-bezier(.22,.61,.36,1) !important;
+}
+@keyframes dem-banner-up{from{transform:translateY(120%);opacity:0}to{transform:translateY(0);opacity:1}}
+.pwa-install-banner img{
+  width:52px !important;height:52px !important;
+  border-radius:13px !important;
+  box-shadow:0 3px 14px rgba(15,118,110,.4) !important;
+  object-fit:cover;
+}
+.pwa-banner-title{font-size:14px !important;font-weight:800 !important;color:#fff !important;}
+.pwa-banner-desc{font-size:11px !important;color:#99f6e4 !important;margin-top:3px !important;font-weight:600 !important;}
+.pwa-btn-install{
+  background:linear-gradient(135deg,#f97316,#ea580c) !important;
+  color:#fff !important;
+  font-size:12px !important;font-weight:800 !important;
+  padding:10px 18px !important;border-radius:10px !important;
+  box-shadow:0 2px 10px rgba(249,115,22,.4) !important;
+  cursor:pointer;font-family:inherit;border:none;
+  transition:all .2s !important;white-space:nowrap;
+}
+.pwa-btn-install:hover{transform:translateY(-1px) !important;}
+.pwa-btn-dismiss{
+  color:rgba(255,255,255,.75) !important;
+  font-size:12px !important;font-weight:700 !important;
+  padding:10px 13px !important;border:1px solid rgba(147,197,253,.25) !important;
+  border-radius:10px !important;background:rgba(255,255,255,.1) !important;
+  cursor:pointer;font-family:inherit;
+  transition:all .15s !important;white-space:nowrap;
+}
+.pwa-btn-dismiss:hover{color:#f0fdfa !important;}
+
+#ios-modal-dem{
+  position:fixed;bottom:0;left:0;right:0;z-index:10000;
+  background:linear-gradient(135deg,#134e4a,#0f766e);
+  border-top:2px solid rgba(147,197,253,.5);
+  border-radius:20px 20px 0 0;
+  padding:22px 20px calc(18px + env(safe-area-inset-bottom,0px));
+  display:none;
+  box-shadow:0 -8px 40px rgba(15,118,110,.55);
+  animation:dem-ios-up .35s cubic-bezier(.22,.61,.36,1);
+}
+#ios-modal-dem.show{display:block;}
+@keyframes dem-ios-up{from{transform:translateY(110%);opacity:0}to{transform:translateY(0);opacity:1}}
+.dm-hdr{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;}
+.dm-title{font-size:15px;font-weight:800;color:#fff;}
+.dm-cls{background:rgba(255,255,255,.12);border:none;color:#fff;
+  width:28px;height:28px;border-radius:50%;font-size:13px;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;}
+.dm-step{display:flex;align-items:flex-start;gap:12px;
+  background:rgba(255,255,255,.07);border-radius:10px;padding:12px;margin-bottom:8px;}
+.dm-num{min-width:26px;height:26px;border-radius:50%;
+  background:rgba(249,115,22,.35);border:1px solid rgba(249,115,22,.6);
+  color:#fed7aa;font-size:11px;font-weight:800;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.dm-txt{font-size:13px;color:#99f6e4;line-height:1.5;}
+.dm-txt strong{color:#fff;}
+.dm-foot{text-align:center;font-size:11px;color:#99f6e4;margin-top:12px;}
+
+@media(max-width:480px){
+  .pwa-install-banner{bottom:10px !important;left:10px !important;right:10px !important;padding:13px 14px !important;}
+  .pwa-install-banner img{width:42px !important;height:42px !important;}
+}
+@media(max-width:420px){.pwa-banner-desc{display:none;}}
+
+.main-wrap{max-width:1100px;margin:0 auto;padding:20px 16px 90px;}
+.tab-panel{display:none;animation:fadeUp .25s ease both;}
+.tab-panel.active{display:block;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+
+.law-strip{background:#f0fdfa;border:1px solid #99f6e4;border-radius:8px;padding:10px 13px;margin-bottom:18px;display:flex;align-items:flex-start;gap:9px;}
+.law-strip svg{width:14px;height:14px;stroke:#1d4ed8;fill:none;stroke-width:2;flex-shrink:0;margin-top:2px;}
+.law-strip-text{font-size:11px;color:#1e40af;font-weight:600;line-height:1.7;}
+.law-strip-text strong{color:#1d4ed8;}
+
+.total-banner{background:linear-gradient(135deg,#0f766e 0%,#115e59 100%);border-radius:14px;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;box-shadow:0 4px 20px rgba(15,118,110,.2);gap:12px;flex-wrap:wrap;}
+.total-banner-label{font-size:11px;font-weight:700;color:rgba(255,255,255,.65);letter-spacing:.06em;text-transform:uppercase;}
+.total-banner-desc{font-size:11px;color:rgba(255,255,255,.45);margin-top:3px;}
+.total-banner-amount{font-size:26px;font-weight:900;color:#fff;letter-spacing:-.02em;}
+.total-banner-sub{font-size:11px;color:rgba(255,255,255,.5);margin-top:3px;}
+.total-banner-right{text-align:right;}
+
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.col-stack{display:flex;flex-direction:column;gap:16px;}
+.three-col{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.flex-row{display:flex;align-items:center;gap:8px;}
+.unit-label{font-size:11px;color:#94a3b8;font-weight:700;white-space:nowrap;}
+.mb16{margin-bottom:16px;}
+
+.card{background:#fff;border:1px solid #e4e9f0;border-radius:12px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,.05);}
+.card-header{display:flex;align-items:center;gap:10px;padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid #eef1f6;flex-wrap:wrap;}
+.card-icon{width:30px;height:30px;border-radius:8px;background:#eaf0fb;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.card-icon svg{width:14px;height:14px;stroke:#0f766e;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+.card-title{font-size:13px;font-weight:800;color:#1a2744;}
+.card-badge{margin-left:auto;font-size:11px;font-weight:700;padding:3px 8px;border-radius:20px;background:#fff3ed;color:#c2410c;border:1px solid #fed7aa;white-space:nowrap;}
+
+.field-label{font-size:11px;font-weight:700;color:#6b7a99;letter-spacing:.07em;text-transform:uppercase;margin-bottom:5px;}
+.fire-input{width:100%;padding:9px 12px;background:#f8fafd;border:1.5px solid #dde3ed;border-radius:8px;color:#1a2744;font-size:13px;font-weight:600;font-family:inherit;outline:none;transition:border-color .18s,box-shadow .18s;}
+.fire-input:focus{border-color:#0f766e;box-shadow:0 0 0 3px rgba(15,118,110,.12);background:#fff;}
+.fire-input:disabled{opacity:.35;cursor:not-allowed;background:#f1f4f9;}
+.fire-input.red-border{border-color:#fca5a5;}
+.fire-input.red-border:focus{border-color:#e63312;box-shadow:0 0 0 3px rgba(230,51,18,.12);}
+.date-input{width:100%;padding:8px 12px;background:#eef4ff;border:1.5px solid #c0d4f5;border-radius:8px;color:#0f766e;font-size:13px;font-weight:700;font-family:inherit;outline:none;cursor:pointer;transition:border-color .18s;}
+.date-input:focus{border-color:#0f766e;box-shadow:0 0 0 3px rgba(15,118,110,.12);background:#fff;}
+.date-input::-webkit-calendar-picker-indicator{opacity:.5;cursor:pointer;filter:invert(20%) sepia(80%) saturate(600%) hue-rotate(200deg);}
+.fire-select{width:100%;padding:9px 28px 9px 11px;background:#f8fafd;border:1.5px solid #dde3ed;border-radius:8px;color:#1a2744;font-size:12px;font-weight:700;font-family:inherit;outline:none;cursor:pointer;transition:border-color .18s;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%230c4da2' stroke-width='2.5'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;}
+.fire-select:focus{border-color:#0f766e;box-shadow:0 0 0 3px rgba(15,118,110,.12);background-color:#fff;}
+
+.worker-slot{border:1.5px solid #e4e9f0;border-radius:10px;padding:13px;margin-bottom:10px;background:#fafbfd;}
+.worker-slot.primary{border-left:3px solid #0f766e;}
+.worker-slot.secondary{border-left:3px solid #94a3b8;}
+.worker-tag{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px;display:flex;align-items:center;gap:7px;flex-wrap:wrap;}
+.tag-pill{padding:2px 8px;border-radius:20px;font-size:11px;font-weight:700;}
+.tag-blue{background:#ccfbf1;color:#1d4ed8;}
+.tag-gray{background:#f1f5f9;color:#64748b;}
+.mini-calc{margin-top:8px;padding:6px 10px;border-radius:6px;background:#f0fdfa;font-size:11px;color:#1d4ed8;font-weight:600;word-break:break-all;}
+
+.nego-box{background:#fff8f5;border:1.5px solid #fdba74;border-radius:10px;padding:13px;margin-top:12px;}
+.nego-label{font-size:11px;font-weight:700;color:#ea580c;letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;gap:6px;margin-bottom:8px;}
+.nego-label svg{width:11px;height:11px;stroke:#ea580c;fill:none;stroke-width:2;flex-shrink:0;}
+.nego-note{font-size:11px;color:#fb923c;margin-top:6px;}
+
+.rate-slot{background:#f8fafd;border:1.5px solid #dde3ed;border-radius:10px;padding:13px;}
+.rate-slot-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:4px;}
+.rate-slot-label{font-size:11px;font-weight:800;color:#6b7a99;letter-spacing:.07em;text-transform:uppercase;}
+.rate-slot-value{font-size:17px;font-weight:900;color:#0f766e;}
+.rate-slot-value.red{color:#e63312;}
+.rate-range-badge{font-size:11px;font-weight:700;padding:2px 7px;border-radius:20px;background:#fff3ed;color:#c2410c;border:1px solid #fed7aa;margin-bottom:8px;display:inline-block;}
+.rate-slider{width:100%;height:4px;border-radius:2px;outline:none;cursor:pointer;margin:8px 0 4px;-webkit-appearance:none;appearance:none;}
+.rate-slider::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:18px;height:18px;border-radius:50%;background:#0f766e;border:2px solid #fff;box-shadow:0 1px 6px rgba(15,118,110,.35);cursor:pointer;}
+.rate-slider.red-thumb::-webkit-slider-thumb{background:#e63312;}
+.rate-slider::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#0f766e;border:2px solid #fff;cursor:pointer;}
+.rate-minmax{display:flex;justify-content:space-between;font-size:11px;color:#94a3b8;font-weight:600;}
+.rate-sub{font-size:11px;color:#64748b;margin-top:5px;word-break:break-all;}
+.rate-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.vat-toggle{display:flex;align-items:center;gap:10px;padding:11px 13px;background:#f8fafd;border:1.5px solid #dde3ed;border-radius:8px;cursor:pointer;margin-top:12px;transition:border-color .18s;}
+.vat-toggle:hover{border-color:#15803d;}
+.vat-toggle input[type=checkbox]{accent-color:#15803d;width:16px;height:16px;cursor:pointer;flex-shrink:0;}
+.vat-toggle label{font-size:7px;font-weight:800;color:#1a2744;cursor:pointer;font-family:inherit;letter-spacing:.02em;}
+
+.a4-export-bar{background:#fff;border:1px solid #ccfbf1;border-radius:10px;padding:10px 14px;margin-bottom:12px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+.bar-lbl{font-size:11px;font-weight:700;color:#134e4a;}
+
+.btn-export,.mm-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:9px 16px;border-radius:9px;font-size:12px;font-weight:800;cursor:pointer;
+  border:none;font-family:inherit;white-space:nowrap;line-height:1.2;min-height:38px;
+  transition:background .15s,box-shadow .15s,transform .1s;}
+.mm-btn-print{background:#0f766e;color:#fff;}
+.mm-btn-jpg{background:#7e22ce;color:#fff;}
+
+@media(max-width:480px){ .a4-export-bar{flex-direction:column;align-items:stretch;}
+  .a4-export-bar .btn-export,.a4-export-bar .mm-btn{width:100%;} }
+.a4-wrap{background:#64748b;padding:20px 20px 32px;min-height:300px;display:flex;justify-content:center;align-items:flex-start;border-radius:10px;overflow:hidden;}
+@media(max-width:640px){.a4-wrap{padding:8px 8px 24px;}}
+.a4-scale-wrap{display:block;transform-origin:top center;flex-shrink:0;}
+
+.a4-page{background:#fff;width:794px;height:1123px;min-height:1123px;margin:0;padding:53px 45px 83px 53px;box-shadow:0 8px 40px rgba(0,0,0,.28);font-size:11px;color:#1a1a1a;display:flex;flex-direction:column;position:relative;overflow:hidden;
+  font-family:'Noto Sans KR Local','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif;}
+.a4-page .mono,.a4-page code{font-family:'JetBrains Mono','Noto Sans KR Local',monospace;}
+
+#mm-save-ov{display:none;position:fixed;inset:0;z-index:9999;background:rgba(12,26,46,.82);
+  align-items:center;justify-content:center;padding:18px;}
+#mm-save-ov.show{display:flex;}
+.mm-sheet{background:#fff;border:1px solid #ccfbf1;border-radius:14px;width:100%;max-width:720px;
+  max-height:88vh;display:flex;flex-direction:column;box-shadow:0 24px 70px rgba(0,0,0,.45);}
+.mm-sheet-head{display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:14px 18px;border-bottom:1px solid #e2e8f0;}
+.mm-sheet-title{font-family:'Orbitron',sans-serif;font-size:11px;font-weight:900;
+  letter-spacing:.12em;color:#0f766e;text-transform:uppercase;}
+.mm-sheet-note{font-size:11px;color:#64748b;margin-top:4px;}
+.mm-sheet-body{padding:16px 18px;overflow-y:auto;display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;}
+.mm-shot{background:#f8fafc;border:1px solid #e2e8f0;border-radius:9px;padding:9px;
+  display:flex;flex-direction:column;gap:8px;}
+.mm-shot img{width:100%;height:auto;border-radius:4px;background:#fff;display:block;
+  border:1px solid #e2e8f0;}
+.mm-shot-btn{display:flex;align-items:center;justify-content:center;gap:5px;padding:7px 10px;
+  border-radius:7px;border:1px solid #c4b5fd;background:none;color:#7e22ce;
+  font-family:inherit;font-size:11.5px;font-weight:700;cursor:pointer;transition:background .15s;}
+.mm-shot-btn:hover{background:#f5f3ff;}
+.mm-sheet-foot{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;
+  padding:13px 18px;border-top:1px solid #e2e8f0;}
+.mm-btn-close{background:#e2e8f0;color:#334155;}
+.mm-sheet-head > div:first-child{flex:1 1 auto;min-width:0;}
+.mm-sheet-head .btn-export{flex:0 0 auto;}
+@media(max-width:480px){
+  .mm-sheet-body{grid-template-columns:1fr;padding:12px;}
+  .mm-sheet-body.multi{grid-template-columns:repeat(2,1fr);}
+  .mm-sheet-foot{justify-content:stretch;} .mm-sheet-foot .btn-export{flex:1;}
+  .mm-sheet-head{padding:12px 14px;gap:8px;}
+  .mm-sheet-title{font-size:11px;}
+  .mm-sheet-note{font-size:11px;line-height:1.45;}
+  .mm-sheet-head .btn-export{padding:6px 9px!important;min-height:28px!important;
+    font-size:11px!important;align-self:flex-start;}
+  .mm-shot{padding:7px;} .mm-shot-btn{padding:6px;font-size:11px;}
+  .mm-shot img{max-height:46vh;object-fit:contain;}
+}
+
+.toast{position:fixed;bottom:100px;left:50%;transform:translateX(-50%) translateY(14px);background:#0c1a2e;color:#fff;padding:8px 16px;border-radius:16px;font-size:12px;font-weight:700;opacity:0;transition:all .25s;z-index:9500;pointer-events:none;white-space:nowrap;}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+.a4-top-bar{height:6px;background:#0f766e;border-radius:2px;margin-bottom:16px;flex-shrink:0;}
+.a4-title{text-align:center;margin-bottom:14px;flex-shrink:0;}
+.a4-title h2{font-size:22px;font-weight:900;color:#0f766e;letter-spacing:-.01em;}
+.a4-tbl{width:100%;border-collapse:collapse;table-layout:fixed;flex-shrink:0;}
+.a4-tbl th,.a4-tbl td{border:1px solid #3a4a5e;height:34px;padding:4px 10px;vertical-align:middle;font-size:12px;overflow-wrap:anywhere;word-break:keep-all;line-height:1.35;}  
+.a4-tbl thead tr{background:#0f766e;color:#fff;}
+.a4-tbl thead th{font-size:12px;font-weight:700;text-align:center;height:36px;}
+.a4-info-tbl{margin-bottom:12px;}
+.a4-th{background:#ccfbf1;font-weight:700;text-align:center;color:#0f766e;font-size:11.5px;}
+.a4-td{font-weight:600;font-size:12px;}
+.a4-td-c{text-align:center;font-size:12px;}
+.a4-calc-tbl{margin-bottom:12px;}
+.a4-item{background:#f5f7fa;font-weight:700;text-align:left;padding-left:14px;font-size:12px;}
+.a4-desc{text-align:right;font-size:10.5px;color:#5a6a80;font-style:italic;}
+.a4-amt{text-align:right;font-weight:700;font-size:12px;}
+.a4-row-sub{background:#ccfbf1;}
+.a4-row-sub td{color:#0f766e;font-weight:800;font-size:12px;}
+.a4-row-nego td{color:#dc2626;}
+.a4-row-vat td{color:#1d4ed8;}
+.a4-tfoot-row{background:#0f766e;}
+.a4-tfoot-row td{color:#fff;font-weight:800;font-size:14px;height:46px;letter-spacing:.08em;text-align:center;}
+.a4-tfoot-row .a4-amt{font-size:18px;font-weight:900;}
+.a4-sign{margin-top:auto;padding-top:10px;flex-shrink:0;}
+.a4-sign-submit{font-size:12px;color:#334155;margin-bottom:6px;text-align:right;}
+.a4-sign-date{font-size:15px;font-weight:800;letter-spacing:.16em;color:#0f766e;margin-bottom:8px;text-align:right;}
+.a4-sign-legal{border-top:1.5px solid #dde3ed;padding-top:6px;margin-bottom:8px;}
+.a4-sign-legal p{font-size:8.5px;color:#94a3b8;line-height:1.7;}
+.a4-sign-legal .lbl{font-size:9.5px;font-weight:700;color:#64748b;margin-bottom:3px;}
+.a4-sign-supervisor{display:flex;justify-content:flex-end;align-items:center;gap:14px;}
+.a4-sign-supervisor .name{font-size:15px;font-weight:800;letter-spacing:.08em;color:#1a2744;}
+.a4-sign-supervisor .hint{font-size:14px;color:#1a2744;font-weight:700;}
+.a4-footer{flex-shrink:0;margin-top:10px;}
+.a4-bot-bar{height:6px;background:#0f766e;border-radius:2px;}
+.a4-footer-ver{text-align:right;font-size:7.5px;font-weight:700;color:#94a3b8;letter-spacing:.12em;margin-top:3px;}
+
+@media print{
+  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;}
+  html,body{background:#fff!important;margin:0;padding:0;}
+  .hdr-shell,.app-header,.tab-bar,.sum-bar-wrap,.main-wrap .tab-panel:not(#tab-result),.a4-export-bar,
+  .fml-overlay,#fab-group,.toast,.pwa-install-banner,#ios-modal-dem,#mm-save-ov,.no-print{display:none!important;}
+  #tab-result{display:block!important;}
+  
+  .main-wrap{padding:0!important;margin:0!important;max-width:none!important;}
+  .a4-wrap{background:#fff!important;padding:0!important;min-height:unset!important;border-radius:0!important;display:block!important;}
+  .a4-scale-wrap{transform:none!important;margin:0!important;height:auto!important;width:auto!important;max-width:none!important;}
+  
+  
+  .a4-page{width:100%!important;max-width:100%!important;height:261mm!important;min-height:unset!important;box-shadow:none!important;border:none!important;
+    padding:0!important;margin:0!important;overflow:visible!important;}
+  .a4-tbl{break-inside:avoid;page-break-inside:avoid;}
+  @page{size:A4 portrait;margin:14mm 12mm 22mm 14mm;}
+}
+
+.ref-block{border:1px solid #e4e9f0;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.04);margin-bottom:16px;}
+.ref-block-header{background:#0f766e;padding:9px 15px;font-size:11px;font-weight:800;color:#fff;letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;gap:8px;}
+.ref-block-header svg{width:13px;height:13px;stroke:#fff;fill:none;stroke-width:2;}
+.ref-block-body{padding:13px 15px;}
+.ref-item{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #f1f4f9;font-size:12px;gap:8px;}
+.ref-item:last-child{border-bottom:none;}
+.ref-item-label{color:#64748b;font-weight:600;}
+.ref-item-value{color:#0f766e;font-weight:700;text-align:right;}
+.warn-box{background:#fff8f5;border:1px solid #fdba74;border-radius:8px;padding:10px 12px;display:flex;gap:8px;align-items:flex-start;margin-top:8px;}
+.warn-box svg{width:13px;height:13px;stroke:#ea580c;fill:none;stroke-width:2;flex-shrink:0;margin-top:2px;}
+.good-box{background:#f0fdf4;border:1px solid #86efac;border-left:3px solid #16a34a;border-radius:0 8px 8px 0;padding:12px 14px;margin-top:8px;}
+.bad-box{background:#fff8f5;border:1px solid #fdba74;border-left:3px solid #ea580c;border-radius:0 8px 8px 0;padding:12px 14px;margin-bottom:8px;}
+.ref-two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+
+#fab-group{position:fixed;bottom:18px;right:18px;z-index:1200;display:flex;flex-direction:column;align-items:flex-end;gap:8px;}
+.help-fab{
+  position:relative;z-index:auto;
+  background:linear-gradient(135deg,#042f2e 0%,#0f766e 55%,#115e59 100%);
+  border:1px solid rgba(134,239,172,.3);
+  color:#fff;border-radius:16px;padding:11px 8px;width:72px;min-width:72px;cursor:pointer;font-family:inherit;   
+  box-shadow:0 4px 20px rgba(15,118,110,.65);
+  display:flex;flex-direction:column;align-items:center;gap:2px;
+  line-height:1.3;transition:transform .15s,box-shadow .15s;
+  animation:fabIn .55s cubic-bezier(.34,1.56,.64,1) forwards;
+}
+@keyframes fabIn{from{opacity:0;transform:scale(.3) rotate(-20deg);}to{opacity:1;transform:scale(1) rotate(0);}}
+.help-fab:hover{transform:translateY(-3px);box-shadow:0 8px 28px rgba(15,118,110,.65);}
+.help-fab:active{transform:translateY(0);}
+.help-fab .fab-icon{font-size:20px;line-height:1;}
+.help-fab .fab-lbl{font-size:11px;font-weight:800;letter-spacing:.04em;color:#fff;}
+.help-fab .fab-sub{font-size:11px;opacity:.8;}
+
+@media(max-width:540px){ #fab-group{bottom:16px;right:12px;} .help-fab{padding:10px 8px;} }
+
+.fml-overlay{
+  position:fixed;inset:0;z-index:9000;
+  background:rgba(0,0,0,.6);
+  backdrop-filter:blur(4px);
+  display:flex;align-items:center;justify-content:center;
+  padding:16px;
+  animation:fmlFadeIn .2s ease-out;
+}
+.fml-overlay.hidden{display:none;}
+@keyframes fmlFadeIn{from{opacity:0}to{opacity:1}}
+
+.fml-box{
+  background:#fff;border-radius:20px;
+  width:100%;max-width:820px;
+  max-height:calc(100vh - 32px);
+  display:flex;flex-direction:column;
+  overflow:hidden;
+  box-shadow:0 30px 80px rgba(0,0,0,.38);
+  animation:fmlSlideUp .26s cubic-bezier(.34,1.5,.64,1);
+}
+@keyframes fmlSlideUp{from{transform:translateY(30px);opacity:0}to{transform:translateY(0);opacity:1}}
+
+.fml-hd{
+  background:linear-gradient(135deg,#042f2e,#0f766e,#115e59);
+  color:#fff;padding:18px 20px 0;flex-shrink:0;
+}
+.fml-hd-row{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:14px;gap:10px;}
+.fml-hd-icon{width:38px;height:38px;background:rgba(255,255,255,.15);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.fml-hd-icon svg{width:18px;height:18px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+.fml-hd-title{font-size:17px;font-weight:900;color:#fff;letter-spacing:-.02em;}
+.fml-hd-sub{font-size:11px;color:rgba(255,255,255,.6);margin-top:3px;}
+.fml-close-btn{
+  background:rgba(255,255,255,.13);border:none;color:#fff;
+  border-radius:50%;width:34px;height:34px;flex-shrink:0;
+  cursor:pointer;font-size:18px;
+  display:flex;align-items:center;justify-content:center;
+  transition:background .15s;font-family:inherit;
+}
+.fml-close-btn:hover{background:rgba(255,255,255,.28);}
+.fml-close-btn svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;}
+
+.fml-itabs{display:flex;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;}
+.fml-itabs::-webkit-scrollbar{display:none;}
+.fml-itab{
+  padding:10px 16px;border:none;background:transparent;
+  color:rgba(255,255,255,.6);font-size:12px;font-weight:700;
+  font-family:inherit;cursor:pointer;
+  white-space:nowrap;border-bottom:3px solid transparent;
+  transition:all .15s;flex-shrink:0;letter-spacing:-.01em;
+}
+.fml-itab:hover:not(.on){color:rgba(255,255,255,.88);}
+.fml-itab.on{color:#fff;border-bottom-color:#99f6e4;}
+
+.fml-bd{
+  overflow-y:auto;padding:20px 20px 28px;flex:1;
+  -webkit-overflow-scrolling:touch;
+}
+.fml-bd::-webkit-scrollbar{width:5px;}
+.fml-bd::-webkit-scrollbar-thumb{background:#99f6e4;border-radius:3px;}
+.fml-bd::-webkit-scrollbar-track{background:transparent;}
+
+.fml-panel{display:none;}
+.fml-panel.on{display:block;}
+
+.fml-sec-ttl{
+  font-size:11px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;
+  margin-bottom:10px;display:flex;align-items:center;gap:7px;
+  border-left:3px solid currentColor;padding-left:9px;
+  margin-top:18px;color:#0f766e;
+}
+.fml-sec-ttl:first-child{margin-top:0;}
+.fml-sec-ttl.red{color:#e63312;}
+.fml-sec-ttl.green{color:#16a34a;}
+.fml-sec-ttl.gray{color:#64748b;}
+
+.fml-card{background:#f8fafc;border:1px solid #e4e9f0;border-radius:10px;padding:11px 13px;margin-bottom:8px;}
+.fml-card-ttl{font-size:12px;font-weight:800;color:#1a2744;margin-bottom:6px;}
+
+.fml-eq{
+  display:block;font-family:'Courier New',Courier,monospace;
+  font-size:12px;font-weight:700;color:#0f766e;
+  background:#f0fdfa;border-radius:7px;
+  padding:8px 11px;margin:6px 0;
+  word-break:break-all;line-height:1.75;
+  border-left:3px solid #0f766e;
+}
+.fml-eq.org{background:#fff7ed;color:#c2410c;border-left-color:#ea580c;}
+.fml-eq.grn{background:#f0fdfa;color:#0f766e;border-left-color:#115e59;}
+.fml-eq.red{background:#fef2f2;color:#dc2626;border-left-color:#dc2626;}
+.fml-note{font-size:11px;color:#64748b;margin-top:5px;line-height:1.8;}
+.fml-note b{color:#1a2744;}
+
+.fml-hi{border:1.5px solid #99f6e4;background:#f0fdfa;border-radius:10px;padding:12px 13px;margin-bottom:8px;}
+.fml-hi.org{border-color:#fdba74;background:#fff7ed;}
+.fml-hi.grn{border-color:#99f6e4;background:#f0fdfa;}
+.fml-hi.dark{background:linear-gradient(135deg,#0f766e,#115e59);border:none;color:#fff;}
+
+.fml-g2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:8px;}
+
+.fml-tbl{width:100%;border-collapse:collapse;font-size:11px;border-radius:8px;overflow:hidden;margin-top:8px;}
+.fml-tbl th{background:#0f766e;color:#fff;padding:7px 10px;text-align:center;font-weight:700;font-size:11px;}
+.fml-tbl td{padding:7px 10px;border-bottom:1px solid #e4e9f0;text-align:center;}
+.fml-tbl tr:last-child td{border-bottom:none;}
+.fml-tbl tr:nth-child(even) td{background:#f8fafc;}
+.fml-tbl td:first-child{font-weight:700;color:#1a2744;text-align:left;padding-left:13px;}
+.fml-tbl td:last-child{font-weight:800;color:#0f766e;font-size:12px;}
+
+.fml-flow{width:100%;border-collapse:collapse;font-size:11px;}
+.fml-flow td{padding:8px 12px;border-bottom:1px solid #eef1f6;vertical-align:top;line-height:1.7;}
+.fml-flow td:first-child{font-weight:800;color:#0f766e;white-space:nowrap;width:26px;text-align:center;}
+.fml-flow tr:last-child td{border-bottom:none;}
+
+.fml-timeline{display:flex;gap:0;margin:10px 0;border-radius:10px;overflow:hidden;border:1.5px solid #dde3ed;}
+.fml-tl-item{flex:1;padding:12px 10px;text-align:center;position:relative;}
+.fml-tl-item:not(:last-child)::after{content:'→';position:absolute;right:-8px;top:50%;transform:translateY(-50%);font-size:14px;color:#94a3b8;z-index:1;}
+.fml-tl-item.o1{background:#f97316;color:#fff;}
+.fml-tl-item.c1{background:#06b6d4;color:#fff;}
+.fml-tl-item.o2{background:#ea580c;color:#fff;}
+.fml-tl-num{font-size:20px;font-weight:900;opacity:.6;line-height:1;}
+.fml-tl-label{font-size:11px;font-weight:800;margin-top:3px;line-height:1.3;}
+.fml-tl-desc{font-size:11px;opacity:.8;margin-top:4px;line-height:1.4;}
+
+.fml-footer{
+  flex-shrink:0;padding:13px 20px;
+  border-top:1px solid #eef1f6;
+  display:flex;align-items:center;justify-content:space-between;
+  background:#f8fafd;
+}
+.fml-footer-note{font-size:11px;color:#94a3b8;font-weight:600;}
+.fml-footer-close{
+  background:#0f766e;color:#fff;border:none;
+  padding:9px 22px;border-radius:8px;font-size:13px;font-weight:800;
+  cursor:pointer;font-family:inherit;transition:background .15s;letter-spacing:-.01em;
+}
+.fml-footer-close:hover{background:#134e4a;}
+
+@media(min-width:641px) and (max-width:1024px){
+  .two-col{grid-template-columns:1fr;}
+  .three-col{grid-template-columns:1fr 1fr;}
+  .rate-grid{grid-template-columns:1fr 1fr;}
+  .ref-two-col{grid-template-columns:1fr;}
+  .fml-box{max-width:88vw;max-height:90vh;}
+  .fml-g2{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:640px){
+  .main-wrap{padding:14px 10px 90px;}
+  .total-banner{flex-direction:column;align-items:flex-start;padding:14px 16px;gap:6px;}
+  .total-banner-right{text-align:left;}
+  .total-banner-amount{font-size:22px;}
+  .two-col{grid-template-columns:1fr;}
+  .three-col{grid-template-columns:1fr;}
+  .grid-2{grid-template-columns:1fr;}
+  .rate-grid{grid-template-columns:1fr;}
+  .ref-two-col{grid-template-columns:1fr;}
+  .card{padding:14px;}
+  
+  .fml-overlay{padding:0;align-items:flex-end;}
+  .fml-box{border-radius:20px 20px 0 0;max-height:92vh;animation:fmlMobile .3s cubic-bezier(.34,1.2,.64,1);}
+  @keyframes fmlMobile{from{transform:translateY(100%)}to{transform:translateY(0)}}
+  .fml-hd{padding:14px 15px 0;}
+  .fml-bd{padding:15px 15px 36px;}
+  .fml-itab{padding:9px 12px;font-size:11px;}
+  .fml-g2{grid-template-columns:1fr;}
+  .fml-timeline{flex-direction:column;}
+  .fml-tl-item:not(:last-child)::after{content:'↓';position:absolute;bottom:-12px;right:50%;transform:translateX(50%);font-size:12px;}
+}
+@media(min-width:1025px){
+  .fml-box{max-width:820px;}
+}
+
+.pwa-install-banner{position:fixed;bottom:16px;left:16px;right:16px;z-index:9999;background:linear-gradient(135deg,#0f766e 0%,#134e4a 100%);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:16px;display:flex;align-items:center;gap:12px;box-shadow:0 8px 32px rgba(0,0,0,.3);animation:pwaSlideUp .4s ease-out;}
+@keyframes pwaSlideUp{from{transform:translateY(100%);opacity:0}to{transform:translateY(0);opacity:1}}
+.pwa-install-banner img{width:48px;height:48px;border-radius:12px;flex-shrink:0;box-shadow:0 4px 12px rgba(0,0,0,.3);}
+.pwa-banner-text{flex:1;min-width:0;}
+.pwa-banner-title{color:#fff;font-size:13px;font-weight:800;}
+.pwa-banner-desc{color:#99f6e4;font-size:11px;font-weight:600;margin-top:4px;}
+.pwa-banner-btns{display:flex;gap:8px;flex-shrink:0;}
+.pwa-btn-dismiss{color:rgba(255,255,255,.6);font-size:11px;font-weight:700;padding:8px 12px;border:none;background:transparent;cursor:pointer;border-radius:8px;font-family:inherit;}
+.pwa-btn-install{background:#fff;color:#0f766e;font-size:11px;font-weight:900;padding:8px 16px;border:none;border-radius:8px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.2);font-family:inherit;}
+@media print{.pwa-install-banner{display:none!important;}}
+@media(max-width:480px){.pwa-banner-btns{flex-direction:column;gap:6px;}.pwa-btn-dismiss,.pwa-btn-install{text-align:center;}}
+
+</style>
+<style id="mm-r24b">
+.a4-tbl{border-collapse:separate;border-spacing:0;border:0;}
+.a4-tbl th{border:0;border-right:1px solid #3a4a5e;border-bottom:1px solid #3a4a5e;}
+.a4-tbl th:first-child{border-left:1px solid #3a4a5e;}
+.a4-tbl tr:first-child th{border-top:1px solid #3a4a5e;}
+.a4-tbl td{border:0;border-right:1px solid #3a4a5e;border-bottom:1px solid #3a4a5e;}
+.a4-tbl td:first-child{border-left:1px solid #3a4a5e;}
+.a4-tbl tr:first-child td{border-top:1px solid #3a4a5e;}
+</style>
+<style id="mm-foot-css">
+footer.mm-foot{position:relative;z-index:1;border-top:1px solid #e4e9f0;background:#fff;padding:20px;margin-top:10px}
+.mm-foot .foot-inner{max-width:1320px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.mm-foot .foot-nm{font-weight:900;font-size:13px;color:#0f766e;letter-spacing:.06em}
+.mm-foot .foot-desc{font-size:11px;color:#64748b;line-height:1.6}
+.mm-foot .foot-copy{font-size:11px;color:#64748b;font-family:'DM Mono',ui-monospace,monospace}
+@media print{footer.mm-foot{display:none!important}}
+</style>
+<style id="sif-css">
+.mb8{margin-bottom:8px;}.mb12{margin-bottom:12px;}
+.sif-hint{font-size:10.5px;color:#94a3b8;margin-top:4px;line-height:1.45;}
+.sif-sub{font-size:12px;font-weight:800;color:#0f766e;margin:4px 0 8px;padding-bottom:4px;border-bottom:1px dashed #99f6e4;}
+.sif-bld{margin-bottom:10px;}
+.sif-bld .worker-tag{display:flex;align-items:center;gap:8px;}
+.sif-del{margin-left:auto;border:1px solid #fca5a5;background:#fff5f5;color:#b91c1c;border-radius:6px;font-size:11px;font-weight:700;padding:2px 8px;cursor:pointer;font-family:inherit;}
+.sif-add{width:100%;padding:9px;border:1.5px dashed #5eead4;background:#f0fdfa;color:#0f766e;font-weight:800;font-size:12.5px;border-radius:8px;cursor:pointer;font-family:inherit;}
+.sif-add:hover{background:#ccfbf1;}
+.sif-step{display:flex;gap:11px;align-items:flex-start;background:#f8fafc;border:1.5px solid #e4e9f0;border-left:4px solid #0f766e;border-radius:10px;padding:13px 14px;margin-bottom:9px;}
+.sif-num{min-width:30px;height:30px;background:linear-gradient(135deg,#0f766e,#134e4a);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:900;color:#fff;flex-shrink:0;}
+.sif-st{font-size:12px;font-weight:900;color:#0f766e;margin-bottom:5px;}
+.sif-sd{font-size:11px;color:#374151;line-height:1.85;}
+.sif-rt{font-size:12px;font-weight:800;color:#0f766e;margin-bottom:4px;}
+.sif-rd{font-size:11px;color:#64748b;line-height:1.7;}
+.sif-ref-tbl{width:100%;border-collapse:collapse;font-size:11.5px;}
+.sif-ref-tbl th,.sif-ref-tbl td{border:1px solid #e4e9f0;padding:5px 8px;text-align:center;}
+.sif-ref-tbl thead th{background:#ccfbf1;color:#0f766e;font-weight:800;}
+
+.a4-page.sif-a4{height:auto;min-height:1123px;overflow:visible;}
+.a4-sub{font-size:12.5px;font-weight:900;color:#0f766e;margin:10px 0 6px;flex-shrink:0;}
+.a4-note{font-size:10px;color:#475569;line-height:1.65;margin:5px 0 4px;flex-shrink:0;}
+.a4-law{font-size:10.5px;color:#334155;line-height:1.8;border:1px solid #dde3ed;border-radius:4px;padding:8px 12px;flex-shrink:0;}
+.sif-tbl{margin-bottom:4px;}
+.sif-tbl th,.sif-tbl td{height:28px;font-size:11px;padding:3px 7px;}
+.sif-tbl thead th{font-size:11px;height:30px;}
+.a4-num{text-align:right;font-size:10.5px;white-space:nowrap;font-family:'JetBrains Mono','Noto Sans KR Local',monospace;}
+.a4-calc-tbl .a4-desc{font-style:normal;}
+@media print{
+  .a4-page.sif-a4{height:auto!important;}
+  .sif-tbl,.a4-calc-tbl{break-inside:auto!important;page-break-inside:auto!important;}
+  .a4-sub{break-after:avoid;page-break-after:avoid;}
+  
+  .a4-page.sif-a4 .a4-top-bar,.a4-page.sif-a4 .a4-bot-bar{display:none!important;}
+  .a4-page.sif-a4{border:none!important;border-top:6px solid #0f766e!important;border-bottom:6px solid #0f766e!important;
+    padding:4mm 0 3mm!important;-webkit-box-decoration-break:clone;box-decoration-break:clone;}
+}
+@media(max-width:640px){ .sif-bld .grid-2{grid-template-columns:1fr 1fr;} }
+
+[hidden]{display:none!important;}
+.bc-warn{margin:0 0 14px;padding:10px 14px;border:1px solid #fca5a5;border-radius:10px;background:#fff5f5;color:#b91c1c;font-size:12.5px;font-weight:700;line-height:1.6;}
+.bc-cols{align-items:start;}
+.bc-card{border:1px solid #e4e9f0;border-left:4px solid #94a3b8;border-radius:10px;padding:11px 13px;margin-bottom:10px;background:#fff;}
+.bc-hd{display:flex;align-items:center;gap:8px;}
+.bc-no{flex:none;width:22px;height:22px;border-radius:50%;background:#ccfbf1;color:#0f766e;font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center;}
+.bc-nm{flex:1;min-width:0;font-size:13.5px;font-weight:800;color:#1f2937;}
+.bc-tag{flex:none;font-size:12px;font-weight:900;border-radius:999px;padding:3px 11px;color:#fff;background:#64748b;}
+.bc-Y{border-left-color:#b91c1c;} .bc-Y .bc-tag{background:#b91c1c;}
+.bc-C{border-left-color:#b45309;} .bc-C .bc-tag{background:#b45309;}
+.bc-H{border-left-color:#1d4ed8;} .bc-H .bc-tag{background:#1d4ed8;}
+.bc-N .bc-nm{color:#475569;}
+.bc-val{margin:7px 0 0 30px;font-size:13px;font-weight:800;color:#0f766e;}
+.bc-cond{list-style:none;margin:8px 0 0;padding:0;}
+.bc-cond li{display:flex;gap:8px;align-items:baseline;font-size:12px;line-height:1.55;color:#374151;padding:2px 0;}
+.bc-cond li b{flex:none;width:52px;font-size:11px;font-weight:800;color:#15803d;}
+.bc-cond .c-ng b{color:#64748b;} .bc-cond .c-q b{color:#b45309;} .bc-cond .c-miss b{color:#1d4ed8;}
+.bc-note{margin-top:7px;padding:7px 10px;border-radius:7px;background:#f0fdfa;font-size:11.5px;color:#115e59;line-height:1.6;}
+.bc-law{margin-top:7px;font-size:11px;color:#64748b;line-height:1.5;}
+.bc-step{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid #eef1f6;font-size:12px;line-height:1.55;color:#374151;}
+.bc-step:last-child{border-bottom:0;}
+.bc-step>span{flex:none;width:92px;font-weight:800;color:#0f766e;}
+.bc-step em{display:block;font-style:normal;font-size:11px;color:#64748b;}
+.bc-ref{padding:8px 0;border-bottom:1px solid #eef1f6;} .bc-ref:last-child{border-bottom:0;}
+.bc-mat{min-width:0;} .bc-mat td.l{text-align:left;} .bc-mat td:last-child{font-size:11px;}
+.sif-hint{font-size:11px;color:#64748b;}
+.card .vat-toggle span{font-size:12.5px;line-height:1.55;}
+#a4Page .a4-tbl td.bc-sm{font-size:10.67px!important;font-weight:400!important;line-height:1.4!important;}
+#a4Page .a4-tbl #r-step td,#a4Page #r-cnd tbody td{padding:.42mm 2mm!important;}
+#a4Page #r-sum td{padding:.7mm 2mm!important;}
+#a4Page .a4-note{margin:0 0 2px!important;line-height:1.5!important;}
+#a4Page .a4-law{line-height:1.5!important;padding:6px 10px!important;}
+#a4Page .sif-tbl thead th{padding:1mm 1mm!important;letter-spacing:0;white-space:nowrap;}
+#a4Page .bc-p-Y{color:#b91c1c!important;} #a4Page .bc-p-C{color:#b45309!important;} #a4Page .bc-p-N{color:#64748b!important;} #a4Page .bc-p-H{color:#1d4ed8!important;}
+@media(max-width:640px){ .bc-step{flex-direction:column;gap:2px;} .bc-mat th,.bc-mat td{padding:5px 3px;} }
+@media print{ #r-cnd tbody,.a4-note,.a4-law{break-inside:avoid;page-break-inside:avoid;} }
+#a4Page .a4-tbl.sif-tbl #r-step td,#a4Page #r-step td.bc-sm,#a4Page #r-cnd tbody td,#a4Page #r-cnd tbody td.bc-sm{line-height:1.27!important;}  
+.pd-sub{margin:12px 0 4px;font-size:12px;font-weight:800;color:#0f766e;}
+.pd-k{min-height:16px;margin-top:3px;}
+.pd-fee{border:1px solid #99f6e4;border-radius:10px;background:#f0fdfa;padding:12px 14px;margin-bottom:8px;}
+.pd-fee span{display:block;font-size:12px;font-weight:700;color:#115e59;}
+.pd-fee b{display:block;font-size:21px;font-weight:900;color:#0f766e;line-height:1.35;}
+.pd-fee em{display:block;font-style:normal;font-size:11.5px;color:#64748b;line-height:1.5;}
+.pd-chg{margin-top:10px;background:#fff;}
+.pd-row{display:flex;gap:10px;align-items:baseline;padding:7px 0;border-bottom:1px solid #eef1f6;font-size:12px;line-height:1.5;color:#374151;}
+.pd-row>span{flex:none;width:86px;font-weight:800;color:#0f766e;} .pd-row>div{flex:1;min-width:0;overflow-wrap:anywhere;} .pd-row em{display:block;font-style:normal;font-size:11px;color:#64748b;} .pd-row>b{flex:none;font-weight:800;}
+.pd-use{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:9px;}
+.pd-use>div{border:1px solid #e4e9f0;border-radius:8px;padding:7px 8px;font-size:11px;line-height:1.5;color:#475569;} .pd-use span,.pd-use b,.pd-use em{display:block;font-style:normal;} .pd-use b{font-size:12px;color:#1f2937;}
+@media(max-width:640px){ .pd-row{flex-wrap:wrap;} .pd-row>span{width:100%;} .pd-use{grid-template-columns:1fr;} }
+#a4Page #r-fee td{padding:.6mm 2mm!important;}
+.field-label{text-transform:none!important;}
+#w-chg,#w-eq{margin-top:10px;} .bc-ref a,.sif-rd a{color:#0f766e;font-weight:700;}
+.nw{white-space:nowrap;}
+
+.er-lay{border:1px solid #e4e9f0;border-radius:10px;padding:9px 11px;margin-bottom:8px;background:#fff;}
+.er-lay-hd{font-size:12.5px;font-weight:800;color:#0f766e;margin-bottom:6px;}
+.er-g4{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;}
+@media(max-width:640px){ .er-g4{grid-template-columns:repeat(3,1fr);} }
+.er-item{border:1px solid #e4e9f0;border-left:4px solid #15803d;border-radius:10px;padding:9px 12px;margin-bottom:8px;background:#fff;}
+.er-ng{border-left-color:#b91c1c;} .er-q{border-left-color:#b45309;}
+.er-hd{display:flex;align-items:center;gap:8px;}
+.er-nm{flex:1;min-width:0;font-size:13px;font-weight:800;color:#1f2937;}
+.er-v{font-size:13px;font-weight:800;color:#0f766e;white-space:nowrap;}
+.er-tag{flex:none;font-size:11.5px;font-weight:900;border-radius:999px;padding:2px 10px;color:#fff;background:#15803d;}
+.er-ng .er-tag{background:#b91c1c;} .er-q .er-tag{background:#b45309;}
+.er-sub{margin-top:4px;font-size:11px;color:#64748b;line-height:1.5;}
+.er-calc{margin-top:4px;font-size:11px;color:#334155;line-height:1.5;font-family:'JetBrains Mono','Noto Sans KR Local',monospace;overflow-wrap:anywhere;}
+.er-svg{border:1px solid #e4e9f0;border-radius:10px;padding:6px;background:#fff;margin-bottom:8px;}
+.er-law{padding:8px 11px;border-radius:8px;margin-bottom:7px;font-size:12px;line-height:1.6;background:#f8fafc;color:#334155;border-left:3px solid #94a3b8;}
+.er-ok{border-left-color:#15803d;} .er-warn{border-left-color:#b91c1c;background:#fff5f5;color:#7f1d1d;} .er-info{border-left-color:#0f766e;background:#f0fdfa;}
+.er-a4fig{border:1px solid #dde3ed;border-radius:4px;padding:4px;margin-bottom:6px;flex-shrink:0;break-inside:avoid;page-break-inside:avoid;}
+#a4Page .er-p-ok{color:#15803d!important;} #a4Page .er-p-ng{color:#b91c1c!important;} #a4Page .er-p-q{color:#b45309!important;}
+</style>
+<style id="mm-pq2">
+
+#a4Page :is(.a4-top-bar,.a4-bot-bar,.a4-sign,.a4-footer,.a4-info-tbl){display:none!important}   
+#a4Page .a4-title{margin:0 0 6px!important}
+#a4Page .a4-title h2{font-size:21.33px!important;font-weight:800!important;color:#111!important;letter-spacing:0!important}
+#a4Page .mm-hl{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:2px solid #475569;padding-top:5px;margin:0 0 6px;flex-shrink:0}   
+#a4Page table.mm-ov{width:100%;border-collapse:collapse;border:1px solid #8b95a5;margin:0 0 6px;flex-shrink:0;table-layout:fixed}   
+#a4Page table.mm-ov :is(th,td){border:1px solid #8b95a5;padding:1mm 2mm;font-size:10px;line-height:1.35;color:#111;vertical-align:middle;text-align:left;word-break:keep-all}
+#a4Page table.mm-ov th{background:#f1f3f5;font-weight:700;width:15%;white-space:nowrap;text-align:center}
+#a4Page table.mm-ov:empty{display:none}
+#a4Page .mm-hl b{font-size:11.33px;font-weight:800;color:#111}
+#a4Page .mm-hl span{font-size:10px;font-weight:400;color:#333;white-space:nowrap}
+#a4Page .mm-sl{font-size:9.33px;color:#444;margin:0 0 8px;line-height:1.4;flex-shrink:0;white-space:pre-line}   
+#a4Page .mm-sl:empty{display:none}
+#a4Page .a4-sub{font-size:14.67px!important;font-weight:800!important;color:#111!important;border:0!important;border-left:3px solid #475569!important;padding:0 0 0 7px!important;margin:12px 0 6px!important;background:none!important;border-radius:0!important;line-height:1.3!important}
+#a4Page .a4-sub::before{content:none!important}
+#a4Page .a4-tbl{border-collapse:collapse!important;border:2px solid #475569!important}
+#a4Page .a4-tbl :is(th,td){border:1px solid #8b95a5!important;height:auto!important;padding:1.4mm 2mm!important;font-size:11.33px!important;line-height:1.4!important;vertical-align:middle!important}
+#a4Page .a4-tbl thead :is(tr,th){background:#f1f3f5!important;color:#111!important}
+#a4Page .a4-tbl thead th{border-bottom:2px solid #475569!important;font-weight:700!important}
+#a4Page :is(.a4-th){background:#f1f3f5!important;color:#111!important}
+#a4Page .a4-item{background:transparent!important;color:#111!important}
+#a4Page .a4-desc{color:#333!important;font-style:normal!important}
+#a4Page :is(.a4-td,.a4-td-c,.a4-amt,.a4-num){color:#111!important}
+#a4Page .a4-row-sub{background:#f6f7f8!important}
+#a4Page :is(.a4-row-sub,.a4-row-nego,.a4-row-vat) td{color:#111!important}
+#a4Page .a4-tfoot-row{background:#f6f7f8!important}
+#a4Page .a4-tfoot-row td{color:#111!important;border-top:2px solid #475569!important;font-size:11.33px!important}
+#a4Page .a4-tfoot-row .a4-amt{font-size:14.67px!important}   
+#a4Page :is(.a4-note){color:#333!important;font-size:10px!important}
+#a4Page .a4-law{border:1px solid #8b95a5!important;border-radius:0!important;color:#333!important;font-size:10px!important;background:#fff!important}
+@media print{html body #a4Page.a4-page{border-top:0!important;border-bottom:0!important;padding-top:0!important;padding-bottom:0!important}}   
+</style>
+
+<script id="mm-install-js">!function(){if(!window.MMInstall){var t="MANMIN_INSTALL_V1",n=document.documentElement,e=null,o=null,i=[".pwa-install-banner",".pwa-outer",".pwa-banner","#pwa-banner","#pwaBanner","#pwa-install-banner","#pwa-bottom-banner","#pwa-bar","#pwa-install-bar","#installBanner"].concat(["#mm-ios-tip",'[id^="ios-modal"]','[id^="ios-guide"]',"#iosGuideModal","#iosModal","#ios-install-modal","#ios-install-guide","#ios-pwa-modal","#pwa-dialog-overlay"]),a=/^(|KIMMANMIN|portal|mech-portal|arch-portal|struct-civil-portal|manmin-hub)$/,r=/나중|닫기|취소|다음에|건너|괜찮|확인|알겠|[✕✖✗×]/,l=u(location.pathname),s=/iphone|ipad|ipod/i.test(navigator.userAgent)||"MacIntel"===navigator.platform&&navigator.maxTouchPoints>1,c=document.createElement("style");c.id="mm-install-css",c.textContent=i.map(function(t){return"html.mm-inst-quiet:not(.mm-inst-open) "+t}).join(",")+"{display:none!important}.mm-inst-foot{display:block;margin:10px auto 0;padding:6px 14px;min-height:32px;border:1px solid currentColor;border-radius:8px;background:transparent;color:inherit;font:600 11px/1.4 inherit;font-family:inherit;opacity:.85;cursor:pointer}@media print{.mm-inst-foot{display:none!important}}",(document.head||n).appendChild(c),(m()||function(){var t=/^(https?:\/\/[^\/]+)(\/[^?#]*)?/.exec(document.referrer||"");if(!t||t[1]!==location.origin)return!1;var n=u(t[2]);return n!==l&&!a.test(n)}())&&h(),addEventListener("beforeinstallprompt",function(t){e=t,t.userChoice&&t.userChoice.then&&t.userChoice.then(function(t){e=null,w(),f(t&&"accepted"===t.outcome),h()},function(){}),setTimeout(b,1500)}),addEventListener("appinstalled",function(){e=null,w(),f(!0),h()}),addEventListener("load",function(){setTimeout(b,1500)}),addEventListener("storage",function(n){n.key===t&&m()&&h()}),document.addEventListener("click",function(t){var o=t.target&&t.target.closest?t.target.closest('button,a,[role="button"],[onclick]'):null;if(o){var a=o.textContent+" "+(o.getAttribute("aria-label")||"");o.closest(i.join(","))?r.test(a)&&(f(!1),setTimeout(function(){n.classList.remove("mm-inst-open"),h()},320)):e||!/install|pwa|mm-inst-foot/i.test(o.id+" "+o.className)&&!/앱\s*설치|설치하기/.test(a)||n.classList.add("mm-inst-open")}},!0),window.MMInstall={version:"v1.0",snoozed:m}}function u(t){return(t||"").split("/")[1]||""}function p(){try{var n=JSON.parse(localStorage.getItem(t));return n&&"object"==typeof n?n:{}}catch(t){return{}}}function d(t){var n=Date.now()-t;return"number"==typeof t&&n>=0&&n<2592e6}function m(){var t=p();return d(t.no)||!(!t.app||!d(t.app[l]))}function f(n){var e=p();n?(e.app&&"object"==typeof e.app||(e.app={}),e.app[l]=Date.now()):e.no=Date.now();try{localStorage.setItem(t,JSON.stringify(e))}catch(t){}}function h(){n.classList.add("mm-inst-quiet"),setTimeout(b,600)}function g(t){var n=getComputedStyle(t),e=t.getBoundingClientRect();return"none"!==n.display&&"hidden"!==n.visibility&&e.width>4&&e.height>4}function v(t,n){var e,o=document.querySelectorAll(t);for(e=0;e<o.length;e++)if(n(o[e]))return!0;return!1}function b(){if(!(o||window.matchMedia&&matchMedia("(display-mode: standalone)").matches||!0===navigator.standalone)&&n.classList.contains("mm-inst-quiet")&&(e||s)&&!v('button,a,[role="button"]',function(t){return!t.closest(i.join(","))&&/install|pwa|tab-inst/i.test(t.id+" "+t.className)&&g(t)})){var t=document.querySelectorAll("footer");t.length&&((o=document.createElement("button")).type="button",o.className="mm-inst-foot no-print",o.textContent="📲 앱 설치",o.onclick=function(){e?e.prompt():setTimeout(function(){v(i.join(","),g)||alert("Safari 공유 단추 → 「홈 화면에 추가」를 누르면 앱으로 설치됩니다.")},80)},t[t.length-1].appendChild(o))}}function w(){o&&o.parentNode&&o.parentNode.removeChild(o),o=null}}();</script>
+
+</head>
+<body>
+
+<div id="fab-group" class="no-print">
+  <button class="help-fab" onclick="openModal()" title="계산 기준 안내" aria-label="계산 기준 안내 열기">
+    <span class="fab-icon">🧱</span>
+    <span class="fab-lbl">흙막이</span>
+    <span class="fab-sub">안내</span>
+  </button>
+</div>
+
+<div class="fml-overlay hidden no-print" id="fmlOverlay" role="dialog" aria-modal="true" aria-labelledby="fmlTitle">
+  <div class="fml-box" id="fmlBox">
+    <div class="fml-hd">
+      <div class="fml-hd-row">
+        <div class="fml-hd-icon">
+          <svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        </div>
+        <div style="flex:1;min-width:0;">
+          <div class="fml-hd-title" id="fmlTitle">가설흙막이 구조계산 안내</div>
+          <div class="fml-hd-sub">엄지말뚝 + 흙막이 판 · 자립식 · 버팀보 · 지반앵커 · MANMIN Ver-6.1</div>
+        </div>
+        <button class="fml-close-btn" onclick="closeModal()" aria-label="닫기">
+          <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="fml-itabs">
+        <button class="fml-itab on" data-sec="sec-howto" onclick="switchSec(this)">🗺️ 이용방법</button>
+        <button class="fml-itab" data-sec="sec-method" onclick="switchSec(this)">계산 기준</button>
+        <button class="fml-itab" data-sec="sec-caution" onclick="switchSec(this)">주의사항</button>
+      </div>
+    </div>
+    <div class="fml-bd">
+      <div class="fml-panel on" id="sec-howto">
+        <div class="sif-step"><div class="sif-num">1</div><div><div class="sif-st">📋 사업 정보 · 설계조건</div><div class="sif-sd">굴착깊이 · 상재하중 · 공사기간 · 지지 형식을 고릅니다. 공사기간이 2년 이상이면 허용응력 할증이 1.5에서 1.25로 바뀝니다.</div></div></div>
+        <div class="sif-step"><div class="sif-num">2</div><div><div class="sif-st">🪨 지층 · 지하수</div><div class="sif-sd">지반조사 보고서의 지층(최대 3층)과 단위중량 · 점착력 · 내부마찰각을 넣습니다. 지하수위가 없으면 비워 둡니다.</div></div></div>
+        <div class="sif-step"><div class="sif-num">3</div><div><div class="sif-st">🧱 벽체 · 지지구조</div><div class="sif-sd">엄지말뚝 규격 · 간격, 흙막이 판 두께, 띠장 · 버팀보 · 앵커를 넣습니다. 근입깊이를 비우면 필요 근입깊이로 계산합니다.</div></div></div>
+        <div class="sif-step"><div class="sif-num">4</div><div><div class="sif-st">✅ 결과 · 계산서</div><div class="sif-sd">항목마다 O.K · N.G · 확인 필요가 나옵니다. 「📄 계산서 미리보기」에서 인쇄 · PDF · JPG로 저장합니다.</div></div></div>
+      </div>
+      <div class="fml-panel" id="sec-method">
+        <table class="fml-flow">
+          <tr><td>토압</td><td>굴착 · 지지구조 설치 중 = Rankine 삼각형 토압(단계별), 설치 완료 뒤 = Peck(1969) 경험토압, 지표 등분포하중 × 토압계수, 주동 음(−) 구간은 0 (KDS 21 30 00 1.7.2)</td></tr>
+          <tr><td>굴착 단계</td><td>각 지지점 아래 1.0 m까지 굴착한 단계를 검토 (3.1.2(5)), 최상단 지지점 위는 외팔보 (3.3.2(1)⑤)</td></tr>
+          <tr><td>근입깊이</td><td>수동 · 주동토압 모멘트비 1.2 이상 — 자립식은 말뚝 끝, 지지식은 최하단 지지점 기준 (3.2.1(4) · 표 3.2-1)</td></tr>
+          <tr><td>엄지말뚝</td><td>휨 · 전단 · 축력 합성 ≤ 허용응력 (3.3.2(2)), 허용응력은 표 3.3-1</td></tr>
+          <tr><td>흙막이 판</td><td>말뚝 순간격을 지간으로 하는 단순보, 휨 · 전단으로 두께 결정 (3.3.2(2)④ · 3.3.4)</td></tr>
+          <tr><td>띠장 · 버팀보</td><td>띠장 = 지지점 간 단순보, 전단은 웨브 단면 (3.3.5) · 버팀보 = 축력 + 자중 휨 합성, 좌굴 고려 (3.3.6)</td></tr>
+          <tr><td>지반앵커</td><td>인발 안전율 1.5(2년 미만) · 2.5(2년 이상), 자유장 = 주동 파괴면 + 여유 (3.3.8 · 표 3.2-1)</td></tr>
+          <tr><td>굴착저면</td><td>보일링(사질토) 1.5 — Terzaghi 간편식 · 한계동수경사 / 히빙(점성토) 1.5 — 지지력식 · 모멘트 평형, 작은 값 (3.2.1(3))</td></tr>
+          <tr><td>할증</td><td>가시설 1.5, 공사기간 2년 이상은 영구구조물(시공 중 1.25) (3.3.1(1))</td></tr>
+        </table>
+      </div>
+      <div class="fml-panel" id="sec-caution">
+        <div class="fml-card" style="border-left:3px solid #b91c1c;"><div class="fml-card-ttl" style="color:#b91c1c;">⚠️ 설계 단계 검토용</div><div class="fml-note">높이 2 m 이상 흙막이 지보공은 「건설기술 진흥법 시행령」 제101조의2에 따라 관계전문가가 구조 안전성을 확인하는 대상입니다(건설사업자 등 해당 여부 확인). 이 계산서는 설계 단계 검토용이며 시공상세도면 · 관계전문가 구조계산서를 대신하지 않습니다.</div></div>
+        <div class="fml-card" style="border-left:3px solid #b45309;margin-top:10px;"><div class="fml-card-ttl" style="color:#b45309;">💧 지하수</div><div class="fml-note">엄지말뚝 + 흙막이 판은 비차수 벽체입니다. 수압은 침투를 무시한 정수압(굴착측 수위 = 굴착면)으로 계산합니다. KDS 1.7.2(4)⑤는 유선망 · 수치해석을 요구하므로 수위가 굴착면 위면 따로 검토하세요.</div></div>
+        <div class="fml-card" style="border-left:3px solid #0f766e;margin-top:10px;"><div class="fml-card-ttl" style="color:#0f766e;">📏 경험토압의 적용 조건</div><div class="fml-note">Peck 경험토압은 굴착 6 m 이상 · 버팀대 지지 현장의 계측 결과입니다(KDS 1.7.2(3)②). 조건 밖(굴착 6 m 미만 · 수위가 최종굴착면 위)이면 Rankine 삼각형 토압으로도 풀어 큰 값을 채택하고 「확인 필요」로 표시합니다. 굳은 점토(γH/c ≤ 4)는 0.2~0.4γH 중 보수값 0.4γH를 씁니다.</div></div>
+        <div class="fml-card" style="border-left:3px solid #475569;margin-top:10px;"><div class="fml-card-ttl" style="color:#475569;">🔌 다루지 않는 것</div><div class="fml-note">CIP · SCW · 강널말뚝 · 지하연속벽 · 소일네일 · 레이커 · 2단 이상 앵커, 탄소성 · 수치해석, 침투해석, 배면 침하 · 인접 구조물 영향, 계측계획, 중간말뚝 · 복공, 물량은 다루지 않습니다.</div></div>
+        <div class="fml-card" style="border-left:3px solid #475569;margin-top:10px;"><div class="fml-card-ttl" style="color:#475569;">📐 H형강 단면 성질</div><div class="fml-note">단면 성질은 KS 압연 H형강 대표 규격 값입니다(KS 제품 규격표 확인 필요). 쓰는 제품의 제원표와 대조하세요.</div></div>
+      </div>
+    </div>
+    <div class="fml-footer">
+      <div class="fml-footer-note">※ KDS 21 30 00 (2024) · 법령 원문 2026-12-27 확인</div>
+      <button class="fml-footer-close" onclick="closeModal()">닫기</button>
+    </div>
+  </div>
+</div>
+
+<div class="hdr-shell">
+<header class="app-header">
+  <div class="header-inner">
+    <div class="brand-logo">
+      <div class="brand-texts">
+        <div class="hdr-eyebrow">Temporary Earth Retaining · 가설흙막이 구조계산</div>
+        <h1 class="hdr-h1">가설흙막이 구조계산서</h1>
+        <div class="hdr-sub">
+          굴착깊이 · 지층 · 벽체 → 토압 · 근입 · 엄지말뚝 · 흙막이 판 · 띠장 · 버팀보 · 앵커 · 히빙 · 보일링
+          <span class="hdr-manmin">MANMIN · Ver-6.1</span>
+        </div>
+      </div>
+    </div>
+    <div class="hdr-right-wrap">
+      <div class="hdr-right"><strong>KDS 21 30 00</strong><br/>가설흙막이 설계기준 (2024)<br/>건축법 시행규칙 제26조<br/><em>[2026-12-27 현행 기준]</em></div>
+    </div>
+  </div>
+</header>
+<nav class="tab-bar">
+  <div class="tab-bar-inner">
+    <button class="tb tab-btn active" data-tab="input" onclick="switchTab('input')">📝 계산 입력</button>
+    <button class="tb tab-btn" data-tab="result" onclick="switchTab('result')">📄 계산서 미리보기</button>
+    <button class="tb tab-btn" data-tab="reference" onclick="switchTab('reference')">⚖️ 법적 근거·기준표</button>
+    <a class="tb tb-manual" href="https://manminkim-eng.github.io/Temporary-Earth-Retaining/manual/" target="_blank" rel="noopener" title="사용자 매뉴얼 (새 창)" onclick="if(navigator.onLine===false){event.preventDefault();mmToast('매뉴얼은 인터넷 연결 시 열립니다');}">📘 매뉴얼</a>
+  </div>
+</nav>
+</div>
+<div class="sum-bar-wrap no-print">
+  <div class="sum-bar">
+    <span class="sum-item">형식: <b id="sb-sys">—</b></span>
+    <span class="sum-item">근입: <b id="sb-d">—</b></span>
+    <span class="sum-item">말뚝: <b id="sb-pile">—</b></span>
+    <span class="sum-item">판: <b id="sb-lag">—</b></span>
+    <span class="sum-item">지지: <b id="sb-sup">—</b></span>
+    <span class="sum-item">저면: <b id="sb-base">—</b></span>
+    <span class="sum-item">종합: <b id="sb-all">—</b></span>
+  </div>
+</div>
+
+<main class="main-wrap">
+  <div id="tab-input" class="tab-panel active">
+    <div class="total-banner">
+      <div>
+        <div class="total-banner-label">가설흙막이 검토</div>
+        <div class="total-banner-desc" id="banner-desc">—</div>
+      </div>
+      <div class="total-banner-right">
+        <div class="total-banner-amount" id="banner-total">—</div>
+        <div class="total-banner-sub" id="banner-sub">—</div>
+      </div>
+    </div>
+    <div class="bc-warn" id="warnBox" hidden></div>
+
+    <div class="two-col bc-cols">
+      <div class="col-stack">
+        <div class="card">
+          <div class="card-header">
+            <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+            <span class="card-title">사업 정보</span>
+          </div>
+          <div class="field-label">사업명</div>
+          <input class="fire-input" type="text" id="projectName" value="만민 근린생활시설 신축공사" placeholder="사업명(공사명)" oninput="recalc()" style="margin-bottom:11px;"/>
+          <div class="grid-2" style="margin-bottom:11px;">
+            <div><div class="field-label">발주자 (건축주)</div><input class="fire-input" type="text" id="client" value="" placeholder="발주자" oninput="recalc()"/></div>
+            <div><div class="field-label">위치</div><input class="fire-input" type="text" id="siteLoc" value="" placeholder="대지 위치" oninput="recalc()"/></div>
+          </div>
+          <div style="display:grid;grid-template-columns:7fr 3fr;gap:11px;">
+            <div><div class="field-label">작성자</div><input class="fire-input" type="text" id="author" value="(주)대성건축사사무소 김만민" placeholder="작성자" oninput="recalc()"/></div>
+            <div><div class="field-label">작성일</div><input class="date-input" type="date" id="reportDate" oninput="recalc()" onchange="recalc()"/></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header"><div class="card-icon"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><span class="card-title">설계조건</span></div>
+          <div class="grid-2 mb8">
+            <div><div class="field-label">굴착깊이 H (m)</div><input class="fire-input" type="number" min="0" step="any" id="H" value="3" oninput="recalc()"/></div>
+            <div><div class="field-label">상재하중 q (kPa)</div><input class="fire-input" type="number" min="0" step="any" id="q" value="10" placeholder="장비 · 교통 · 인접건물" oninput="recalc()"/></div>
+          </div>
+          <div class="grid-2 mb8">
+            <div><div class="field-label">공사기간 (년)</div><input class="fire-input" type="number" min="0" step="any" id="years" value="1" oninput="recalc()"/></div>
+            <div><div class="field-label">굴착 폭 B (m)</div><input class="fire-input" type="number" min="0" step="any" id="B" value="10" placeholder="히빙 지지력식" oninput="recalc()"/></div>
+          </div>
+          <div class="mb8"><div class="field-label">지지 형식</div><select class="fire-select" id="sys" onchange="recalc()"><option value="cant">자립식</option><option value="strut1">버팀보 1단</option><option value="strut2">버팀보 2단</option><option value="anchor1">지반앵커 1단</option></select></div>
+          <div class="grid-2 mb8" id="w-lv">
+            <div><div class="field-label">1단 지지 깊이 (GL−m)</div><input class="fire-input" type="number" min="0" step="any" id="lv1" value="1.0" oninput="recalc()"/></div>
+            <div id="w-lv2"><div class="field-label">2단 지지 깊이 (GL−m)</div><input class="fire-input" type="number" min="0" step="any" id="lv2" value="3.0" oninput="recalc()"/></div>
+          </div>
+          <div class="sif-hint">상재하중은 지표 등분포하중으로 보고 토압계수를 곱해 수평토압으로 바꿉니다(KDS 1.7.2(4)⑧). 공사기간 2년 이상이면 할증 1.25 · 앵커 인발 안전율 2.5입니다.</div>
+        </div>
+
+        <div class="card">
+          <div class="card-header"><div class="card-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="6"/><rect x="3" y="9" width="18" height="6"/><rect x="3" y="15" width="18" height="6"/></svg></div><span class="card-title">지층 · 지하수</span></div>
+          <div id="layerBox"></div>
+          <div class="grid-2 mb8" style="margin-top:6px;">
+            <div><div class="field-label">지하수위 (GL−m)</div><input class="fire-input" type="number" min="0" step="any" id="zw" value="" placeholder="없으면 비움" oninput="recalc()"/></div>
+            <div></div>
+          </div>
+          <div class="sif-hint">지층 시작 깊이는 위에서부터 차례로 넣습니다(1층은 0). 포화 단위중량을 비우면 습윤 단위중량을 씁니다. 점착력 · 내부마찰각은 지반조사 자료로 정합니다(KDS 3.2.1(5)).</div>
+        </div>
+
+        <div class="card">
+          <div class="card-header"><div class="card-icon"><svg viewBox="0 0 24 24"><line x1="6" y1="2" x2="6" y2="22"/><line x1="18" y1="2" x2="18" y2="22"/><line x1="6" y1="8" x2="18" y2="8"/><line x1="6" y1="14" x2="18" y2="14"/></svg></div><span class="card-title">벽체</span></div>
+          <div class="grid-2 mb8">
+            <div><div class="field-label">엄지말뚝 규격</div><select class="fire-select" id="pile" onchange="recalc()"></select></div>
+            <div><div class="field-label">강종 (표 3.3-1)</div><select class="fire-select" id="grade" onchange="recalc()"><option value="275">SS275 · SM275 · SHP275(W)</option><option value="355">SM355 · SHP355W</option></select></div>
+          </div>
+          <div class="grid-2 mb8">
+            <div><div class="field-label">말뚝 간격 a (m)</div><input class="fire-input" type="number" min="0" step="any" id="a" value="1.8" oninput="recalc()"/></div>
+            <div><div class="field-label">근입깊이 D (m)</div><input class="fire-input" type="number" min="0" step="any" id="D" value="" placeholder="비우면 필요 근입" oninput="recalc()"/></div>
+          </div>
+          <div class="mb8"><div class="field-label">근입부 토압 작용 폭</div><select class="fire-select" id="pmode" onchange="recalc()"><option value="spacing">말뚝 간격 전체 (기본)</option><option value="flange">주동 = 플랜지 폭 · 수동 = 3 × 플랜지 폭 (보수적)</option></select></div>
+          <div class="grid-2 mb8">
+            <div><div class="field-label">흙막이 판 목재 (표 3.3-3)</div><select class="fire-select" id="wood" onchange="recalc()"></select></div>
+            <div><div class="field-label">흙막이 판 두께 (mm)</div><input class="fire-input" type="number" min="0" step="any" id="tLag" value="60" oninput="recalc()"/></div>
+          </div>
+          <div class="sif-hint">토사는 굴착저면 아래 최소 2 m를 근입합니다(KCS 21 30 00 3.6.2(4)). 말뚝 간격은 1~2 m입니다(3.6.1(1)). 근입부 토압 작용 폭은 KDS에 수치가 없어 고르게 했습니다. 고른 방식은 계산서에 적힙니다.</div>
+        </div>
+
+        <div class="card" id="w-sup">
+          <div class="card-header"><div class="card-icon"><svg viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12"/><polyline points="7 8 3 12 7 16"/><polyline points="17 8 21 12 17 16"/></svg></div><span class="card-title">지지구조</span></div>
+          <div class="grid-2 mb8">
+            <div><div class="field-label">띠장 규격</div><select class="fire-select" id="wale" onchange="recalc()"></select></div>
+            <div><div class="field-label" id="l-ws">버팀보 수평간격 (m)</div><input class="fire-input" type="number" min="0" step="any" id="ws" value="3.0" oninput="recalc()"/></div>
+          </div>
+          <div id="w-strut" class="grid-2 mb8">
+            <div><div class="field-label">버팀보 규격</div><select class="fire-select" id="strut" onchange="recalc()"></select></div>
+            <div><div class="field-label">버팀보 좌굴길이 (m)</div><input class="fire-input" type="number" min="0" step="any" id="sL" value="8" placeholder="중간말뚝 · 브레이싱 간격" oninput="recalc()"/></div>
+          </div>
+          <div id="w-anc">
+            <div class="grid-2 mb8">
+              <div><div class="field-label">앵커 경사각 (°)</div><input class="fire-input" type="number" min="0" step="any" id="ath" value="30" oninput="recalc()"/></div>
+              <div><div class="field-label">천공 지름 (mm)</div><input class="fire-input" type="number" min="0" step="any" id="adia" value="115" oninput="recalc()"/></div>
+            </div>
+            <div class="grid-2 mb8">
+              <div><div class="field-label">주면 마찰저항 τ (kPa)</div><input class="fire-input" type="number" min="0" step="any" id="tau" value="150" placeholder="정착지반 극한값" oninput="recalc()"/></div>
+              <div><div class="field-label">정착장 (m)</div><input class="fire-input" type="number" min="0" step="any" id="aLb" value="6" oninput="recalc()"/></div>
+            </div>
+            <div class="grid-2 mb8">
+              <div><div class="field-label">설계 자유장 (m)</div><input class="fire-input" type="number" min="0" step="any" id="aLf" value="4" oninput="recalc()"/></div>
+              <div><div class="field-label">자유장 여유 (m)</div><input class="fire-input" type="number" min="0" step="any" id="amar" value="1.5" oninput="recalc()"/></div>
+            </div>
+            <div class="grid-2 mb8">
+              <div><div class="field-label">강선 허용인장력 (kN)</div><input class="fire-input" type="number" min="0" step="any" id="tall" value="" placeholder="비우면 확인 필요" oninput="recalc()"/></div>
+              <div><div class="field-label">강재-그라우트 허용부착력 (kN/m)</div><input class="fire-input" type="number" min="0" step="any" id="tbond" value="" placeholder="비우면 확인 필요" oninput="recalc()"/></div>
+            </div>
+            <div class="sif-hint">주면 마찰저항은 정착지반의 극한값을 넣습니다. 시공 때 인발시험으로 확인해야 합니다(KDS 3.3.8(15)).</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-stack">
+        <div class="card">
+          <div class="card-header"><div class="card-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5L7 22l5-3 5 3-1.5-8.5"/></svg></div><span class="card-title">검토 결과</span></div>
+          <div id="cards"></div>
+        </div>
+        <div class="card">
+          <div class="card-header"><div class="card-icon"><svg viewBox="0 0 24 24"><polyline points="4 4 4 20 20 20"/><polyline points="4 6 14 14 4 20"/></svg></div><span class="card-title">토압도 · 단면</span></div>
+          <div id="svgBox" class="er-svg"></div>
+          <div id="stageBox"></div>
+        </div>
+        <div class="card">
+          <div class="card-header"><div class="card-icon"><svg viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/></svg></div><span class="card-title">법령 안내 · 유의사항</span></div>
+          <div id="lawBox"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div id="tab-result" class="tab-panel">
+    <div class="a4-export-bar no-print">
+      <span class="bar-lbl">📄 A4 출력 :</span>
+      <button class="mm-btn mm-btn-print" onclick="doPrint()">🖨️ 인쇄 / PDF 저장</button>
+      <button class="mm-btn mm-btn-jpg" id="btn-jpg" onclick="exportA4Jpg()">🖼️ JPG 저장</button>
+      <span style="font-size:11px;color:#64748b;margin-left:4px;">※ 인쇄 대화상자에서 "PDF로 저장" 선택 시 PDF 저장 가능</span>
+    </div>
+    <div class="a4-wrap" id="a4Wrap">
+      <div class="a4-scale-wrap" id="a4ScaleWrap">
+        <div class="a4-page sif-a4" id="a4Page">
+          <div class="a4-top-bar"></div>
+          <div class="a4-title"><h2>가설흙막이 구조계산서</h2></div>
+          <table class="a4-tbl a4-info-tbl">
+            <tbody>
+              <tr><td class="a4-th" style="width:100px;">사 업 명</td><td class="a4-td" colspan="3" id="r-projectName">-</td></tr>
+              <tr><td class="a4-th">발주자<br/>(건축주)</td><td class="a4-td" id="r-client">-</td><td class="a4-th" style="width:100px;">위 치</td><td class="a4-td" id="r-siteLoc">-</td></tr>
+              <tr><td class="a4-th">굴착 · 형식</td><td class="a4-td-c" id="r-sys">-</td><td class="a4-th">공사기간</td><td class="a4-td-c" id="r-years">-</td></tr>
+              <tr><td class="a4-th">벽 체</td><td class="a4-td-c" colspan="3" id="r-wall">-</td></tr>
+              <tr><td class="a4-th">지지구조</td><td class="a4-td-c" colspan="3" id="r-sup">-</td></tr>
+            </tbody>
+          </table>
+
+          <div class="a4-sub">1. 검토 결과 요약</div>
+          <table class="a4-tbl sif-tbl splitok">
+            <thead><tr><th style="width:34px;">No</th><th style="width:150px;">항 목</th><th style="width:120px;">계 산 값</th><th style="width:120px;">기 준</th><th style="width:60px;">판 정</th><th>근 거</th></tr></thead>
+            <tbody id="r-sum"></tbody>
+          </table>
+
+          <div class="a4-sub">2. 지층 · 설계조건</div>
+          <table class="a4-tbl sif-tbl splitok">
+            <thead><tr><th style="width:80px;">지 층</th><th style="width:70px;">깊 이</th><th>γ / γsat (kN/㎥)</th><th>c (kPa)</th><th>φ (°)</th><th>Ka</th><th>Kp</th></tr></thead>
+            <tbody id="r-layer"></tbody>
+          </table>
+          <div class="a4-note" id="r-cond"></div>
+
+          <div class="a4-sub">3. 토압 · 단면력</div>
+          <div class="er-a4fig" id="r-svg"></div>
+          <table class="a4-tbl sif-tbl splitok">
+            <thead><tr><th style="width:220px;">단 계</th><th>최대 휨모멘트 (kN·m/본)</th><th>최대 전단력 (kN/본)</th><th>지지점 반력 (kN/본)</th></tr></thead>
+            <tbody id="r-stage"></tbody>
+          </table>
+
+          <div class="a4-sub">4. 부재 · 안정 검토</div>
+          <table class="a4-tbl sif-tbl splitok">
+            <thead><tr><th style="width:120px;">항 목</th><th>계 산 식</th><th style="width:96px;">결 과</th><th style="width:54px;">판 정</th></tr></thead>
+            <tbody id="r-calc"></tbody>
+          </table>
+
+          <div class="a4-sub">유의사항</div>
+          <div class="a4-note" id="r-notes"></div>
+
+          <div class="a4-sub">적용 기준 및 법령 (2026-12-27 확인)</div>
+          <div class="a4-law">
+            · KDS 21 30 00 가설흙막이 설계기준 (2024, kcsc.re.kr) 1.7.2 · 3.1.2 · 3.2.1 표 3.2-1 · 3.3.1 표 3.3-1 · 표 3.3-3 · 3.3.2 · 3.3.4 · 3.3.5 · 3.3.6 · 3.3.8<br/>
+            · 「건축법 시행규칙」(2026-02-27 시행) 제26조제1항 · 별표 7<br/>
+            · 「건설기술 진흥법」(2025-10-01 시행) 제48조제5항, 같은 법 시행령(2026-06-09 시행) 제101조의2
+          </div>
+
+          <div class="a4-sign">
+            <p class="a4-sign-submit">위와 같이 가설흙막이 구조를 검토하였습니다. (설계 단계 검토용 — 관계전문가 확인 대상)</p>
+            <p class="a4-sign-date" id="r-date2">-</p>
+            <div class="a4-sign-supervisor"><span class="name">작 성 자 :</span><span class="hint" id="r-sign-name">(주)대성건축사사무소 김만민</span></div>
+          </div>
+          <div class="a4-footer">
+            <div class="a4-bot-bar"></div>
+            <div class="a4-footer-ver">가설흙막이 구조계산서 [MANMIN-Ver6.1] · KDS 21 30 00 (2024) · 법령 2026-12-27 확인</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div id="tab-reference" class="tab-panel">
+    <div class="ref-two-col mb16">
+      <div class="ref-block">
+        <div class="ref-block-header"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>법령 근거</div>
+        <div class="ref-block-body">
+          <div class="bc-ref"><div class="sif-rt">흙막이 설치 기준</div><div class="sif-rd">「건축법 시행규칙」 제26조제1항제3호 — 깊이 1.5 m 이상 굴착 시 토압에 안전한 흙막이(별표 7 경사 이하로 굴착하는 등의 경우 제외), 제4호 — 점검 · 보강 · 배수</div></div>
+          <div class="bc-ref"><div class="sif-rt">관계전문가 확인</div><div class="sif-rd">「건설기술 진흥법 시행령」 제101조의2제1항제3호 — 높이 2 m 이상 흙막이 지보공, 제3항 — 시공상세도면 · 관계전문가 서명 구조계산서 제출</div></div>
+          <div class="bc-ref"><div class="sif-rt">가설구조물 구조검토</div><div class="sif-rd">「건설기술 진흥법」 제48조제5항 — 설계도서 작성 때 가설구조물을 포함한 구조검토</div></div>
+          <div class="bc-ref"><div class="sif-rt">이어서 볼 도구</div><div class="sif-rd"><a href="https://manminkim-eng.github.io/Pre-Construction-Duties/" target="_blank" rel="noopener">착공 전 의무 판정</a> · <a href="https://manminkim-eng.github.io/tomog-ongbyeog/" target="_blank" rel="noopener">옹벽 안전성 검토</a></div></div>
+        </div>
+      </div>
+      <div class="ref-block">
+        <div class="ref-block-header"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 3v18"/></svg>토질별 굴착 경사도 (건축법 시행규칙 별표 7)</div>
+        <div class="ref-block-body">
+          <table class="sif-ref-tbl"><thead><tr><th>토질</th><th>경사도</th></tr></thead><tbody>
+            <tr><td>경암</td><td>1 : 0.5</td></tr><tr><td>연암</td><td>1 : 1.0</td></tr><tr><td>모래</td><td>1 : 1.8</td></tr><tr><td>모래질흙</td><td>1 : 1.2</td></tr>
+            <tr><td>사력질흙, 암괴 또는 호박돌이 섞인 모래질흙</td><td>1 : 1.2</td></tr><tr><td>점토, 점성토</td><td>1 : 1.2</td></tr><tr><td>암괴 또는 호박돌이 섞인 점성토</td><td>1 : 1.5</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <div class="ref-two-col mb16">
+      <div class="ref-block">
+        <div class="ref-block-header"><svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>가설흙막이 안전율 (KDS 21 30 00 표 3.2-1)</div>
+        <div class="ref-block-body">
+          <table class="sif-ref-tbl"><thead><tr><th>조건</th><th>안전율</th><th>비고</th></tr></thead><tbody>
+            <tr><td>지반의 지지력</td><td>2.0</td><td>극한지지력</td></tr><tr><td>활동</td><td>1.5</td><td></td></tr><tr><td>전도</td><td>2.0</td><td></td></tr><tr><td>사면안정</td><td>1.1</td><td>1년 미만 단기</td></tr>
+            <tr><td>근입깊이</td><td>1.2</td><td>수동 · 주동토압 모멘트비</td></tr><tr><td>보일링</td><td>1.5 / 2.0</td><td>사질토, 2년 미만 / 이상</td></tr><tr><td>히빙</td><td>1.5</td><td>점성토</td></tr><tr><td>지반앵커</td><td>1.5 / 2.5</td><td>2년 미만 / 이상, 인발</td></tr>
+          </tbody></table>
+          <div class="sif-rd" style="margin-top:6px;">※ 발주처 기준이 있으면 그 기준을 우선합니다(KDS 3.2.1(6)).</div>
+        </div>
+      </div>
+      <div class="ref-block">
+        <div class="ref-block-header"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 3v18"/></svg>강재 허용응력 (KDS 21 30 00 표 3.3-1, MPa · 할증 1.5 포함)</div>
+        <div class="ref-block-body">
+          <table class="sif-ref-tbl"><thead><tr><th>구분</th><th>SS275 · SM275 · SHP275(W)</th><th>SM355 · SHP355W</th></tr></thead><tbody>
+            <tr><td>축방향인장 · 휨인장</td><td>240</td><td>315</td></tr>
+            <tr><td>축방향압축</td><td>L/r ≤ 20 : 240<br/>≤ 90 : 240 − 1.5(L/r − 20)<br/>&gt; 90 : 1,900,000 / (6,000 + (L/r)²)</td><td>L/r ≤ 16 : 315<br/>≤ 80 : 315 − 2.2(L/r − 16)<br/>&gt; 80 : 1,900,000 / (4,500 + (L/r)²)</td></tr>
+            <tr><td>휨압축</td><td>L/b ≤ 4.5 : 240<br/>≤ 30 : 240 − 2.9(L/b − 4.5)</td><td>L/b ≤ 4.0 : 315<br/>≤ 27 : 315 − 4.3(L/b − 4.0)</td></tr>
+            <tr><td>전단</td><td>135</td><td>180</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script>const GW=9.81,DZ=.005,HSEC={"H-250×250×9×14":{d:250,b:250,tw:9,tf:14,A:92.18,Ix:10800,Zx:867,Iy:3650,ry:6.29,w:72.4},"H-300×300×10×15":{d:300,b:300,tw:10,tf:15,A:119.8,Ix:20400,Zx:1360,Iy:6750,ry:7.51,w:94},"H-300×305×15×15":{d:300,b:305,tw:15,tf:15,A:134.8,Ix:21500,Zx:1440,Iy:7100,ry:7.26,w:106},"H-350×350×12×19":{d:350,b:350,tw:12,tf:19,A:173.9,Ix:40300,Zx:2300,Iy:13600,ry:8.84,w:137},"H-400×400×13×21":{d:400,b:400,tw:13,tf:21,A:218.7,Ix:66600,Zx:3330,Iy:22400,ry:10.1,w:172}},STEEL={275:{ft:240,fv:135,fp:360,ca:[20,90,1.5,6e3],ba:[4.5,30,2.9]},355:{ft:315,fv:180,fp:465,ca:[16,80,2.2,4500],ba:[4,27,4.3]}},WOOD={pine:{nm:"소나무 · 해송 · 낙엽송 · 노송나무 · 솔송나무 · 미송",fb:9,fc:8,fv:.7},cedar:{nm:"삼나무 · 가문비나무 · 미삼나무 · 전나무",fb:7,fc:6,fv:.5},oak:{nm:"참나무",fb:13,fc:9,fv:1.4},chest:{nm:"밤나무 · 느티나무 · 졸참나무 · 너도밤나무",fb:10,fc:7,fv:1}},r3=t=>Math.round(1e3*t)/1e3,rad=t=>t*Math.PI/180,kaOf=t=>Math.pow(Math.tan(rad(45-t/2)),2),kpOf=t=>Math.pow(Math.tan(rad(45+t/2)),2);function upFactor(t){return t>=2?1.25:1.5}function scale15(t,a){return t/1.5*a}function fcaTable(t,a){const e=STEEL[t],[n,s,l,c]=e.ca;return a<=n?e.ft:a<=s?e.ft-l*(a-n):19e5/(c+a*a)}function fbaTable(t,a){const e=STEEL[t],[n,s,l]=e.ba;return a<=n?e.ft:a<=s?e.ft-l*(a-n):null}function woodBuck(t,a){return a<=100?t*(1-.007*a):.3*t/Math.pow(a/100,2)}function layerAt(t,a){let e=t[0];for(const n of t)a>=n.top-1e-9&&(e=n);return e}function sigmaV(t,a,e,n,s){let l=s,c=n;for(;c<a-1e-9;){const n=layerAt(t,c+1e-9),s=t.find(t=>t.top>c+1e-9);let o=Math.min(a,s?s.top:1/0);null!=e&&c<e&&o>e&&(o=e);l+=(null!=e&&c>=e-1e-9?(n.gs||n.g)-GW:n.g)*(o-c),c=o}return l}function pAct(t,a,e,n){const s=layerAt(t,a+1e-9),l=kaOf(s.phi);return Math.max(0,l*sigmaV(t,a,e,0,n)-2*s.c*Math.sqrt(l))}function pPas(t,a,e,n){if(a<=n)return 0;const s=layerAt(t,a+1e-9),l=kpOf(s.phi);return l*sigmaV(t,a,null==e?null:Math.max(e,n),n,0)+2*s.c*Math.sqrt(l)}function pWat(t,a,e){return null==a||t<=a?0:t<=e?GW*(t-a):GW*Math.max(0,e-a)}function widths(t,a,e){return"flange"===t.pmode&&a>e?{wa:t.bf,wp:Math.min(3*t.bf,t.a)}:{wa:t.a,wp:t.a}}function cantilever(t){const{L:a,H:e,q:n,zw:s}=t,l=l=>(pAct(a,l,s,n)+pWat(l,s,e))*widths(t,l,e).wa,c=n=>pPas(a,n,s,e)*widths(t,n,e).wp;function o(t){const a=e+t;let n=0,s=0;for(let t=DZ/2;t<a;t+=DZ)n+=l(t)*(a-t)*DZ,s+=c(t)*(a-t)*DZ;return{Ma:n,Mp:s,fs:s/n}}let r=null;for(let t=.1;t<=4*e+10;t+=.01)if(o(t).fs>=1.2){r=r3(t);break}const i=null!=t.D?t.D:r,f=null!=i?o(i):null;let u=0,d=0,m=0,p=0,$=0;const h=e+(i||0);for(let t=DZ/2;t<h;t+=DZ){u+=(l(t)-c(t))*DZ,d+=u*DZ,d>m&&(m=d,p=t),Math.abs(u)>$&&t<=p+DZ&&($=Math.abs(u))}return{Dreq:r,D:i,fs:f?r3(f.fs):null,Ma:f?f.Ma:null,Mp:f?f.Mp:null,Mmax:m,zM:r3(p),Vmax:$}}function beamSupports(t,a,e){const n=[...a,e],s=n.map(()=>0);let l=0,c=0,o=0,r=0,i=0;for(let a=DZ/2;a<n[0];a+=DZ){r+=t(a)*DZ,i+=r*DZ}s[0]+=r,i>l&&(l=i,o=n[0]),c=Math.max(c,r);for(let a=0;a<n.length-1;a++){const e=n[a],r=n[a+1],i=r-e;let f=0,u=0;for(let a=e+DZ/2;a<r;a+=DZ){const n=t(a)*DZ;f+=n*(r-a)/i,u+=n*(a-e)/i}s[a]+=f,s[a+1]+=u,c=Math.max(c,f,u);let d=f,m=0;for(let a=e+DZ/2;a<r;a+=DZ)d-=t(a)*DZ,m+=d*DZ,m>l&&(l=m,o=a)}return{R:s,Mmax:l,Vmax:c,zM:r3(o)}}function peck(t){const{L:a,H:e,q:n}=t;let s=0,l=0,c=0;for(let t=DZ/2;t<e;t+=DZ){const e=layerAt(a,t);s+=e.g*DZ,l+=e.c*DZ,c+=e.phi*DZ}const o=s/e,r=l/e,i=c/e;if(i>=r/2){const t=.65*kaOf(i)*(o*e+n);return{kind:"사질토",p:()=>t,pmax:t,g:o,c:r,phi:i}}const f=o*e/Math.max(r,1e-6);if(f>4){const t=Math.max(o*e*(1-4*r/(o*e)),.3*o*e);return{kind:"연약~중간 점토(γH/c>4)",p:a=>a<.25*e?t*a/(.25*e):t,pmax:t,g:o,c:r,phi:i,Ns:f}}const u=.4*o*e;return{kind:"굳은 균열 점토(γH/c≤4)",p:t=>t<.25*e?u*t/(.25*e):t>.75*e?u*(e-t)/(.25*e):u,pmax:u,g:o,c:r,phi:i,Ns:f}}function supported(t){const{L:a,H:e,q:n,zw:s,lv:l}=t,c=[],o=l=>(pAct(a,l,s,n)+pWat(l,s,e))*t.a;l.forEach((o,r)=>{const i=Math.min(e,o+1),f=l.slice(0,r);if(0===r){const a=cantilever({...t,H:i,D:null});c.push({nm:`1단계 굴착 ${r3(i)} m (지지점 설치 전, 자립)`,Mmax:a.Mmax,Vmax:a.Vmax,R:[],zM:a.zM,Dst:a.Dreq})}else{const e=beamSupports(e=>(pAct(a,e,s,n)+pWat(e,s,i))*t.a,f,i);c.push({nm:`${r+1}단계 굴착 ${r3(i)} m (${r}단 설치)`,...e})}});const r=peck(t),i=beamSupports(a=>(r.p(a)+pWat(a,s,e))*t.a,l,e);c.push({nm:`최종 굴착 ${e} m (경험토압 ${r.kind})`,...i,final:!0});const f=e<6||null!=s&&s<=e;if(f){const t=beamSupports(o,l,e);c.push({nm:`최종 굴착 ${e} m (Rankine 삼각형 · 비교)`,...t,final:!0})}const u=l[l.length-1],d=l=>(pAct(a,l,s,n)+pWat(l,s,e))*widths(t,l,e).wa,m=n=>pPas(a,n,s,e)*widths(t,n,e).wp;function p(t){let a=0,n=0;for(let s=u+DZ/2;s<e+t;s+=DZ)a+=d(s)*(s-u)*DZ,n+=m(s)*(s-u)*DZ;return{Ma:a,Mp:n,fs:n/a}}let $=null;for(let t=.1;t<=3*e+10;t+=.01)if(p(t).fs>=1.2){$=r3(t);break}const h=null!=t.D?t.D:$,b=null!=h?p(h):null,w=c.reduce((t,a)=>a.Mmax>t.Mmax?a:t,c[0]),v=l.map((t,a)=>Math.max(...c.map(t=>t.R&&null!=t.R[a]?t.R[a]:0)));return{stages:c,peck:r,peckOut:f,Dreq:$,D:h,fs:b?r3(b.fs):null,Ma:b?b.Ma:null,Mp:b?b.Mp:null,Mmax:w.Mmax,Vmax:Math.max(...c.map(t=>t.Vmax)),gov:w.nm,Rmax:v}}function chkPile(t,a,e,n){const s=t.sec,l=t.k,c=t.g,o=(s.Zx,1e3*a/s.Zx),r=1e3*t.Lb/s.b,i=fbaTable(c,r),f=null==i?null:scale15(i,l),u=1e3*e/((s.d-2*s.tf)*s.tw),d=scale15(STEEL[c].fv,l),m=10*n/s.A,p=100*t.Lk/s.ry,$=scale15(fcaTable(c,p),l);return{fb:o,fba:f,lb:r,tau:u,fva:d,fc:m,fca:$,lr:p,comb:null==f?null:m/$+o/f}}function chkLag(t,a){const e=t.a-t.bf,n=WOOD[t.wood],s=t.k,l=a*e*e/8,c=a*e/2,o=n.fb*s,r=n.fv*s,i=Math.sqrt(6*l*1e6/(1e3*o)),f=1.5*c*1e3/(1e3*r),u=Math.max(i,f),d=t.tLag;return{Ls:e,M:l,V:c,fb:o,fv:r,tb:i,tv:f,treq:u,t:d,sb:6*l*1e6/(1e3*d*d),sv:1.5*c*1e3/(1e3*d)}}function chkWale(t,a){const e=t.wsec,n=t.k,s=t.g,l=a/t.a,c=t.ws,o=l*c*c/8,r=l*c/2,i=1e3*o/e.Zx,f=1e3*c/e.b,u=fbaTable(s,f);return{w:l,Ls:c,M:o,V:r,fb:i,fba:null==u?null:scale15(u,n),lb:f,tau:1e3*r/((e.d-2*e.tf)*e.tw),fva:scale15(STEEL[s].fv,n)}}function chkStrut(t,a){const e=t.ssec,n=t.k,s=t.g,l=a/t.a*t.ws,c=t.sL,o=9.81*e.w/1e3*c*c/8,r=10*l/e.A,i=100*c/e.ry,f=scale15(fcaTable(s,i),n),u=1e3*o/e.Zx,d=1e3*c/e.b,m=fbaTable(s,d),p=null==m?null:scale15(m,n);return{N:l,M:o,fc:r,fca:f,lr:i,fb:u,fba:p,lb:d,comb:null==p?null:r/f+u/p}}function chkAnchor(t,a,e,n){const s=rad(t.ath),l=a/t.a*t.ws,c=l/Math.cos(s),o=t.years>=2?2.5:1.5,r=o*c/(Math.PI*t.adia*t.tau),i=t.tbond?c/t.tbond:null,f=Math.max(r,i||0),u=Math.PI*t.adia*t.tau*t.aLb/c,d=t.H,m=Math.tan(rad(45-n/2)),p=(d-e)*m/(Math.cos(s)+m*Math.sin(s)),$=p+t.amar;return{Th:l,T:c,Tv:c*Math.sin(s),fsReq:o,Lb_req:r,Lb_bond:i,Lbreq:f,fs:u,sFail:p,Lfreq:$,tendon:t.tall?c/t.tall:null}}function boiling(t,a){const{L:e,H:n,zw:s}=t;if(null==s||s>=n)return null;const l=layerAt(e,n+.01);if("sand"!==l.type)return null;const c=n-s,o=(l.gs||l.g)-GW,r=2*o*a/(GW*c),i=o/GW/(c/(c+2*a));return{hw:c,gsub:o,fsT:r,fsI:i,fs:Math.min(r,i)}}function heaving(t,a,e){const{L:n,H:s,q:l}=t,c=layerAt(n,s+.01);if("clay"!==c.type||!(c.c>0))return null;let o=0;for(let t=DZ/2;t<s;t+=DZ)o+=layerAt(n,t).g*DZ;const r=o/s,i=t.B,f=c.c,u=i>0?5.7*f/(s*(r-f/(.7*i))+l):null,d=s-e+a,m=Math.asin(Math.min(1,(s-e)/d)),p=f*d*d*(Math.PI/2+m)/((r*s+l)*d*d/2);return{c:f,g:r,B:i,fsB:u,x:d,al:m,fsM:p,fs:null==u?p:Math.min(u,p)}}function lawNote(t){const a=[];return t<1.5?a.push({k:"info",t:"굴착깊이 1.5 m 미만 — 「건축법 시행규칙」 제26조제1항제3호의 흙막이 설치 기준 미만. 별표 7 경사도로 비탈면 굴착을 검토하세요."}):a.push({k:"ok",t:"굴착깊이 1.5 m 이상 — 「건축법 시행규칙」 제26조제1항제3호: 토압에 안전한 흙막이 설치(별표 7 경사 이하로 굴착하는 등의 경우 제외)."}),t>=2&&a.push({k:"warn",t:"높이 2 m 이상 흙막이 지보공 — 「건설기술 진흥법 시행령」 제101조의2제1항제3호: 관계전문가 구조 안전성 확인 대상(건설사업자 등 해당 여부 확인). 이 계산서는 설계 단계 검토용입니다."}),t>6&&a.push({k:"warn",t:"굴착깊이 6 m 초과 — 이 도구의 권장 범위(1.5~6 m)를 넘습니다. 탄소성 · 수치해석 검토를 권합니다."}),t>=10&&a.push({k:"warn",t:"굴착깊이 10 m 이상 — 지하안전평가 · 안전관리계획 대상 여부를 확인하세요(착공 전 의무 판정 도구)."}),a}function run(t){const a=t.layers.slice().sort((t,a)=>t.top-a.top),e=HSEC[t.pile]||t.pileCustom,n=upFactor(t.years),s={L:a,H:t.H,q:t.q||0,zw:""===t.zw||null==t.zw?null:+t.zw,a:t.a,bf:e.b/1e3,pmode:t.pmode||"spacing",D:null==t.D||""===t.D?null:+t.D,lv:(t.lv||[]).slice().sort((t,a)=>t-a),years:t.years,k:n},l={law:lawNote(t.H),k:n,sec:e,notes:[]};t.H<6&&l.notes.push("경험토압 분포는 굴착 6 m 이상 · 버팀대 지지 현장 계측 기반입니다(KDS 1.7.2(3)②). 얕은 굴착에서는 단계별 삼각형 토압과 함께 비교합니다."),null!=s.zw&&s.zw<t.H&&l.notes.push("비차수 벽체의 수압은 유선망 · 수치해석으로 구해야 합니다(KDS 1.7.2(4)⑤). 이 도구는 침투를 무시한 정수압(굴착측 수위 = 굴착면)으로 계산합니다.");let c="cant"===t.sys?cantilever(s):supported(s);const o="rock"!==layerAt(a,t.H+.01).type;if(l.Dmin=o?2:null,null==s.D&&null!=c.Dreq&&o&&c.Dreq<2){const a=c.Dreq;s.D=2,c="cant"===t.sys?cantilever(s):supported(s),c.Dreq=a,c.byMin=!0}(t.a<1||t.a>2)&&l.notes.push("엄지말뚝 간격은 1~2 m 범위로 합니다(KCS 21 30 00 3.6.1(1))."),l.main=c,l.sys=t.sys;const r=c.D;null==r&&l.notes.push("근입깊이를 늘려도 안전율 1.2를 확보할 수 없습니다(KDS 3.2.1(4)). 점성토는 4c < γH + q 이면 근입으로 안정이 확보되지 않습니다 — 지지 형식 · 지반 보강을 검토하세요.");const i="cant"===t.sys?Math.max(...Array.from({length:Math.ceil(t.H/DZ)},(e,n)=>pAct(a,n*DZ,s.zw,s.q)+pWat(n*DZ,s.zw,t.H))):Math.max(c.peck.pmax,...Array.from({length:Math.ceil(t.H/DZ)},(t,e)=>pAct(a,e*DZ,s.zw,s.q)))+(null!=s.zw&&s.zw<t.H?GW*(t.H-s.zw):0),f="cant"===t.sys?t.H:Math.max(s.lv[0],...s.lv.map((a,e)=>(s.lv[e+1]||t.H)-a)),u=(t.sys,0);if(l.pile=chkPile({sec:e,k:n,g:t.grade,Lb:f,Lk:f},c.Mmax,c.Vmax,u),l.lag=chkLag({a:t.a,bf:s.bf,wood:t.wood,k:n,tLag:t.tLag},i),"cant"!==t.sys){const o=Math.max(...c.Rmax);if(l.wale=chkWale({wsec:HSEC[t.wale],k:n,g:t.grade,a:t.a,ws:t.ws},o),"anchor1"===t.sys){let r=0;for(let e=DZ/2;e<t.H;e+=DZ)r+=layerAt(a,e).phi*DZ;l.anchor=chkAnchor({ath:t.ath,a:t.a,ws:t.ws,years:t.years,adia:t.adia,tau:t.tau,tbond:t.tbond,aLb:t.aLb,H:t.H,amar:t.amar,tall:t.tall},o,s.lv[0],r/t.H),l.anchor.aLf=null==t.aLf?null:+t.aLf,l.pile=chkPile({sec:e,k:n,g:t.grade,Lb:f,Lk:f},c.Mmax,c.Vmax,l.anchor.Tv)}else l.strut=chkStrut({ssec:HSEC[t.strut],k:n,g:t.grade,a:t.a,ws:t.ws,sL:t.sL},o)}const d="cant"===t.sys?t.H:s.lv[s.lv.length-1];return l.boil=null!=r?boiling(s,r):null,l.heave=null!=r?heaving({...s,B:t.B},r,d):null,"rock"===layerAt(a,t.H+.01).type&&l.notes.push("굴착저면이 풍화암 이상이면 히빙 · 보일링 검토를 생략할 수 있습니다(KDS 3.2.1(3))."),l}"undefined"!=typeof module&&module.exports&&(module.exports={run:run,cantilever:cantilever,supported:supported,peck:peck,pAct:pAct,pPas:pPas,pWat:pWat,fcaTable:fcaTable,fbaTable:fbaTable,woodBuck:woodBuck,kaOf:kaOf,kpOf:kpOf,chkLag:chkLag,chkWale:chkWale,chkStrut:chkStrut,chkAnchor:chkAnchor,boiling:boiling,heaving:heaving,lawNote:lawNote,HSEC:HSEC,STEEL:STEEL,WOOD:WOOD});const $=t=>document.getElementById(t);function getTodayISO(){const t=new Date;return t.getFullYear()+"-"+String(t.getMonth()+1).padStart(2,"0")+"-"+String(t.getDate()).padStart(2,"0")}function formatDateKR(t){if(!t)return"";const[a,e,n]=t.split("-");return`${a}. ${e}. ${n}`}function numN(t){const a=$(t),e=a?String(a.value).replace(/,/g,"").trim():"";if(""===e)return null;const n=parseFloat(e);return isFinite(n)&&n>=0?n:null}function valOf(t){const a=$(t);return a?a.value.trim():""}function chk(t){const a=$(t);return!(!a||!a.checked)}function esc(t){return String(null==t?"":t).replace(/[&<>"]/g,t=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[t]))}const f1=t=>null!=t&&isFinite(t)?(Math.round(10*t)/10).toLocaleString("ko-KR",{minimumFractionDigits:1,maximumFractionDigits:1}):"—",f2=t=>null!=t&&isFinite(t)?(Math.round(100*t)/100).toFixed(2):"—",f3=t=>null!=t&&isFinite(t)?(Math.round(1e3*t)/1e3).toFixed(3):"—",SYS_NM={cant:"자립식",strut1:"버팀보 1단",strut2:"버팀보 2단",anchor1:"지반앵커 1단"},TYPE_NM={sand:"사질토",clay:"점성토",rock:"풍화암 이상"},OK_TXT={1:"O.K",0:"N.G",q:"확인 필요",h:"입력 필요"},opts=(t,a)=>{$(t).innerHTML=a.map(t=>`<option value="${t.v}">${esc(t.nm)}</option>`).join("")},LAY0=[{nm:"모래",type:"sand",top:0,g:18,gs:19,c:0,phi:30},{nm:"풍화토",type:"sand",top:"",g:19,gs:20,c:10,phi:32},{nm:"풍화암",type:"rock",top:"",g:21,gs:22,c:30,phi:35}];function inputOf(){const t=[],a=[];for(let e=1;e<=3;e++){if(e>1&&!chk(`L${e}on`))continue;const n=1===e?0:numN(`L${e}top`),s=numN(`L${e}g`),l=numN(`L${e}c`),c=numN(`L${e}phi`),o=numN(`L${e}gs`);null!=n&&null!=s&&null!=l&&null!=c?t.push({nm:valOf(`L${e}nm`)||`${e}층`,type:valOf(`L${e}type`),top:n,g:s,gs:o||null,c:l,phi:c}):a.push(`${e}층 지반정수`)}const e=valOf("sys"),n=[];if("cant"!==e){const t=numN("lv1");null==t?a.push("1단 지지 깊이"):n.push(t)}if("strut2"===e){const t=numN("lv2");null==t?a.push("2단 지지 깊이"):n.push(t)}const s={H:numN("H"),q:numN("q")||0,years:numN("years"),B:numN("B"),sys:e,lv:n,layers:t,zw:numN("zw"),pile:valOf("pile"),grade:valOf("grade"),a:numN("a"),D:numN("D"),pmode:valOf("pmode"),wood:valOf("wood"),tLag:numN("tLag"),wale:valOf("wale"),strut:valOf("strut"),ws:numN("ws"),sL:numN("sL"),ath:numN("ath"),adia:null==numN("adia")?null:numN("adia")/1e3,tau:numN("tau"),aLb:numN("aLb"),aLf:numN("aLf"),tbond:numN("tbond"),amar:numN("amar")||0,tall:numN("tall")};[["H","굴착깊이"],["years","공사기간"],["a","말뚝 간격"],["tLag","흙막이 판 두께"]].forEach(([t,e])=>{s[t]>0||a.push(e)}),"cant"!==e&&(s.ws>0||a.push("anchor1"===e?"앵커 수평간격":"버팀보 수평간격")),!e.startsWith("strut")||s.sL>0||a.push("버팀보 좌굴길이"),"anchor1"===e&&[["ath","앵커 경사각"],["adia","천공 지름"],["tau","주면 마찰저항"],["aLb","정착장"]].forEach(([t,e])=>{s[t]>0||a.push(e)});const l=[];if(t.length){t.sort((t,a)=>t.top-a.top);for(let a=1;a<t.length;a++)t[a].top<=t[a-1].top&&l.push("지층 시작 깊이가 차례대로가 아닙니다")}return s.H>0&&(n.forEach((t,a)=>{t>0&&t<s.H||l.push(`${a+1}단 지지 깊이는 0과 굴착깊이 사이여야 합니다`)}),2===n.length&&n[1]<=n[0]&&l.push("2단 지지 깊이는 1단보다 깊어야 합니다")),s.a>0&&HSEC[s.pile]&&s.a<=HSEC[s.pile].b/1e3&&l.push("말뚝 간격이 플랜지 폭보다 작습니다"),{i:s,miss:a,warn:l}}function itemsOf(t,a){const e=[],n=t.main,s=t.pile,l=t.lag,c=(t,a,n,s,l,c)=>e.push({nm:t,val:a,lim:n,ok:s,ref:l,calc:c||""});if(null!=n.D&&null!=t.Dmin&&c("최소 근입",`${f2(n.D)} m${n.byMin?" (최소값 채택)":""}`,"≥ 2.00 m (토사)",n.D>=t.Dmin?1:0,"KCS 21 30 00 3.6.2(4)",n.byMin?`안정 필요 근입 ${f2(n.Dreq)} m < 최소 2.0 m → 2.0 m 채택`:"굴착저면 아래 토사 근입"),null==n.D?c("근입깊이","확보 불가","FS ≥ 1.2",0,"KDS 3.2.1(4)","근입을 늘려도 수동/주동 모멘트비 1.2 미만"):c("근입깊이",`D ${f2(n.D)} m · FS ${f2(n.fs)}`,"FS ≥ 1.2"+(null==a.D?" (필요 근입)":` · 필요 ${null==n.Dreq?"—":f2(n.Dreq)} m`),n.fs>=1.2?1:0,"KDS 3.2.1(4) · 표 3.2-1",`Mp / Ma = ${f1(n.Mp)} / ${f1(n.Ma)} = ${f3(n.fs)}`),c("엄지말뚝 휨",`${f1(s.fb)} MPa`,null==s.fba?"L/b 범위 밖":`${f1(s.fba)} MPa`,null==s.fba?"q":s.fb<=s.fba?1:0,"KDS 3.3.2(2) · 표 3.3-1",`fb = M / Zx = ${f1(n.Mmax)}×10⁶ / ${t.sec.Zx}×10³ · L/b = ${f1(s.lb)}`),c("엄지말뚝 전단",`${f1(s.tau)} MPa`,`${f1(s.fva)} MPa`,s.tau<=s.fva?1:0,"KDS 3.3.2(1)① · 표 3.3-1",`τ = V / Aw = ${f1(n.Vmax)}×10³ / ${f1((t.sec.d-2*t.sec.tf)*t.sec.tw)}`),"anchor1"===a.sys&&c("엄지말뚝 합성",f3(s.comb),"≤ 1.0",null==s.comb?"q":s.comb<=1?1:0,"KDS 3.3.2(1)②",`fc/fca + fb/fba = ${f1(s.fc)}/${f1(s.fca)} + ${f1(s.fb)}/${f1(s.fba)}`),c("흙막이 판 두께",`${f1(l.t)} mm`,`≥ ${f1(l.treq)} mm`,l.t>=l.treq?1:0,"KDS 3.3.2(2)④ · 3.3.4 · 표 3.3-3",`p ${f1(t.lagP)} kPa · 지간 ${f2(l.Ls)} m · 휨 ${f1(l.tb)} · 전단 ${f1(l.tv)} mm (허용 ${f1(l.fb)} · ${f2(l.fv)} MPa)`),t.wale){const a=t.wale;c("띠장 휨",`${f1(a.fb)} MPa`,null==a.fba?"L/b 범위 밖":`${f1(a.fba)} MPa`,null==a.fba?"q":a.fb<=a.fba?1:0,"KDS 3.3.5(3) · 표 3.3-1",`w ${f1(a.w)} kN/m · L ${f2(a.Ls)} m · M = wL²/8 = ${f1(a.M)} kN·m`),c("띠장 전단",`${f1(a.tau)} MPa`,`${f1(a.fva)} MPa`,a.tau<=a.fva?1:0,"KDS 3.3.5(5)",`V = wL/2 = ${f1(a.V)} kN · 웨브 단면`)}if(t.strut){const a=t.strut;c("버팀보 합성",f3(a.comb),"≤ 1.0",null==a.comb?"q":a.comb<=1?1:0,"KDS 3.3.6(1)⑤ · 표 3.3-1",`N ${f1(a.N)} kN · fc ${f1(a.fc)}/${f1(a.fca)} (L/r ${f1(a.lr)}) + fb ${f1(a.fb)}/${f1(a.fba)}`)}if(t.anchor){const e=t.anchor;c("앵커 인발",`FS ${f2(e.fs)}`,`≥ ${e.fsReq}`,e.fs>=e.fsReq?1:0,"KDS 3.3.8 · 표 3.2-1",`T = ${f1(e.T)} kN · πDτLb / T = π×${a.adia}×${a.tau}×${a.aLb} / ${f1(e.T)}`),c("앵커 정착장",`${f2(a.aLb)} m`,`≥ ${f2(e.Lbreq)} m`,a.aLb>=e.Lbreq?1:0,"KDS 3.3.8(10)",`마찰저항장 FS·T / (πDτ) = ${e.fsReq}×${f1(e.T)} / (π×${a.adia}×${a.tau}) = ${f2(e.Lb_req)} m${null!=e.Lb_bond?` · 부착저항장 T / 허용부착력 = ${f1(e.T)} / ${f1(a.tbond)} = ${f2(e.Lb_bond)} m → 큰 값`:""}`),null==e.Lb_bond&&c("앵커 부착저항장","입력 필요","강재-그라우트 허용부착력","q","KDS 3.3.8(10)","마찰저항장과 부착저항장 중 큰 값으로 정착장을 정합니다 — 허용부착력(kN/m)을 넣으면 판정"),c("앵커 자유장",null==e.aLf?`필요 ${f2(e.Lfreq)} m`:`${f2(e.aLf)} m`,`≥ ${f2(e.Lfreq)} m`,null==e.aLf?"q":e.aLf>=e.Lfreq?1:0,"KDS 3.3.8(9)",`파괴면까지 ${f2(e.sFail)} m + 여유 ${f2(a.amar)} m${null==e.aLf?" — 설계 자유장을 넣으면 판정":""}`),c("앵커 허용인장력",`${f1(e.T)} kN`,null==e.tendon?"입력 필요":`≤ ${f1(a.tall)} kN`,null==e.tendon?"q":e.tendon<=1?1:0,"KDS 3.3.8(5)",null==e.tendon?"사용기간 · 강재 극한 · 항복강도로 정한 허용인장력을 넣으면 판정":`T / Ta = ${f3(e.tendon)}`)}return n.peckOut&&c("경험토압 적용 조건",`H ${f1(a.H)} m${null!=a.zw&&a.zw<=a.H?` · 수위 GL−${f1(a.zw)} m`:""}`,"굴착 6 m 이상 · 수위 최종굴착면 아래","q","KDS 1.7.2(3)②","조건 밖 — Rankine 삼각형 토압으로도 풀어 큰 단면력 · 반력을 채택했습니다. 설계자가 토압 분포를 확인하세요."),t.boil&&c("보일링",`FS ${f2(t.boil.fs)}`,"≥ "+(a.years>=2?"2.0":"1.5"),t.boil.fs>=(a.years>=2?2:1.5)?1:0,"KDS 3.2.1(3)③ · 표 3.2-1",`Terzaghi 2γ'D/(γw·hw) = ${f2(t.boil.fsT)} · 한계동수경사 ${f2(t.boil.fsI)} (작은 값)`),t.heave&&c("히빙",`FS ${f2(t.heave.fs)}`,"≥ 1.5",t.heave.fs>=1.5?1:0,"KDS 3.2.1(3)② · 표 3.2-1",`지지력식 ${null==t.heave.fsB?"— (굴착 폭 없음)":f2(t.heave.fsB)} · 모멘트 평형 ${f2(t.heave.fsM)} (작은 값)`),e}function svgOf(t,a,e,n){const s=a.H,l=t.main.D||0,c=s+l,o=a.layers,r=a.zw,i=t=>pAct(o,t,r,a.q)+pWat(t,r,s),f=t=>pPas(o,t,r,s);let u=1;for(let t=0;t<=c;t+=c/80)u=Math.max(u,i(t));let d=1;for(let t=s;t<=c;t+=c/80)d=Math.max(d,f(t));const m=u;if(t.main.peck)for(let a=0;a<=s;a+=s/80)u=Math.max(u,t.main.peck.p(a)+pWat(a,r,s));const p=n-18,$=.46*e,h=(p-24)/c,b=(e-$-40)/u,w=($-40)/d,v=t=>24+t*h;let g=`<svg viewBox="0 0 ${e} ${n}" width="100%" style="max-width:${e}px;display:block;margin:0 auto" xmlns="http://www.w3.org/2000/svg" font-family="inherit" font-size="10">`;g+=`<rect x="${$}" y="24" width="${e-$}" height="${p-24}" fill="#f0fdfa"/><rect x="0" y="${v(s)}" width="${$}" height="${p-v(s)}" fill="#f0fdfa"/>`,o.forEach(t=>{t.top>0&&t.top<c&&(g+=`<line x1="${$}" x2="${e}" y1="${v(t.top)}" y2="${v(t.top)}" stroke="#94a3b8" stroke-dasharray="3 3"/>`),g+=`<text x="${e-4}" y="${v(Math.min(t.top,c))+12}" text-anchor="end" fill="#475569">${esc(t.nm)}</text>`});let k=`M${$},${v(0)}`;for(let t=0;t<=c+1e-9;t+=c/120)k+=` L${($+i(t)*b).toFixed(1)},${v(t).toFixed(1)}`;if(k+=` L${$},${v(c)} Z`,g+=`<path d="${k}" fill="#2dd4bf" fill-opacity=".35" stroke="#0f766e" stroke-width="1.4"/>`,l>0){let t=`M${$},${v(s)}`;for(let a=s;a<=c+1e-9;a+=l/60)t+=` L${($-f(a)*w).toFixed(1)},${v(a).toFixed(1)}`;t+=` L${$},${v(c)} Z`,g+=`<path d="${t}" fill="#fbbf24" fill-opacity=".3" stroke="#b45309" stroke-width="1.2"/>`}if(t.main.peck){const a=t.main.peck;let e=`M${$},${v(0)}`;for(let t=0;t<=s+1e-9;t+=s/80)e+=` L${($+(a.p(t)+pWat(t,r,s))*b).toFixed(1)},${v(t).toFixed(1)}`;g+=`<path d="${e} L${$},${v(s)}" fill="none" stroke="#1d4ed8" stroke-width="1.2" stroke-dasharray="5 3"/>`}return g+=`<line x1="0" x2="${$}" y1="${v(s)}" y2="${v(s)}" stroke="#334155" stroke-width="1.5"/><line x1="${$}" x2="${e}" y1="${v(0)}" y2="${v(0)}" stroke="#334155" stroke-width="1.5"/>`,g+=`<line x1="${$}" x2="${$}" y1="${v(0)}" y2="${v(c)}" stroke="#111827" stroke-width="3.5"/>`,(a.lv||[]).forEach((t,e)=>{g+=`<line x1="${$-70}" x2="${$}" y1="${v(t)}" y2="${v(t)}" stroke="#7c3aed" stroke-width="3"/><text x="${$-72}" y="${v(t)-3}" text-anchor="end" fill="#7c3aed">${"anchor1"===a.sys?"앵커":"버팀"} ${e+1}단 GL−${t}</text>`}),null!=r&&r<c&&(g+=`<text x="${e-4}" y="${v(r)-3}" text-anchor="end" fill="#1d4ed8">▽ GL−${r}</text><line x1="${e-60}" x2="${e}" y1="${v(r)}" y2="${v(r)}" stroke="#1d4ed8"/>`),g+=`<text x="4" y="${v(s)-4}" fill="#334155">굴착면 GL−${s}</text><text x="${$+4}" y="16" fill="#0f766e">주동 + 수압 최대 ${f1(m)} kPa</text>`,l>0&&(g+=`<text x="4" y="${p+12}" fill="#b45309">수동 최대 ${f1(d)} kPa · 근입 ${f2(l)} m</text>`),t.main.peck&&(g+=`<text x="${e-4}" y="${p+12}" text-anchor="end" fill="#1d4ed8">- - 경험토압 ${f1(t.main.peck.pmax)} kPa</text>`),g+"</svg>"}function show(t,a){const e=$(t);e&&(e.hidden=!a)}function recalc(){const t=valOf("sys");show("w-lv","cant"!==t),show("w-lv2","strut2"===t),show("w-sup","cant"!==t),show("w-strut",t.startsWith("strut")),show("w-anc","anchor1"===t),$("l-ws").textContent="anchor1"===t?"앵커 수평간격 (m)":"버팀보 수평간격 (m)";for(let t=2;t<=3;t++)show(`L${t}bd`,chk(`L${t}on`));const{i:a,miss:e,warn:n}=inputOf();let s=null;if(!e.length&&!n.length&&a.layers.length)try{s=run(a)}catch(t){n.push("계산 중 오류: "+t.message)}const l=$("warnBox");if(l.hidden=!n.length,l.innerHTML=n.map(t=>"⚠ "+esc(t)).join("<br>"),!s)return window._s={ok:!1,i:a,miss:e,warn:n},$("banner-total").textContent="입력 필요",$("banner-desc").textContent=e.length?"필요한 값: "+e.join(" · "):"입력을 확인하세요",$("banner-sub").textContent="—",$("cards").innerHTML='<div class="sif-hint">필요한 값을 넣으면 결과가 나옵니다.</div>',$("svgBox").innerHTML="",$("stageBox").innerHTML="",$("lawBox").innerHTML=a.H>0?lawNote(a.H).map(t=>`<div class="er-law er-${t.k}">${esc(t.t)}</div>`).join(""):"",null;s.lagP=8*s.lag.M/Math.pow(s.lag.Ls,2);const c=itemsOf(s,a),o=c.filter(t=>0===t.ok).length,r=c.filter(t=>"q"===t.ok).length;return window._s={ok:!0,i:a,R:s,T:c,nN:o,nQ:r},$("banner-total").textContent=o?`N.G ${o}건`:r?`O.K · 확인 ${r}건`:"모두 O.K",$("banner-desc").textContent=`${SYS_NM[a.sys]} · 굴착 ${a.H} m · ${a.pile} @${a.a} m`,$("banner-sub").textContent=null==s.main.D?"근입 확보 불가":`근입 ${f2(s.main.D)} m · 말뚝 길이 ${f2(a.H+s.main.D)} m`,$("cards").innerHTML=c.map(t=>`<div class="er-item er-${1===t.ok?"ok":0===t.ok?"ng":"q"}"><div class="er-hd"><span class="er-nm">${esc(t.nm)}</span><span class="er-v">${esc(t.val)}</span><span class="er-tag">${OK_TXT[t.ok]}</span></div><div class="er-sub">기준 ${esc(t.lim)} · ${esc(t.ref)}</div>${t.calc?`<div class="er-calc">${esc(t.calc)}</div>`:""}</div>`).join(""),$("svgBox").innerHTML=svgOf(s,a,420,360),$("stageBox").innerHTML=(s.main.stages?s.main.stages:[{nm:"자립식 (최종 굴착)",Mmax:s.main.Mmax,Vmax:s.main.Vmax,R:[]}]).map(t=>`<div class="bc-step"><span>${esc(t.nm)}</span><div>M ${f1(t.Mmax)} kN·m · V ${f1(t.Vmax)} kN${t.R&&t.R.length?" · 반력 "+t.R.map(f1).join(" / ")+" kN":""}<em>말뚝 1본(간격 ${a.a} m) 기준</em></div></div>`).join(""),$("lawBox").innerHTML=s.law.map(t=>`<div class="er-law er-${t.k}">${esc(t.t)}</div>`).join("")+s.notes.map(t=>`<div class="er-law er-info">${esc(t)}</div>`).join(""),s}function renderResult(){const t=window._s;if(!t)return;const a=(t,a)=>{const e=$(t);e&&(e.innerHTML=a)},e=t.i;if(a("r-projectName",esc(valOf("projectName"))||"-"),a("r-siteLoc",esc(valOf("siteLoc"))||"-"),a("r-client",esc(valOf("client"))||"-"),a("r-date2",formatDateKR(valOf("reportDate"))||"-"),a("r-sign-name",esc(valOf("author"))||"-"),a("r-sys",`굴착 ${null==e.H?"—":e.H} m · ${SYS_NM[e.sys]}${e.lv&&e.lv.length?" (GL−"+e.lv.join(" · ")+" m)":""}`),a("r-years",null==e.years?"—":`${e.years}년 · 할증 ${e.years>=2?"1.25":"1.5"}`),a("r-wall",`엄지말뚝 ${esc(e.pile)} (${"355"===e.grade?"SM355 · SHP355W":"SS275 · SM275 · SHP275"}) @ ${e.a} m · 흙막이 판 ${esc(WOOD[e.wood]?WOOD[e.wood].nm.split(" · ")[0]:"")} ${e.tLag} mm · 근입부 폭 ${"flange"===e.pmode?"플랜지 폭(수동 3배)":"말뚝 간격"}`),a("r-sup","cant"===e.sys?"없음 (자립식)":"anchor1"===e.sys?`띠장 ${esc(e.wale)} · 앵커 θ ${e.ath}° · 천공 ${e.adia?Math.round(1e3*e.adia):"—"} mm · @ ${e.ws} m · 정착장 ${e.aLb} m · τ ${e.tau} kPa`:`띠장 ${esc(e.wale)} · 버팀보 ${esc(e.strut)} @ ${e.ws} m · 좌굴길이 ${e.sL} m`),a("r-layer",e.layers.map((t,a)=>`<tr><td class="a4-td-c">${esc(t.nm)}<br>(${TYPE_NM[t.type]})</td><td class="a4-td-c">${f1(t.top)} ~ ${e.layers[a+1]?f1(e.layers[a+1].top):""} m</td><td class="a4-td-c">${t.g} / ${t.gs||t.g}</td><td class="a4-td-c">${t.c}</td><td class="a4-td-c">${t.phi}</td><td class="a4-td-c">${f3(kaOf(t.phi))}</td><td class="a4-td-c">${f3(kpOf(t.phi))}</td></tr>`).join("")||'<tr><td class="a4-td-c" colspan="7">입력 필요</td></tr>'),a("r-cond",`· 상재하중 q = ${e.q} kPa (× 토압계수) · 지하수위 ${null==e.zw?"없음":"GL−"+e.zw+" m (비차수 벽, 침투 무시 정수압)"} · 굴착 폭 ${null==e.B?"—":e.B+" m"} · 물 단위중량 9.81 kN/㎥`),!t.ok)return a("r-sum",'<tr><td class="a4-td-c" colspan="6">입력 필요 — '+esc((t.miss||[]).concat(t.warn||[]).join(" · "))+"</td></tr>"),a("r-svg",""),a("r-stage",""),a("r-calc",""),void a("r-notes","");const n=t.R,s=t.T;a("r-sum",s.map((t,a)=>`<tr><td class="a4-td-c">${a+1}</td><td class="a4-td"><b>${esc(t.nm)}</b></td><td class="a4-td-c">${esc(t.val)}</td><td class="a4-td-c">${esc(t.lim)}</td><td class="a4-td-c er-p-${1===t.ok?"ok":0===t.ok?"ng":"q"}"><b>${OK_TXT[t.ok]}</b></td><td class="a4-td bc-sm">${esc(t.ref)}</td></tr>`).join("")),a("r-svg",svgOf(n,e,640,300));a("r-stage",(n.main.stages||[{nm:"자립식 (최종 굴착, Rankine)",Mmax:n.main.Mmax,Vmax:n.main.Vmax,R:[]}]).map(t=>`<tr><td class="a4-td">${esc(t.nm)}</td><td class="a4-td-c">${f1(t.Mmax)}</td><td class="a4-td-c">${f1(t.Vmax)}</td><td class="a4-td-c">${t.R&&t.R.length?t.R.map(f1).join(" / "):"—"}</td></tr>`).join("")),a("r-calc",s.map(t=>`<tr><td class="a4-td-c">${esc(t.nm)}</td><td class="a4-td bc-sm">${esc(t.calc)}</td><td class="a4-td-c">${esc(t.val)}<br><span class="bc-sm">${esc(t.lim)}</span></td><td class="a4-td-c er-p-${1===t.ok?"ok":0===t.ok?"ng":"q"}"><b>${OK_TXT[t.ok]}</b></td></tr>`).join(""));const l=n.law.map(t=>t.t).concat(n.notes);n.main.peck&&l.push("경험토압은 굴착폭이 좁은 굴착 현장의 계측 결과입니다(KDS 1.7.2(3)②) — 굴착폭 조건은 수치 기준이 없어 설계자가 확인합니다."),n.main.peck&&l.push(`버팀 완료 뒤 토압: Peck(1969) ${n.main.peck.kind} — 최대 ${f1(n.main.peck.pmax)} kPa (굴착깊이 안 지층 가중 평균 γ ${f1(n.main.peck.g)} · c ${f1(n.main.peck.c)} · φ ${f1(n.main.peck.phi)})`),l.push("단면력은 말뚝 1본(간격 a) 기준이며, 지지식은 지지점과 굴착면 가상지점을 지점으로 하는 단순보로 계산함(KDS 3.1.2(4))"),l.push("H형강 단면 성질은 KS 압연 H형강 대표 규격 값 — KS 제품 규격표 확인 필요(쓰는 제품 제원표와 대조)"),a("r-notes",l.map(t=>"· "+esc(t)).join("<br>"))}function switchTab(t){document.querySelectorAll(".tab-btn").forEach(a=>a.classList.toggle("active",a.dataset.tab===t)),document.querySelectorAll(".tab-panel").forEach(a=>a.classList.toggle("active",a.id==="tab-"+t)),"result"===t&&renderResult()}function doPrint(){renderResult(),document.querySelectorAll(".tab-btn").forEach(t=>t.classList.toggle("active","result"===t.dataset.tab)),document.querySelectorAll(".tab-panel").forEach(t=>t.classList.toggle("active","tab-result"===t.id)),setTimeout(function(){window.focus(),window.print()},400)}function switchSec(t){document.querySelectorAll(".fml-itab").forEach(t=>t.classList.remove("on")),document.querySelectorAll(".fml-panel").forEach(t=>t.classList.remove("on")),t.classList.add("on"),$(t.dataset.sec).classList.add("on")}function openModal(){$("fmlOverlay").classList.remove("hidden"),document.body.style.overflow="hidden",switchSec(document.querySelector(".fml-itab"));const t=document.querySelector(".fml-bd");t&&(t.scrollTop=0)}function closeModal(){$("fmlOverlay").classList.add("hidden"),document.body.style.overflow=""}function scaleA4(){var t=document.getElementById("a4ScaleWrap"),a=document.getElementById("a4Wrap");if(t&&a){if(window.matchMedia("print").matches)return t.style.transform="none",void(t.style.height="");var e=getComputedStyle(a),n=a.clientWidth-(parseFloat(e.paddingLeft)||0)-(parseFloat(e.paddingRight)||0);if(n<=0)return t.style.transform="none",void(t.style.height="");var s=Math.max(.05,Math.min(1,n/794));t.style.transform="scale("+s.toFixed(5)+")";var l=document.getElementById("a4Page"),c=l?l.offsetHeight:1123;t.style.height=c*s+"px"}}!function(){const t=Object.keys(HSEC).map(t=>({v:t,nm:t}));opts("pile",t),$("pile").value="H-250×250×9×14",opts("wale",t),$("wale").value="H-300×300×10×15",opts("strut",t),$("strut").value="H-300×300×10×15",opts("wood",Object.keys(WOOD).map(t=>({v:t,nm:WOOD[t].nm})));const a=Object.keys(TYPE_NM).map(t=>`<option value="${t}">${TYPE_NM[t]}</option>`).join(""),e=(t,a,e,n="")=>`<div><div class="field-label">${a}</div><input class="fire-input" type="number" min="0" step="any" id="${t}" value="${e}" placeholder="${n}" oninput="recalc()"/></div>`;$("layerBox").innerHTML=LAY0.map((t,n)=>{const s=n+1;return`<div class="er-lay" id="lay${s}">\n    <div class="er-lay-hd">${n?`<label class="vat-toggle"><input type="checkbox" id="L${s}on" onchange="recalc()"/><span>${s}층 사용</span></label>`:"<b>1층</b>"}</div>\n    <div class="er-lay-bd" id="L${s}bd"><div class="grid-2 mb8"><div><div class="field-label">지층 이름</div><input class="fire-input" type="text" id="L${s}nm" value="${t.nm}" oninput="recalc()"/></div><div><div class="field-label">구분</div><select class="fire-select" id="L${s}type" onchange="recalc()">${a}</select></div></div>\n    <div class="er-g4">${n?e(`L${s}top`,"시작 깊이 (m)",t.top,"GL−m"):'<div><div class="field-label">시작 깊이 (m)</div><input class="fire-input" type="number" id="L1top" value="0" disabled/></div>'}${e(`L${s}g`,"γ (kN/㎥)",t.g)}${e(`L${s}gs`,"γsat (kN/㎥)",t.gs,"선택")}${e(`L${s}c`,"c (kPa)",t.c)}${e(`L${s}phi`,"φ (°)",t.phi)}</div></div></div>`}).join(""),LAY0.forEach((t,a)=>{$(`L${a+1}type`).value=t.type})}(),$("fmlOverlay").addEventListener("click",function(t){t.target===this&&closeModal()}),document.addEventListener("keydown",function(t){"Escape"===t.key&&closeModal()}),function(){let t=0;const a=()=>{clearTimeout(t),t=setTimeout(()=>{$("tab-result").classList.contains("active")&&window.renderResult()},30)};document.addEventListener("input",a),document.addEventListener("change",a)}(),$("reportDate").value=getTodayISO(),recalc(),window._scaleA4=scaleA4,window.addEventListener("resize",scaleA4);var _origSwitchTab=window.switchTab;window.switchTab=function(t){_origSwitchTab(t),"result"===t&&setTimeout(scaleA4,60)},setTimeout(scaleA4,100);</script>
+
+<div id="ios-modal-dem">
+  <div class="dm-hdr">
+    <div class="dm-title">📱 홈 화면에 추가하기 (iOS)</div>
+    <button class="dm-cls" onclick="document.getElementById('ios-modal-dem').classList.remove('show')">✕</button>
+  </div>
+  <div class="dm-step"><div class="dm-num">1</div><div class="dm-txt">Safari 하단 <strong>공유 버튼</strong> (□↑) 을 탭하세요</div></div>
+  <div class="dm-step"><div class="dm-num">2</div><div class="dm-txt">스크롤해서 <strong>홈 화면에 추가</strong>를 탭하세요</div></div>
+  <div class="dm-step"><div class="dm-num">3</div><div class="dm-txt">오른쪽 상단 <strong>추가</strong>를 탭하면 완료!</div></div>
+  <div class="dm-foot">가설흙막이 구조계산서를 홈 화면에서 오프라인으로도 사용 가능합니다 ✓</div>
+</div>
+
+<div id="pwa-banner" class="pwa-install-banner" style="display:none;">
+  <img src="./icons/brand-icon.jpg" alt="흙막이 MANMIN"/>
+  <div class="pwa-banner-text">
+    <div class="pwa-banner-title">📲 흙막이 앱으로 설치!</div>
+    <div class="pwa-banner-desc">홈화면 추가 → 오프라인 가설흙막이 구조계산 · 빠른 실행</div>
+  </div>
+  <div class="pwa-banner-btns">
+    <button class="pwa-btn-dismiss" onclick="window.pwaDismiss&&window.pwaDismiss()">나중에</button>
+    <button class="pwa-btn-install" id="pwa-install-btn">설치하기</button>
+  </div>
+</div>
+
+<script>!function(){var e=null,t=/iphone|ipad|ipod/i.test(navigator.userAgent),n=window.matchMedia("(display-mode:standalone)").matches||!!navigator.standalone;"serviceWorker"in navigator&&window.addEventListener("load",function(){navigator.serviceWorker.register("./sw.js",{scope:"./"}).then(function(e){console.log("[PWA] SW 등록 완료:",e.scope),e.addEventListener("updatefound",function(){var t=e.installing;t&&t.addEventListener("statechange",function(){if("installed"===t.state&&navigator.serviceWorker.controller){var e=document.createElement("div");e.style.cssText="position:fixed;bottom:80px;left:50%;transform:translateX(-50%);z-index:9999;background:#0c4da2;color:#fff;padding:10px 20px;border-radius:12px;font-size:13px;font-weight:700;display:flex;align-items:center;gap:10px;box-shadow:0 4px 20px rgba(12,77,162,.5);white-space:nowrap;font-family:inherit;",e.innerHTML='<span>🔄 새 버전 준비됨</span><button onclick="navigator.serviceWorker.ready.then(function(r){if(r.waiting)r.waiting.postMessage({type:\'SKIP_WAITING\'});});this.parentNode.remove();location.reload();" style="background:rgba(255,255,255,.2);border:none;color:#fff;padding:5px 12px;border-radius:7px;cursor:pointer;font-weight:800;font-family:inherit;">지금 적용</button><button onclick="this.parentNode.remove()" style="background:none;border:none;color:rgba(255,255,255,.7);cursor:pointer;font-size:16px;padding:0 4px;">✕</button>',document.body.appendChild(e),setTimeout(function(){e.parentNode&&e.remove()},8e3)}})})}).catch(function(e){console.warn("[PWA] SW 등록 실패:",e)}),navigator.serviceWorker.addEventListener("controllerchange",function(){window._pwaR||(window._pwaR=!0,location.reload())})}),window.addEventListener("beforeinstallprompt",function(t){t.preventDefault(),e=t;var o=document.getElementById("pwa-hdr-btn");o&&o.classList.add("visible"),sessionStorage.getItem("pwa-dismissed")||n||setTimeout(function(){var e=document.getElementById("pwa-banner");e&&(e.style.display="flex")},2e3)}),document.addEventListener("DOMContentLoaded",function(){var e;t&&!n&&((e=document.getElementById("pwa-hdr-btn"))&&e.classList.add("visible"),sessionStorage.getItem("pwa-dismissed")||setTimeout(function(){var e=document.getElementById("ios-modal-dem");e&&e.classList.add("show")},2e3));n&&((e=document.getElementById("pwa-hdr-btn"))&&(e.style.display="none"));var o=document.getElementById("pwa-install-btn");o&&o.addEventListener("click",function(){window.pwaTriggerInstall&&window.pwaTriggerInstall()})}),window.pwaTriggerInstall=function(){var o=document.getElementById("pwa-banner");if(o&&(o.style.display="none"),!t||n){if(!e)return n?void alert("✅ 이미 앱으로 설치되어 있습니다."):void alert("📱 브라우저 메뉴 → 앱 설치 / 홈 화면에 추가를 선택하세요.");e.prompt(),e.userChoice.then(function(t){if("accepted"===t.outcome){var n=document.getElementById("pwa-hdr-btn");n&&n.classList.remove("visible")}e=null})}else{var a=document.getElementById("ios-modal-dem");a&&a.classList.add("show")}},window.pwaDismiss=function(){var e=document.getElementById("pwa-banner");e&&(e.style.transition="transform .3s,opacity .25s",e.style.transform="translateY(120%)",e.style.opacity="0",setTimeout(function(){e.style.cssText="display:none"},330));try{sessionStorage.setItem("pwa-dismissed","1")}catch(e){}},window.addEventListener("appinstalled",function(){var t=document.getElementById("pwa-hdr-btn"),n=document.getElementById("pwa-banner");t&&t.classList.remove("visible"),n&&(n.style.display="none"),e=null})}();</script>
+<script>function mmSafeCuts(t){var e=t.getBoundingClientRect(),n=[];return t.querySelectorAll(".a4-head2,table.a4-tbl:not(.grp) tbody tr,table.grp tbody,table.a4-meta-table tr").forEach(function(t){n.push(t.getBoundingClientRect().bottom-e.top)}),t.querySelectorAll(".a4-sub").forEach(function(t){n.push(t.getBoundingClientRect().top-e.top)}),n.push(t.scrollHeight),n.sort(function(t,e){return t-e}),n.filter(function(t,e,n){return 0===e||t-n[e-1]>.5})}function mmPickCut(t,e,n){for(var o=0,a=0;a<t.length;a++)if(t[a]>e+1&&t[a]<=n)o=t[a];else if(t[a]>n)break;return o}function mmContentHeight(t){var e=t.getBoundingClientRect(),n=0;t.querySelectorAll("*").forEach(function(t){var o=getComputedStyle(t);if("none"!==o.display&&"hidden"!==o.visibility){var a=t.getBoundingClientRect().bottom-e.top;a>n&&(n=a)}});var o=parseFloat(getComputedStyle(t).paddingBottom)||0,a=Math.ceil(n+o);return a>0&&a<t.scrollHeight?a:t.scrollHeight}var MM_PAGE={W:794,H:1123,MT:14,MR:12,MB:22,ML:14};function markLongTables(t){t.querySelectorAll("table.a4-tbl,table.a4-meta-table").forEach(function(t){t.classList.toggle("long",t.getBoundingClientRect().height>986.8285714285714||t.classList.contains("shadow")||t.classList.contains("splitok"))})}function mmBlocks(t){var e=t.getBoundingClientRect(),n=[],o=null;return Array.prototype.forEach.call(t.children,function(t){var a=t.getBoundingClientRect();if(!(a.height<=0)){var i=parseFloat(getComputedStyle(t).marginBottom)||0,l=a.top-e.top,r=a.bottom-e.top+i;return t.classList.contains("a4-sub")?(o&&n.push(o),void(o={top:l,bot:r})):o?(n.push({top:o.top,bot:r,split:t.classList.contains("long")}),void(o=null)):void n.push({top:l,bot:r,split:t.classList.contains("long")})}}),o&&n.push(o),n.sort(function(t,e){return t.top-e.top}),n}function mmSegments(t){var e=210/MM_PAGE.W,n=getComputedStyle(t),o=parseFloat(n.paddingTop)||0,a=parseFloat(n.paddingBottom)||0,i=(297-MM_PAGE.MT-MM_PAGE.MB)/e,l=mmContentHeight(t),r=Math.max(o,l-a),s=mmBlocks(t);if(!s.length)return[[o,r]];for(var m=mmSafeCuts(t),d=[],c=o,u=0,h=0,g=0;u<s.length&&h++<120;){var f=c+.925*i-g,p=u,v=c;for(g=0;p<s.length&&s[p].bot<=f+.5;)v=s[p].bot,p++;if(p!==u){if(p<s.length&&s[p].split&&f-v>0){var M=mmPickCut(m,v,f);if(M>s[p].top+60){d.push([c,M]),c=M,g=28,s[p].top=M,u=p;continue}}d.push([c,v]),c=v,u=p}else{var b=mmPickCut(m,c,f);(!b||b<=c+1)&&(b=f),d.push([c,b]),b>=s[u].bot-.5&&u++,c=b}}return r-c>5&&d.push([c,r]),d.length?d:[[o,r]]}function mmDownload(t,e){var n=document.createElement("a");n.download=e,n.href=t,document.body.appendChild(n),n.click(),document.body.removeChild(n)}function mmCloseSheet(){var t=document.getElementById("mm-save-ov");t&&t.classList.remove("show")}function mmOpenSheet(t,e){var n=document.getElementById("mm-save-ov");n&&n.remove();var o=document.createElement("div");o.id="mm-save-ov";var a="";t.forEach(function(t,e){a+='<div class="mm-shot"><img src="'+t+'" alt="'+(e+1)+'쪽 미리보기"/><button class="mm-shot-btn" data-i="'+e+'">🖼 '+(e+1)+"쪽 저장</button></div>"}),o.innerHTML='<div class="mm-sheet" role="dialog" aria-modal="true" aria-label="계산서 저장"><div class="mm-sheet-head"><div><div class="mm-sheet-title">계산서 저장 · 총 '+t.length+'매</div><div class="mm-sheet-note">'+(t.length>1?"브라우저가 연속 다운로드를 차단하므로 쪽별로 저장합니다.":"미리보기를 확인하고 저장하세요.")+'</div></div><button class="btn-export mm-btn-close" id="mm-sheet-x">✕ 닫기</button></div><div class="mm-sheet-body'+(t.length>1?" multi":"")+'">'+a+'</div><div class="mm-sheet-foot"><button class="btn-export mm-btn-jpg" id="mm-save-all">🖼 전체 저장 ('+t.length+"매)</button></div></div>",document.body.appendChild(o),o.classList.add("show"),o.querySelectorAll(".mm-shot-btn").forEach(function(n){n.addEventListener("click",function(){mmDownload(t[+n.getAttribute("data-i")],e+"_"+(+n.getAttribute("data-i")+1)+"of"+t.length+".jpg")})}),document.getElementById("mm-sheet-x").addEventListener("click",mmCloseSheet),o.addEventListener("click",function(t){t.target===o&&mmCloseSheet()}),document.getElementById("mm-save-all").addEventListener("click",function(){t.forEach(function(n,o){setTimeout(function(){mmDownload(n,e+"_"+(o+1)+"of"+t.length+".jpg")},400*o)})})}window.exportA4Jpg=function(){var t=document.getElementById("a4Page");if(t)if(window._s&&window._s.ok){renderResult(),mmToast("📸 JPG 생성 중...");var e=document.getElementById("a4ScaleWrap"),n=e?e.style.transform:"";e&&(e.style.transform="none"),t.offsetHeight;var o=function(){e&&(e.style.transform=n)};markLongTables(t);var a,i=mmSegments(t),l=Math.max(mmContentHeight(t),1);html2canvas(t,{scale:(a=Math.min(3,32e3/l,/iP(hone|ad|od)/.test(navigator.userAgent)||navigator.maxTouchPoints>1&&/Mac/.test(navigator.platform)?Math.sqrt(16e6/(Math.max(t.scrollWidth||0,794)*l)):3),a<1.5&&"function"==typeof mmToast&&mmToast("📸 문서가 길어 JPG 해상도를 낮춰 저장합니다"),a),useCORS:!0,allowTaint:!1,backgroundColor:"#ffffff",logging:!1,width:t.scrollWidth,height:l,windowWidth:t.scrollWidth,windowHeight:l,scrollX:0,scrollY:0}).then(function(e){o();var n=new Date,a="가설흙막이_구조계산서_MANMIN-Ver6.1_"+(n.getFullYear()+""+String(n.getMonth()+1).padStart(2,"0")+String(n.getDate()).padStart(2,"0")+"_"+String(n.getHours()).padStart(2,"0")+String(n.getMinutes()).padStart(2,"0"));if(!i||!i.length)return mmDownload(e.toDataURL("image/jpeg",.95),a+".jpg"),void mmToast("✅ JPG 저장 완료!");var l=e.width/t.scrollWidth,r=MM_PAGE.W,s=MM_PAGE.H,m=210/r,d=MM_PAGE.MT/m,c=i.map(function(t,n){var o=Math.max(1,Math.round((t[1]-t[0])*l)),a=document.createElement("canvas");a.width=Math.round(r*l),a.height=Math.round(s*l);var c=a.getContext("2d");if(c.fillStyle="#ffffff",c.fillRect(0,0,a.width,a.height),c.drawImage(e,0,Math.round(t[0]*l),e.width,o,0,Math.round(d*l),e.width,o),window.mmFootCanvas)window.mmFootCanvas(c,n,i.length,{s:l,w:MM_PAGE.W,h:MM_PAGE.H,pl:MM_PAGE.ML/m,pr:MM_PAGE.MR/m});else if(i.length>1){var u=Math.round(9*l);c.fillStyle="#9CA3AF",c.font="700 "+u+'px Orbitron, "JetBrains Mono", monospace',c.textAlign="left",c.textBaseline="alphabetic",c.fillText(n+1+" / "+i.length,Math.round(MM_PAGE.ML/m*l),Math.round((MM_PAGE.H-MM_PAGE.MB/m+u/l*.4)*l))}return a.toDataURL("image/jpeg",.95)});mmOpenSheet(c,a),mmToast(c.length>1?"📄 "+c.length+"매로 나눴습니다":"📄 미리보기에서 저장하세요")}).catch(function(t){o(),mmToast("❌ JPG 저장 실패: "+t.message)})}else mmToast("⚠️ 먼저 검토 입력을 완료하세요");else mmToast("계산서 미리보기 탭으로 이동 후 시도하세요")};</script>
+<script>function mmToast(t){var n=document.getElementById("mm-toast");n||((n=document.createElement("div")).id="mm-toast",n.className="toast",document.body.appendChild(n)),n.textContent=t,n.classList.add("show"),clearTimeout(n._tm),n._tm=setTimeout(function(){n.classList.remove("show")},2200)}!function(){function t(){var t=window._s||null,n=t&&t.ok?t.T:null,e=function(t){if(!n)return"—";var e=n.filter(function(n){return t.test(n.nm)});return e.length?e.some(function(t){return 0===t.ok})?"N.G":e.some(function(t){return"q"===t.ok})?"확인":"O.K":"—"},o={sys:t&&t.i?{cant:"자립식",strut1:"버팀 1단",strut2:"버팀 2단",anchor1:"앵커 1단"}[t.i.sys]:"—",d:t&&t.ok&&null!=t.R.main.D?t.R.main.D.toFixed(2)+" m":"—",pile:e(/엄지말뚝/),lag:e(/흙막이 판/),sup:e(/띠장|버팀|앵커/),base:e(/보일링|히빙/),all:n?t.nN?"N.G "+t.nN:n.some(function(t){return"q"===t.ok})?"확인 "+n.filter(function(t){return"q"===t.ok}).length:"O.K":"—"};Object.keys(o).forEach(function(t){var n=document.getElementById("sb-"+t);n&&(n.textContent=o[t])})}var n=window.recalc,e=window.renderResult;"function"==typeof n&&(window.recalc=function(){var e=n.apply(this,arguments);return t(),e}),"function"==typeof e&&(window.renderResult=function(){var t,n=e.apply(this,arguments);return(t=document.getElementById("a4Page"))&&"function"==typeof markLongTables&&markLongTables(t),"function"==typeof scaleA4&&setTimeout(scaleA4,0),n}),t(),window.addEventListener("resize",function(){"function"==typeof scaleA4&&scaleA4()}),document.fonts&&document.fonts.ready&&document.fonts.ready.then(function(){"function"==typeof scaleA4&&scaleA4()})}();</script>
+
+<footer class="mm-foot no-print">
+  <div class="foot-inner">
+    <div>
+      <div class="foot-nm">MANMIN Ver-6.1</div>
+      <div class="foot-desc">가설흙막이 구조계산서 | KDS 21 30 00 (2024) · 법령 2026-12-27 확인</div>
+    </div>
+    <div class="foot-copy">ARCHITECT KIM MANMIN © 2026 · 무단 복제 · 재배포 금지</div>
+  </div>
+</footer>
+<script id="mm-mono-print">!function(){if(!window.__mmMono){window.__mmMono=1;var t=[],e=new Map,r=[],n=/^[\s✓✔✗✘○●◎△×▲▼⚠️✅❌🟢🔴🟠🟡·:()\[\]【】「」]*(기준\s*(미달|충족|만족|초과)|미달|달성|미달성|합격|불합격|적합|부적합|만족|불만족|충족|미충족|OK|O\.K\.?|NG|N\.G\.?|가능|불가|불가능|허용|불허|의무|의무대상|비대상|해당|해당없음|비해당|대상|적정|부족|초과|통과|주의|위험|안전|양호|불량|PASS|FAIL)(\s*[(（\[][^)）\]]{0,24}[)）\]])?[\s.!·:\]】」✓✔✗✘]*$/i,o=/\p{Extended_Pictographic}/u;"complete"===document.readyState?m():addEventListener("load",m),window.__mmMonoRun=g,window.__mmMonoUndo=s}function a(t){var e=/rgba?\(([^)]+)\)/.exec(t||"");if(!e)return null;var r=e[1].split(/[\s,\/]+/).filter(Boolean).map(parseFloat);return{r:r[0],g:r[1],b:r[2],a:r.length>3?r[3]:1}}function i(t){return(.299*t.r+.587*t.g+.114*t.b)/255}function c(t){return Math.max(t.r,t.g,t.b)-Math.min(t.r,t.g,t.b)}function l(t){return"rgb("+Math.round(t.r)+","+Math.round(t.g)+","+Math.round(t.b)+")"}function u(e,r,n){e.__mmS||(e.__mmS=1,t.push([e,e.getAttribute("style")])),e.style.setProperty(r,n,"important")}function d(t,e){t.__mmL=1,u(t,"box-shadow",e)}function f(t){var e=a(t.backgroundColor),r=a(t.borderTopColor),n=parseFloat(t.borderTopWidth)||parseFloat(t.borderLeftWidth);return e&&e.a>.05&&c(e)>8||n>0&&r&&c(r)>40||/gradient/.test(t.backgroundImage)}function g(){if(!window.MM_MONO_OFF){var t=window.MM_MONO_KEEP||"";document.querySelectorAll(window.MM_MONO_ROOT||"body").forEach(function(g){!function(t,e){t.querySelectorAll("*").forEach(function(e){if(!(e.children.length||e instanceof SVGElement)){var o=(e.textContent||"").trim();if(o&&!(o.length>30)&&n.test(o)){for(var a=e,i=e,c=0;c<4&&i&&i!==t;c++){if(f(getComputedStyle(i))&&i.getBoundingClientRect().height<160){a=i;break}if("TD"===i.tagName||"TH"===i.tagName)break;i=i.parentElement}a.__mmK=1,r.push(a)}}}),e&&t.querySelectorAll(e).forEach(function(t){t.__mmK=1,r.push(t)})}(g,t);var s=g.getBoundingClientRect().width||document.documentElement.clientWidth;[g].concat(Array.prototype.slice.call(g.querySelectorAll("*"))).forEach(function(t){var r=t.tagName;if("SCRIPT"!==r&&"STYLE"!==r&&"IMG"!==r&&"VIDEO"!==r&&"CANVAS"!==r){var n=getComputedStyle(t);if("none"!==n.display){var f=function(t){for(var e=t;e;e=e.parentElement)if(e.__mmK)return e;return null}(t);if(t instanceof SVGElement){if(f)return;["fill","stroke"].forEach(function(e){var r=a(n[e]);if(r&&r.a>0&&c(r)>40){var o=i(r);u(t,e,o<.55?"#555":o<.8?"#999":"#ddd")}})}else{var m=a(n.backgroundColor),b=n.backgroundImage;if(b&&"none"!==b&&/gradient/.test(b)){var p=a((/rgba?\([^)]+\)/.exec(b)||[""])[0]);p&&(m=p),u(t,"background-image","none"),m&&u(t,"background-color",l(m))}var h=t.getBoundingClientRect(),_=h.height,v=t===g||"BODY"===r||"HTML"===r||h.width>=.8*s&&_>=500,w="TD"===r||"TH"===r||"TR"===r,M="TH"===r||!!t.closest("thead");if(m&&m.a>.05){var x=i(m),E=c(m);if(_>0&&_<=8&&(E>40||x<.5));else if(f){if(E>40&&x<.75){var S=function(t){var e=i(t);if(e<.45)return t;var r=.45/e;return{r:t.r*r,g:t.g*r,b:t.b*r}}(m);e.set(f,S),u(t,"background-color",l(function(t,e){return{r:t.r+(255-t.r)*e,g:t.g+(255-t.g)*e,b:t.b+(255-t.b)*e}}(m,.88))),d(t,"inset 0 0 0 1.5px "+l(S)),u(t,"color",l(S))}}else v?u(t,"background-color","transparent"):x<.6?M?u(t,"background-color","#ececec"):w?(u(t,"background-color","transparent"),d(t,"inset 0 1.5px 0 #111, inset 0 -1.5px 0 #111"),u(t,"font-weight","800")):_<64?(u(t,"background-color","transparent"),d(t,"inset 3px 0 0 "+(E>40?l(m):"#111")+", inset 0 -1px 0 #999")):(u(t,"background-color","transparent"),d(t,"inset 0 0 0 1.5px #555")):E>8&&(w||M?u(t,"background-color","#f3f3f3"):(u(t,"background-color","transparent"),0===parseFloat(n.borderTopWidth)&&_>20&&d(t,"inset 0 0 0 1px #bbb")));u(t,"-webkit-print-color-adjust","exact"),u(t,"print-color-adjust","exact")}["Top","Right","Bottom","Left"].forEach(function(e){if(!(f||parseFloat(n["border"+e+"Width"])<=0)){var r=a(n["border"+e+"Color"]);r&&r.a>0&&c(r)>40&&u(t,"border-"+e.toLowerCase()+"-color",i(r)<.6?"#555":"#aaa")}});var k=a(n.color);k&&(f?i(k)>.8&&u(t,"color",l(e.get(f)||{r:17,g:17,b:17})):c(k)>40?u(t,"color",i(k)<.6?"#111":"#555"):i(k)>.8&&u(t,"color","#111")),"none"!==n.textShadow&&u(t,"text-shadow","none"),"none"===n.boxShadow||t.__mmL||u(t,"box-shadow","none"),f||t.children.length||!o.test(t.textContent||"")||u(t,"filter","grayscale(1)")}}}})})}}function s(){for(var n=t.length-1;n>=0;n--){var o=t[n][0],a=t[n][1];null===a?o.removeAttribute("style"):o.setAttribute("style",a),o.__mmS=0,o.__mmL=0}t=[],e=new Map,r.forEach(function(t){t.__mmK=0}),r=[]}function m(){addEventListener("beforeprint",function(){s(),g()}),addEventListener("afterprint",s)}}();</script>
+<script id="mm-foot-stick">!function(){if(!window.__mmFootStick){window.__mmFootStick=1;var e=null,t=0,n=0,o=0,i=!1;"loading"===document.readyState?document.addEventListener("DOMContentLoaded",a):a()}function d(){var d;if((o=0,!i)&&((e=e&&e.isConnected?e:(d=document.querySelectorAll("footer")).length?d[d.length-1]:null)&&(t&&(e.style.marginTop="",t=0),"none"!==getComputedStyle(e).display))){n=parseFloat(getComputedStyle(e).marginTop)||0;var r=document.documentElement.clientHeight||window.innerHeight,a=e.getBoundingClientRect().bottom+(window.pageYOffset||0)+function(e){for(var t=0,n=e.parentElement;n&&n!==document.documentElement;n=n.parentElement){var o=getComputedStyle(n);t+=(parseFloat(o.paddingBottom)||0)+(parseFloat(o.borderBottomWidth)||0)+(parseFloat(o.marginBottom)||0)}return t+(parseFloat(getComputedStyle(e).marginBottom)||0)}(e),m=Math.floor(r-a);m>0&&(t=m,e.style.marginTop=n+m+"px")}}function r(){o||(o=requestAnimationFrame(d))}function a(){if(d(),window.ResizeObserver){var n=new ResizeObserver(r);n.observe(document.body);for(var o=document.body.firstElementChild;o;o=o.nextElementSibling)"SCRIPT"!==o.tagName&&"STYLE"!==o.tagName&&n.observe(o)}window.addEventListener("resize",r),window.addEventListener("orientationchange",r),window.addEventListener("load",r),document.addEventListener("click",function(){setTimeout(r,60),setTimeout(r,400)},!0),document.fonts&&document.fonts.ready&&document.fonts.ready.then(r),window.addEventListener("beforeprint",function(){i=!0,e&&t&&(e.style.marginTop="",t=0)}),window.addEventListener("afterprint",function(){i=!1,r()})}}();</script>
+<script id="sif-print-bar">!function(){var e=["border-top-color","border-bottom-color"];function t(){var t=document.getElementById("a4Page");t&&e.forEach(function(e){t.style.setProperty(e,"#0f766e","important")})}function o(){var t=document.getElementById("a4Page");t&&e.forEach(function(e){"#0f766e"!==t.style.getPropertyValue(e)&&"rgb(15, 118, 110)"!==t.style.getPropertyValue(e)||t.style.removeProperty(e)})}function r(){setTimeout(function(){addEventListener("beforeprint",t),addEventListener("afterprint",o)},0)}"complete"===document.readyState?r():addEventListener("load",r)}();</script>
+<script id="sif-print-end">!function(){var t=96/25.4,e=261*t-12-7*t;function n(){o();var n=document.getElementById("a4Page");if(n){var r=n.querySelector(":scope > .a4-sign"),i=n.querySelector(":scope > .a4-footer");if(r&&i&&!window.__mmPq2M){var a=document.createElement("div");a.id="sif-endblk",n.insertBefore(a,r),a.appendChild(r),a.appendChild(i);var l=document.createElement("style");l.id="sif-psim",l.textContent=function(){var t=[];function e(n,o){for(var r=0;r<n.length;r++){var i=n[r];4===i.type?e(i.cssRules,o||/\bprint\b/.test(i.media.mediaText)):o&&1===i.type&&t.push(i.cssText)}}for(var n=0;n<document.styleSheets.length;n++)try{e(document.styleSheets[n].cssRules,!1)}catch(t){}return t.join("\n")}()+"\n#a4Page{width:"+(184*t).toFixed(2)+"px!important;}#a4ScaleWrap{transform:none!important;}",document.head.appendChild(l);var d=a.getBoundingClientRect().height+14,s=function(t,n){var o=t.getBoundingClientRect().top+(parseFloat(getComputedStyle(t).borderTopWidth)||0)+(parseFloat(getComputedStyle(t).paddingTop)||0),r=[],i=null;Array.prototype.forEach.call(t.children,function(t){if(t!==n&&"sif-endsp"!==t.id){var e=t.getBoundingClientRect();if(!(e.height<=0)){var a="TABLE"===t.tagName?[t]:[];a.length||(a=Array.prototype.slice.call(t.querySelectorAll("table")));var l=[];if(a.length)a.forEach(function(t){var e=t.tHead?t.tHead.getBoundingClientRect().height:0;if(Array.prototype.forEach.call(t.querySelectorAll("tbody > tr, :scope > tr, tfoot > tr"),function(t){var n=t.getBoundingClientRect();l.push({t:n.top-o,b:n.bottom-o,th:e})}),t.tHead){var n=t.tHead.getBoundingClientRect();l.unshift({t:n.top-o,b:n.bottom-o,th:0,head:1})}}),l.sort(function(t,e){return t.t-e.t}),l.length&&l[0].t-(e.top-o)>1&&l.unshift({t:e.top-o,b:l[0].t,th:0});else if(t.querySelector(".fg")){var d={};Array.prototype.forEach.call(t.querySelectorAll(".fg"),function(t){var e=t.getBoundingClientRect();if(!(e.height<=0)){var n=Math.round(e.top);d[n]?d[n].b=Math.max(d[n].b,e.bottom-o):d[n]={t:e.top-o,b:e.bottom-o,th:0}}}),(l=Object.keys(d).map(function(t){return d[t]}).sort(function(t,e){return t.t-e.t})).length&&l[0].t-(e.top-o)>1&&l.unshift({t:e.top-o,b:l[0].t,th:0,head:1})}else l=[{t:e.top-o,b:e.bottom-o,th:0,brk:e.height>48}];if(i&&(l[0]={t:i.t,b:l[0].b,th:l[0].th},i=null),t.classList.contains("a4-sub"))i=l[0];else for(var s=0;s<l.length;s++)l[s].head&&l[s+1]?l[s+1]={t:l[s].t,b:l[s+1].b,th:l[s+1].th}:r.push(l[s])}}}),i&&r.push(i);var a=0,l=e;return r.forEach(function(t){for(var n=t.t+a,o=t.b+a;n>=l;)l+=e;if(o>l+.5&&o-n<=e&&!t.brk){var r=l-n+(t.th||0);a+=r,o+=r,l+=e}for(;o>l;)l+=e}),n.getBoundingClientRect().top-o+a}(n,a),c=Math.max(1,Math.ceil(s/e));l.remove(),s+d>c*e-4&&(c+=1);var p=document.createElement("div");p.id="sif-endsp",n.appendChild(p),n.style.setProperty("position","relative","important"),n.style.setProperty("box-sizing","content-box","important"),n.style.setProperty("min-height",(c*e-2).toFixed(1)+"px","important"),a.style.cssText="position:absolute;left:0;right:0;bottom:3mm;",p.style.cssText="height:"+d.toFixed(1)+"px;break-inside:avoid;page-break-inside:avoid;"}}}function o(){var t=document.getElementById("a4Page"),e=document.getElementById("sif-endblk"),n=document.getElementById("sif-endsp"),o=document.getElementById("sif-psim");if(e){for(;e.firstChild;)e.parentNode.insertBefore(e.firstChild,e);e.remove()}n&&n.remove(),o&&o.remove(),t&&["position","box-sizing","min-height"].forEach(function(e){t.style.removeProperty(e)})}function r(){setTimeout(function(){addEventListener("beforeprint",n),addEventListener("afterprint",o)},0)}"complete"===document.readyState?r():addEventListener("load",r)}();</script>
+
+<style id="mm-header-local">@media (min-width:768px) and (min-height:600px){.mm-hdr-c .header-inner{padding-top:10px!important;padding-bottom:6px!important}.mm-hdr-c .hdr-h1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}@media(max-width:640px){.mm-hdr-c .hdr-h1{font-size:15px!important}}}</style>
+<script id="mm-header-js" data-shell=".hdr-shell" data-hide=".hdr-eyebrow,.hdr-sub,.hdr-right-wrap">!function(){var t=document.currentScript,e=t.getAttribute("data-shell"),n=t.getAttribute("data-hide")||"",i=t.getAttribute("data-mq")||"(min-width:768px) and (min-height:600px)";if(e&&window.matchMedia){var d=document.createElement("style");d.id="mm-header-css",d.textContent="@media "+i+"{.mm-hdr{position:-webkit-sticky;position:sticky;top:0;z-index:1100}html{scroll-padding-top:calc(var(--mm-hdr-h,0px) + 8px)}"+(n?".mm-hdr.mm-hdr-c :is("+n+"){display:none!important}":"")+"}@media print{.mm-hdr{position:static!important;margin-bottom:0!important}html{scroll-padding-top:0!important}}",document.head.appendChild(d);var o=window.matchMedia(i),r=null,m=0,a=0,s=!1,c=0,u=0;if(!y()){var l=new MutationObserver(function(){y()&&l.disconnect()});l.observe(document.documentElement,{childList:!0,subtree:!0}),setTimeout(function(){l.disconnect()},15e3)}window.mmHeaderRemeasure=function(){r&&w()}}function h(){return o.matches}function p(){document.documentElement.style.setProperty("--mm-hdr-h",h()?(s?a:m)+"px":"0px")}function f(t){s=t,r.classList.toggle("mm-hdr-c",s),r.style.marginBottom=s?m-a+"px":"",p()}function w(){var t=s;if(r.classList.remove("mm-hdr-c"),r.style.marginBottom="",!h())return s=!1,m=a=0,void p();m=r.offsetHeight,n?(r.classList.add("mm-hdr-c"),a=r.offsetHeight,r.classList.remove("mm-hdr-c")):a=m,s=!1,f(t&&m-a>4),v()}function v(){if(c=0,r&&h()){var t=m-a,e=t>4&&(window.pageYOffset||document.documentElement.scrollTop)>t;e!==s&&f(e)}}function g(){c||(c=requestAnimationFrame(v))}function L(){var t=window.innerWidth;t!==u&&(u=t,w())}function y(){try{r=document.querySelector(e)}catch(t){return r=null,!0}return!!r&&(r.classList.add("mm-hdr"),u=window.innerWidth,w(),window.addEventListener("scroll",g,{passive:!0}),window.addEventListener("resize",L),o.addEventListener?o.addEventListener("change",w):o.addListener&&o.addListener(w),document.fonts&&document.fonts.ready&&document.fonts.ready.then(w),window.addEventListener("load",w),!0)}}();</script>
+
+<style id="mm-input">
+
+@media screen{
+  input:not([type=checkbox],[type=radio],[type=range],[type=hidden],[type=button],[type=submit],[type=reset],[type=image],[type=file],[type=color]):not([data-mm-input=off],[id*=mm-proj] *,[class*=mm-proj] *,.a4-page *,#a4Page *,#a4-page *,#a4-content *,#report-zone *,.lk54-box *,.lk55-box *):not(table *),
+  select:not([multiple]):not([data-mm-input=off],[id*=mm-proj] *,[class*=mm-proj] *,.a4-page *,#a4Page *,#a4-page *,#a4-content *,#report-zone *,.lk54-box *,.lk55-box *):not(table *){box-sizing:border-box!important;height:38px!important;min-height:38px!important;padding-top:0!important;padding-bottom:0!important;line-height:normal!important;font-family:Pretendard,'Pretendard Variable','Noto Sans KR',-apple-system,sans-serif!important;font-size:12px!important;font-weight:500!important;font-variant-numeric:tabular-nums}
+  select:not([multiple]):not([data-mm-input=off],[id*=mm-proj] *,[class*=mm-proj] *,.a4-page *,#a4Page *,#a4-page *,#a4-content *,#report-zone *,.lk54-box *,.lk55-box *):not(table *){text-overflow:ellipsis}
+  table input:not([type=checkbox],[type=radio],[type=range],[type=hidden],[type=button],[type=submit],[type=reset],[type=image],[type=file],[type=color]):not([data-mm-input=off],[id*=mm-proj] *,[class*=mm-proj] *,.a4-page *,#a4Page *,#a4-page *,#a4-content *,#report-zone *,.lk54-box *,.lk55-box *),
+  table select:not([multiple]):not([data-mm-input=off],[id*=mm-proj] *,[class*=mm-proj] *,.a4-page *,#a4Page *,#a4-page *,#a4-content *,#report-zone *,.lk54-box *,.lk55-box *){box-sizing:border-box!important;height:28px!important;min-height:28px!important;padding-top:0!important;padding-bottom:0!important;line-height:normal!important;font-family:Pretendard,'Pretendard Variable','Noto Sans KR',-apple-system,sans-serif!important;font-size:11px!important;font-weight:500!important;font-variant-numeric:tabular-nums}
+}
+@media screen and (max-width:768px),screen and (hover:none) and (pointer:coarse){
+  input:not([type=checkbox],[type=radio],[type=range],[type=hidden],[type=button],[type=submit],[type=reset],[type=image],[type=file],[type=color]):not([data-mm-input=off],[id*=mm-proj] *,[class*=mm-proj] *,.a4-page *,#a4Page *,#a4-page *,#a4-content *,#report-zone *,.lk54-box *,.lk55-box *):not(table *),
+  select:not([multiple]):not([data-mm-input=off],[id*=mm-proj] *,[class*=mm-proj] *,.a4-page *,#a4Page *,#a4-page *,#a4-content *,#report-zone *,.lk54-box *,.lk55-box *):not(table *){height:40px!important;min-height:40px!important}
+  table input:not([type=checkbox],[type=radio],[type=range],[type=hidden],[type=button],[type=submit],[type=reset],[type=image],[type=file],[type=color]):not([data-mm-input=off],[id*=mm-proj] *,[class*=mm-proj] *,.a4-page *,#a4Page *,#a4-page *,#a4-content *,#report-zone *,.lk54-box *,.lk55-box *),
+  table select:not([multiple]):not([data-mm-input=off],[id*=mm-proj] *,[class*=mm-proj] *,.a4-page *,#a4Page *,#a4-page *,#a4-content *,#report-zone *,.lk54-box *,.lk55-box *){height:36px!important;min-height:36px!important}
+}
+@media screen and (max-width:768px),screen and (hover:none) and (pointer:coarse) and (max-height:500px){
+  input:not([type=checkbox],[type=radio],[type=range],[type=hidden],[type=button],[type=submit],[type=reset],[type=image],[type=file],[type=color]):not([data-mm-input=off],[id*=mm-proj] *,[class*=mm-proj] *,.a4-page *,#a4Page *,#a4-page *,#a4-content *,#report-zone *,.lk54-box *,.lk55-box *):not(table *),
+  select:not([multiple]):not([data-mm-input=off],[id*=mm-proj] *,[class*=mm-proj] *,.a4-page *,#a4Page *,#a4-page *,#a4-content *,#report-zone *,.lk54-box *,.lk55-box *):not(table *){font-size:14px!important;font-weight:500!important}
+}
+
+@media screen and (max-width:480px){
+  div:has(>div>#author){grid-template-columns:1fr!important}
+}
+</style>
+
+<script id="mm-fab-js" data-items="[&quot;#fab-group &gt; .help-fab&quot;,&quot;.mm-reset-btn&quot;,{&quot;sel&quot;:&quot;.mm-save-btn&quot;,&quot;kind&quot;:&quot;pill&quot;}]">!function(){var t=document.currentScript;if(t&&!window.MMFab){var n="v1.0",e=/install|pwa-fab|pwa-hdr/i,i=f("data-items","[]").map(function(t){var n="string"==typeof t?{sel:t}:t;return{sel:n.sel,kind:n.kind||"tile",install:void 0!==n.install?!!n.install:e.test(n.sel)}});"0"===t.getAttribute("data-pill")||i.some(function(t){return".mm-proj-btn"===t.sel})||i.push({sel:".mm-proj-btn",kind:"pill"});var a=[".pwa-install-banner",".pwa-banner",".pwa-outer",".install-banner",".ibar",".iosgd","#pwa-banner","#pwaBanner","#pwa-install-banner","#pwa-install-bar","#pwa-bottom-banner","#installBanner","#sw-update-bar","#mm-ios-tip"],r=a.concat(f("data-avoid","[]"));if(i.length){var o=window.matchMedia?matchMedia("(max-width:767px)"):null,d=window.matchMedia?matchMedia("(max-height:500px)"):null,p=window.matchMedia?matchMedia("(display-mode: standalone)"):null,l=!1,m=document.createElement("style");m.id="mm-fab-live";var s=document.createElement("style");s.id="mm-fab-style";var u=i.map(function(t){return t.sel}).concat(a,f("data-print-hide","[]")).join(",");s.textContent="@media print{"+u+"{display:none!important}}",document.head.appendChild(s),document.head.appendChild(m);var c="",h={},b=0;g(),addEventListener("resize",x),addEventListener("orientationchange",x),addEventListener("load",x),addEventListener("appinstalled",function(){l=!0,x()}),p&&(p.addEventListener?p.addEventListener("change",x):p.addListener&&p.addListener(x)),document.addEventListener("transitionend",x,!0),document.addEventListener("animationend",x,!0),window.MutationObserver&&new MutationObserver(x).observe(document.body,{childList:!0,subtree:!0,attributes:!0,attributeFilter:["class","style","hidden"]}),window.MMFab={ver:n,layout:g,state:function(){return h}}}}function f(n,e){try{return JSON.parse(t.getAttribute(n)||e)}catch(t){return JSON.parse(e)}}function v(t){if(!t||!t.getClientRects().length)return!1;var n=getComputedStyle(t);return"hidden"!==n.visibility&&"none"!==n.display}function g(){var t,e,a=(t=o&&o.matches,e=d&&d.matches,{R:t?12:18,B:t?16:18,G:e?6:8,tile:e?[60,60]:[72,76],pill:[72,28],mini:[44,44]}),s=innerWidth,u=innerHeight,b=0,f=[];r.forEach(function(t){var n;try{n=document.querySelectorAll(t)}catch(t){return}Array.prototype.forEach.call(n,function(n){if(v(n)){var e=n.getBoundingClientRect();if(!(e.top>=u-1||e.bottom<u-240||e.right<s-a.R-a.tile[0]||e.height>.6*u)){var i=u-e.top+a.G;i>b&&(b=i),f.push(t)}}})});var g=b,x="",w=[],y=null,M=l||!(!p||!p.matches)||!0===navigator.standalone;if(i.forEach(function(t){if(t.install&&M)x+=t.sel+"{display:none!important}";else{var n;try{n=document.querySelector(t.sel)}catch(t){return}if(v(n)){var e=a[t.kind]||a.tile,i="bottom:calc("+a.B+"px + env(safe-area-inset-bottom,0px) + "+Math.round(g)+"px)!important;";x+=t.sel+"{position:fixed!important;right:"+a.R+"px!important;left:auto!important;top:auto!important;"+i+"width:"+e[0]+"px!important;height:"+e[1]+"px!important;min-width:0!important;min-height:0!important;max-width:none!important;max-height:none!important;margin:0!important;box-sizing:border-box!important;z-index:1200!important;"+("tile"===t.kind?"padding:4px 3px!important;border-radius:16px!important;justify-content:center!important;align-items:center!important;gap:2px!important;line-height:1.15!important;text-align:center!important;":"")+("pill"===t.kind?"padding:0 4px!important;border-radius:999px!important;justify-content:center!important;gap:3px!important;font-size:11.5px!important;line-height:1!important;":"")+("mini"===t.kind?"padding:0!important;border-radius:50%!important;":"")+"}","pill"===t.kind&&".mm-proj-btn"===t.sel&&(y=g),w.push({sel:t.sel,kind:t.kind,bottom:a.B+Math.round(g)}),g+=e[1]+a.G}}}),null!==y){var E=a.B+Math.round(y)+a.pill[1]+6;x+=".mm-proj-menu{right:"+a.R+"px!important;left:auto!important;top:auto!important;bottom:calc("+E+"px + env(safe-area-inset-bottom,0px))!important;max-height:calc(100vh - "+(E+8)+"px)!important;overflow:auto!important}"}(x="@media screen{"+x+"}")!==c&&(m.textContent=x,c=x),h={ver:n,geo:a,lift:Math.round(b),liftBy:f,installed:M,slots:w}}function x(){b||(b=(window.requestAnimationFrame||setTimeout)(function(){b=0,g()}))}}();</script>
+
+<script>window.MMSaveAdapter=function(){function e(e){return document.getElementById(e)}var t=["projectName","client","siteLoc","author","reportDate","sys","H","q","years","B","lv1","lv2","L2on","L3on","L1nm","L1type","L1g","L1gs","L1c","L1phi","L2nm","L2type","L2top","L2g","L2gs","L2c","L2phi","L3nm","L3type","L3top","L3g","L3gs","L3c","L3phi","zw","pile","grade","a","D","pmode","wood","tLag","wale","ws","strut","sL","ath","adia","tau","aLb","aLf","tbond","amar","tall"];return{ver:"6.1.0",ready:function(){return"function"==typeof recalc&&!!e("tall")&&e("pile").options.length>0},collect:function(){return{fields:(n=t,o={},n.forEach(function(t){var n=e(t);n&&(o[t]="checkbox"===n.type||"radio"===n.type?n.checked:n.value)}),o)};var n,o},project:function(){return{"사업명":e("projectName").value,"작성자":e("author").value,"발주처":e("client").value,"위치":e("siteLoc").value}},restore:function(n,o,a){!function(e,t,n){Object.keys(e).forEach(function(e){t.indexOf(e)<0&&n.unknown++})}(n,["fields"],a),function(t,n,o,a){t&&"object"==typeof t&&!Array.isArray(t)?(Object.keys(t).forEach(function(t){(n.indexOf(t)<0||!e(t))&&a.unknown++}),n.forEach(function(n){var r=e(n),c=t[n];if(r&&Object.prototype.hasOwnProperty.call(t,n)){if("checkbox"===r.type||"radio"===r.type){if("boolean"!=typeof c)return void a.bad++}else if("string"!=typeof c||"SELECT"===r.tagName&&!Array.prototype.some.call(r.options,function(e){return e.value===c}))return void(("SELECT"!==r.tagName||""!==c||r.value)&&a.bad++);o.setField(r,"SELECT"===r.tagName?c:function(e){return"string"==typeof e?e.replace(/[<>]/g,""):e}(c))}})):null!=t&&a.bad++}(n.fields,t,o,a),recalc()}}}();</script>
+
+<script id="mm-save-js" data-tool="Temporary-Earth-Retaining" data-name="흙막이" data-reset="{&quot;make&quot;:&quot;help-fab&quot;}" data-ex="{&quot;name&quot;:&quot;#projectName&quot;,&quot;author&quot;:&quot;#author&quot;,&quot;out&quot;:&quot;.mm-btn-print,.mm-btn-jpg&quot;}">!function(){var t=document.currentScript;if(t&&!window.MMSave){var e="v1.1",n=t.getAttribute("data-tool")||"",r=t.getAttribute("data-name")||n,a="MANMIN_SAVE_AUTO_V1:"+n,o="MANMIN_SAVE_LIST_V1:"+n,i="MANMIN_SAVE_UNDO_V1:"+n,c="MANMIN_PROJECT_V1",s="MANMIN_SAVE_MIG_V1:"+n,u=204800,l=["사업명","위치","발주처","작성자","연면적","지상층","지하층","높이","구조"],m=/pass(word|wd)?|api.?key|service.?key|secret|token|비밀번호|인증키/i,d={};try{d=JSON.parse(t.getAttribute("data-reset")||"{}")||{}}catch(t){d={}}var p={};try{p=JSON.parse(t.getAttribute("data-ex")||"{}")||{}}catch(t){p={}}var v="만민 건축사 신사옥 신축공사",f="(주)대성건축사사무소 김만민",b="MANMIN_ME_V1",y={name:["만민 건축사 신사옥 신축공사 현장","만민 건축사 신축공사 현장","만민 건축사 사옥 신축공사","만민 건축사 신사옥 신축공사 설계용역","만민 건축사 사옥 해체공사","만민빌딩 2026년 하반기 정기안전점검","만민 건축사 전주 신사옥 건립공사","만민 아파트 신축공사"],author:["김만민"]};if("string"==typeof p.nameText&&p.nameText.trim()&&(y.name.push(v),v=p.nameText.trim().slice(0,80)),n){var g={__proto__:1,constructor:1,prototype:1},h={merge:function t(e,n,r,a){r=r||{unknown:0,bad:0};var o=I(e),i=I(n);if("array"===o){if("array"!==i)return r.bad++,e;var c=e.length?e[0]:a;return void 0===c?H(n):n.map(function(e){return t(H(c),e,r)})}if("object"===o){if("object"!==i)return r.bad++,e;var s=H(e);return Object.keys(n).forEach(function(a){!g[a]&&Object.prototype.hasOwnProperty.call(e,a)?s[a]=t(e[a],n[a],r):r.unknown++}),s}return"number"===o&&"string"===i&&""!==n.trim()&&isFinite(+n)?+n:"string"===o&&"number"===i?String(n):"null"===o||"undefined"===o?n:o!==i?(r.bad++,e):n},fields:function(t){var e={};return Array.prototype.forEach.call((t||document).querySelectorAll("input,select,textarea"),function(t){var n=t.getAttribute("data-save")||t.id||t.name;!n||"password"===t.type||"file"===t.type||t.closest("[data-nosave]")||[n,t.id,t.name].some(function(t){return t&&m.test(t)})||t.closest(".mm-save-ui")||("radio"!==t.type?e[n]="checkbox"===t.type?t.checked:t.value:t.checked&&(e[n]=t.value))}),e},setField:J,clone:H},x=!0,S="",w=0,k=null,A=0,M=(document.querySelector("meta[name=theme-color]")||{}).content||"#334155",N='.mm-save-ui{font-family:"Pretendard Variable",Pretendard,"Malgun Gothic",sans-serif;color:#1f2937;line-height:1.45;letter-spacing:0;text-transform:none}.mm-save-btn{position:fixed;right:18px;bottom:18px;z-index:1200;display:inline-flex;align-items:center;justify-content:center;gap:3px;padding:3px 8px;font-size:12px;font-weight:700;border-radius:999px;border:1px solid '+M+";color:"+M+";background:rgba(255,255,255,.96);box-shadow:0 2px 8px rgba(0,0,0,.15);cursor:pointer;white-space:nowrap}.mm-save-btn:hover{background:#fff}.mm-save-back{position:fixed;inset:0;z-index:9000;background:rgba(15,23,42,.45);display:flex;align-items:center;justify-content:center;padding:12px}.mm-save-dlg{background:#fff;border-radius:12px;max-width:520px;width:100%;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:auto;box-shadow:0 12px 40px rgba(0,0,0,.25)}.mm-save-dlg h3{margin:0;padding:14px 16px 4px;font-size:16px;color:"+M+"}.mm-save-note{padding:0 16px 8px;font-size:12px;color:#6b7280}.mm-save-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:4px 16px 8px}.mm-save-dlg button{font:inherit;font-size:14px;border-radius:8px;border:1px solid #d1d5db;background:#fff;cursor:pointer;color:#1f2937;min-height:44px;padding:8px 12px}.mm-save-dlg button.mm-save-main{background:"+M+";border-color:"+M+";color:#fff;font-weight:700}.mm-save-dlg h4{margin:8px 16px 4px;font-size:13px;color:#374151}.mm-save-row{display:flex;gap:6px;padding:0 16px 6px}.mm-save-row input{flex:1;min-width:0;font:inherit;font-size:16px;padding:8px 10px;border:1px solid #d1d5db;border-radius:8px}.mm-save-list{list-style:none;margin:0;padding:0 16px 6px}.mm-save-list li{display:flex;align-items:center;gap:6px;padding:4px 0;border-top:1px solid #eef0f3;font-size:13px}.mm-save-list li span{flex:1;min-width:0;overflow-wrap:anywhere}.mm-save-list li small{color:#6b7280;display:block}.mm-save-list button{min-height:36px;padding:4px 10px;font-size:13px}.mm-save-say{padding:0 16px;font-size:13px}.mm-save-say p{margin:4px 0;padding:8px 10px;border-radius:8px;background:#ecfdf5;color:#065f46}.mm-save-say p.mm-save-warn{background:#fef3c7;color:#92400e}.mm-save-foot{display:flex;gap:8px;justify-content:space-between;padding:10px 16px 14px;flex-wrap:wrap}.mm-save-bar{position:fixed;left:50%;top:calc(10px + env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:1150;background:#fffbeb;border:1px solid #f59e0b;border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,.18);padding:8px 10px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;max-width:calc(100vw - 24px);font-size:13px}.mm-save-bar button{font:inherit;font-size:13px;border-radius:8px;border:1px solid #d1d5db;background:#fff;cursor:pointer;min-height:36px;padding:4px 10px}.mm-save-bar button.mm-save-main{background:#b45309;border-color:#b45309;color:#fff;font-weight:700}.mm-save-undo{position:fixed;left:50%;bottom:70px;transform:translateX(-50%);z-index:1150;background:#eff6ff;border:1px solid #3b82f6;border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,.18);padding:8px 10px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;max-width:calc(100vw - 24px);font-size:13px}.mm-save-undo button{font:inherit;font-size:13px;border-radius:8px;border:1px solid #d1d5db;background:#fff;cursor:pointer;min-height:36px;padding:4px 10px}.mm-save-undo button.mm-save-main{background:#1d4ed8;border-color:#1d4ed8;color:#fff;font-weight:700}.mm-save-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:9001;background:#111827;color:#fff;padding:8px 14px;border-radius:8px;font-size:13px;max-width:calc(100vw - 32px)}@media print{.mm-save-ui,.mm-reset-btn{display:none!important}}";window.addEventListener("pagehide",ft),document.addEventListener("visibilitychange",function(){"hidden"===document.visibilityState&&ft()}),["input","change","click"].forEach(function(t){document.addEventListener(t,function(t){t.target&&t.target.closest&&t.target.closest(".mm-save-ui,.mm-reset-btn")||vt()},!0)});var j=!1;window.MMSave={version:e,tool:n,open:dt,snap:function(){return U()},check:F,reset:nt,undo:rt,util:h,keys:{auto:a,list:o,undo:i,me:b},example:{name:v,author:f}},"loading"===document.readyState?document.addEventListener("DOMContentLoaded",gt):gt()}}function E(t,e){return y[t].indexOf(e)>=0}function T(t){return String(null==t?"":t).replace(/[&<>"']/g,function(t){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[t]})}function O(t){return(t<10?"0":"")+t}function q(t){return t.getFullYear()+"-"+O(t.getMonth()+1)+"-"+O(t.getDate())}function L(t){var e=new Date(t);return isNaN(e)?"모름":q(e)+" "+O(e.getHours())+":"+O(e.getMinutes())}function I(t){return Array.isArray(t)?"array":null===t?"null":typeof t}function H(t){return null==t?t:JSON.parse(JSON.stringify(t))}function _(t,e){if(e=e||0,!t||"object"!=typeof t)return t;if(e>12)return Array.isArray(t)?[]:{};if(Array.isArray(t))return t.map(function(t){return _(t,e+1)});var n={};return Object.keys(t).forEach(function(r){m.test(r)||g[r]||(n[r]=_(t[r],e+1))}),n}function J(t,e){if(!t)return!1;if("checkbox"===t.type||"radio"===t.type){if(t.checked===!!e)return!0;t.checked=!!e}else{var n=Object.getPrototypeOf(t),r=Object.getOwnPropertyDescriptor(n,"value");r&&r.set?r.set.call(t,null==e?"":String(e)):t.value=null==e?"":String(e)}return t.dispatchEvent(new Event("input",{bubbles:!0})),t.dispatchEvent(new Event("change",{bubbles:!0})),!0}function z(){return window.MMSaveAdapter||null}function C(){var t=z();try{return!(!t||t.ready&&!t.ready())}catch(t){return!1}}function D(t){try{return localStorage.getItem(t)}catch(t){return null}}function P(t,e){try{return localStorage.setItem(t,e),!0}catch(t){return!1}}function V(t){try{localStorage.removeItem(t)}catch(t){}}function R(){var t={},e=null;try{e=JSON.parse(D(c)||"null")}catch(t){e=null}var n={},r=z();try{n=(r&&r.project?r.project():window.MMProject&&window.MMProject.collect?window.MMProject.collect():{})||{}}catch(t){n={}}var a=null!=n["사업명"]?String(n["사업명"]).trim():"";return e&&a&&String(e["사업명"]||"").trim()!==a&&(e=null),l.forEach(function(r){var a=null!=n[r]&&""!==String(n[r]).trim()?n[r]:e&&e[r];null!=a&&""!==String(a).trim()&&"object"!=typeof a&&(t[r]=String(a).trim().slice(0,200))}),t}function U(){var t=z(),a=_(H(t.collect()));return{manmin:"tool-save",v:1,sv:e,tool:n,name:r,ver:String(t.ver||""),saved:(new Date).toISOString(),project:R(),data:a}}function F(t){return!t||"object"!=typeof t||Array.isArray(t)?"MANMIN 저장 파일이 아닙니다.":"site-bundle"===t.manmin?"MANMIN 「현장 파일」(도구 사이 연계값)입니다 — 이 파일은 「🗂 현장 파일」 단추에서 여세요.":t._app&&/RTS/.test(t._app)?"27 부하계산(.rts) 파일입니다 — 부하계산 도구에서 여세요.":"tool-save"!==t.manmin||1!==t.v||!t.data||"object"!=typeof t.data||Array.isArray(t.data)?"MANMIN 저장 파일 형식이 아닙니다.":t.tool!==n?"「"+T(t.name||t.tool||"다른")+"」 도구 파일입니다 — 이 도구("+T(r)+")에서는 열 수 없습니다.":""}function G(t){var e=p[t];if(!e)return null;try{if(0===String(e).indexOf("label:")){var n=String(e).slice(6),r=Array.prototype.filter.call(document.querySelectorAll("label"),function(t){return 0===t.textContent.trim().indexOf(n)})[0];return r&&r.parentElement?r.parentElement.querySelector("input:not([type=checkbox]):not([type=radio]),textarea"):null}return document.querySelector(e)}catch(t){return null}}function X(){var t=null;try{t=JSON.parse(D(b)||"null")}catch(e){t=null}return t&&"string"==typeof t.author?t.author.trim().slice(0,80):""}function B(t){return"name"===t?v:X()||f}function K(t){var e=G(t);if(e)return String(e.value||"").trim();try{var n=z()&&z().project&&z().project();return n?String(n["name"===t?"사업명":"작성자"]||"").trim():null}catch(t){return null}}function Y(t,e){return null!=e&&("name"===t?e===v:!X()&&e===f)}function Q(){["name","author"].forEach(function(t){var e=G(t);e&&(Y(t,String(e.value||"").trim())?e.hasAttribute("data-mm-ex")||e.setAttribute("data-mm-ex",""):e.hasAttribute("data-mm-ex")&&e.removeAttribute("data-mm-ex"))})}function W(){["name","author"].forEach(function(t){var e=G(t);e&&String(e.value||"").trim()!==B(t)&&J(e,B(t))}),Q()}function Z(){var t=!1;return["name","author"].forEach(function(e){var n=G(e);if(n){var r=String(n.value||"").trim();E(e,r)&&r!==B(e)&&(J(n,B(e)),t=!0)}}),t}function $(t){clearTimeout(A),A=0;var e={unknown:0,bad:0};z().restore(H(t.data),h,e);var n=document.querySelector(".mm-save-bar");return n&&n.remove(),x=!1,Z(),setTimeout(function(){Z()&&vt(),Q()},250),Q(),vt(),e}function tt(){var t=null;try{t=JSON.parse(D(i)||"null")}catch(e){t=null}return t&&!F(t)?t:null}function et(){if(null==k)throw new Error("처음 값을 아직 읽지 못했습니다");var t=U();t.title="초기화 직전",P(i,JSON.stringify(t));var e=d.fn&&"function"==typeof window[d.fn]?window[d.fn]:null;if(e){var n=window.confirm;window.confirm=function(){return!0};try{e()}finally{window.confirm=n}var r=document.querySelector(".mm-save-bar");r&&r.remove(),x=!1,vt()}else $({data:H(k)});W(),clearTimeout(A),A=setTimeout(function(){A=0,W(),vt()},300),function(){Array.prototype.forEach.call(document.querySelectorAll(".mm-save-undo"),function(t){t.remove()});var t=ct("div","mm-save-ui mm-save-undo no-print");t.setAttribute("role","status"),t.innerHTML='<span>🔄 입력을 초기화했습니다.</span><button type="button" class="mm-save-main">↩ 되돌리기</button><button type="button" class="mm-save-x">닫기</button>',document.body.appendChild(t),t.querySelector(".mm-save-main").onclick=function(){t.remove(),rt()},t.querySelector(".mm-save-x").onclick=function(){t.remove()},setTimeout(function(){t.isConnected&&t.remove()},2e4)}()}function nt(){if(C()&&!document.querySelector(".mm-save-back")){var t=lt("입력 전체 초기화","<h3>🔄 입력 전체 초기화 — "+T(r)+'</h3><div class="mm-save-note">입력값이 모두 처음 상태로 바뀝니다'+(p.name||p.author?"(공사명 · 작성자는 처음 값"+(p.author&&X()?" · 작성자는 내 정보":"")+")":"")+'. 지금 값은 초기화 뒤 「↩ 되돌리기」로 한 번 되살릴 수 있습니다.<br>저장한 파일 · 이 브라우저 저장 목록 · 건물개요는 그대로입니다.</div><div class="mm-save-say" role="alert"></div><div class="mm-save-foot"><button type="button" class="mm-save-close">취소</button><button type="button" class="mm-save-main mm-save-rgo">🔄 초기화</button></div>');t.el.querySelector(".mm-save-rgo").onclick=function(){try{et(),t.close()}catch(e){t.el.querySelector(".mm-save-say").innerHTML=ut("초기화하지 못했습니다 — "+T(e&&e.message||e),!0)}};var e=t.el.querySelector(".mm-save-rgo");e&&e.focus()}}function rt(){var t=tt();if(t)try{var e=$(t);V(i),st("초기화하기 전 값으로 되돌렸습니다"+at(e))}catch(t){st("되돌리지 못했습니다")}else st("되돌릴 값이 없습니다")}function at(t,e){var n=[];return t.unknown&&n.push("모르는 칸 "+t.unknown+"개는 무시"),t.bad&&n.push("형식이 맞지 않는 값 "+t.bad+"개는 지금 값 유지"),e&&e.ver&&z().ver&&e.ver!==String(z().ver)&&n.push("저장한 판 "+e.ver+" → 지금 판 "+z().ver),n.length?" ("+n.join(" · ")+")":""}function ot(t){var e=t.project&&t.project["사업명"]||"이름없음";return e=String(e).replace(/[\\/:*?"<>|\u0000-\u001f]/g,"").replace(/\s+/g,"_").slice(0,40)||"이름없음","MANMIN_"+String(r).replace(/[\\/:*?"<>|\s]/g,"")+"_"+e+"_"+q(new Date)+".json"}function it(){var t=null;try{t=JSON.parse(D(o)||"[]")}catch(e){t=[]}return Array.isArray(t)?t.filter(function(t){return t&&!F(t)}):[]}function ct(t,e,n){var r=document.createElement(t);return e&&(r.className=e),null!=n&&(r.innerHTML=n),r}function st(t){var e=ct("div","mm-save-ui mm-save-toast no-print");e.setAttribute("role","status"),e.textContent=t,document.body.appendChild(e),setTimeout(function(){e.remove()},2800)}function ut(t,e){return"<p"+(e?' class="mm-save-warn"':"")+">"+t+"</p>"}function lt(t,e){var n=document.activeElement;Array.prototype.forEach.call(document.querySelectorAll(".mm-save-back"),function(t){t.remove()});var r=ct("div","mm-save-ui mm-save-back no-print"),a=ct("div","mm-save-dlg");function o(){r.remove(),document.removeEventListener("keydown",i);try{n&&n.focus&&n.isConnected&&n.focus()}catch(t){}}function i(t){"Escape"===t.key&&o()}return a.setAttribute("role","dialog"),a.setAttribute("aria-modal","true"),a.setAttribute("aria-label",t),a.innerHTML=e,r.appendChild(a),document.body.appendChild(r),document.addEventListener("keydown",i),r.addEventListener("click",function(t){t.target===r&&o()}),Array.prototype.forEach.call(a.querySelectorAll(".mm-save-close"),function(t){t.onclick=o}),{el:a,close:o}}function mt(t){try{var e=new File([JSON.stringify(t,null,1)],ot(t),{type:"application/json"});return navigator.canShare&&navigator.canShare({files:[e]})?e:null}catch(t){return null}}function dt(){if(C()){if(!document.querySelector(".mm-save-back")){var t=it(),e=!!(navigator.share&&navigator.canShare&&mt({manmin:"tool-save",project:{}})),n=tt(),i=lt("저장 · 불러오기","<h3>💾 저장 · 불러오기 — "+T(r)+'</h3><div class="mm-save-note">입력한 값 전체를 <b>이 기기 안에</b> 저장합니다(서버 · GitHub 로 보내지 않음). 다른 기기 · 브라우저로 옮길 때는 파일로 저장해 그쪽에서 불러오세요. 파일에는 사업명 · 주소가 들어가니 보관에 주의하세요.</div><div class="mm-save-grid"><button type="button" class="mm-save-main mm-save-f">💾 파일로 저장</button>'+(e?'<button type="button" class="mm-save-sh">📤 공유</button>':"")+'<button type="button" class="mm-save-ld">📂 파일 불러오기</button></div><h4>🗂 이 브라우저 저장 목록 (최근 10건)'+(t.length>=10?" — 가득 참: 새로 저장하면 가장 오래된 1건이 지워집니다":"")+'</h4><div class="mm-save-row"><input type="text" class="mm-save-nm" maxlength="60" placeholder="이름 (예: ○○현장 1안)" aria-label="저장 이름" data-nosave data-mm-input="off"><button type="button" class="mm-save-add">저장</button></div><ul class="mm-save-list">'+(t.length?t.map(function(t,e){return"<li><span><b>"+T(t.title||"(이름 없음)")+"</b><small>"+T(L(t.saved))+(t.project&&t.project["사업명"]?" · "+T(t.project["사업명"]):"")+'</small></span><button type="button" data-o="'+e+'">열기</button><button type="button" data-d="'+e+'" aria-label="'+T(t.title||"")+' 지우기">지우기</button></li>'}).join(""):"<li><span><small>저장한 것이 없습니다.</small></span></li>")+"</ul>"+(p.author?'<h4>👤 내 정보 (작성자)</h4><div class="mm-save-note">등록하면 이 브라우저의 모든 MANMIN 도구에서 처음 작성자('+T(f)+') 대신 이 이름으로 시작합니다. 이 기기에만 저장(서버로 보내지 않음).</div><div class="mm-save-row"><input type="text" class="mm-save-me" maxlength="80" placeholder="예: (주)○○건축사사무소 홍길동" aria-label="내 정보 작성자" value="'+T(X())+'" data-nosave data-mm-input="off"><button type="button" class="mm-save-meok">등록</button>'+(X()?'<button type="button" class="mm-save-mex">지우기</button>':"")+"</div>":"")+'<h4>🔄 입력 전체 초기화</h4><div class="mm-save-row"><button type="button" class="mm-save-rs">🔄 입력 전체 초기화</button>'+(n?'<button type="button" class="mm-save-un">↩ 초기화 되돌리기 · '+T(L(n.saved))+"</button>":"")+'</div><div class="mm-save-say" role="alert"></div><div class="mm-save-foot"><button type="button" class="mm-save-clr">🧹 자동 임시 저장 지우기</button><button type="button" class="mm-save-close">닫기</button></div>'),s=i.el,m=s.querySelector(".mm-save-say");s.querySelector(".mm-save-f").onclick=function(){try{var t=U();!function(t){var e=URL.createObjectURL(new Blob([JSON.stringify(t,null,1)],{type:"application/json"})),n=document.createElement("a");n.href=e,n.download=ot(t),document.body.appendChild(n),n.click(),n.remove(),setTimeout(function(){URL.revokeObjectURL(e)},4e3)}(t),m.innerHTML=ut("「"+T(ot(t))+"」을 내려받았습니다. 휴대폰은 다운로드 폴더(아이폰은 「파일」 앱)에 있습니다.")}catch(t){m.innerHTML=ut("파일을 만들지 못했습니다 — "+T(t&&t.message||t),!0)}};var d=s.querySelector(".mm-save-sh");d&&(d.onclick=function(){var t,e;try{e=mt(t=U())}catch(t){e=null}e?navigator.share({files:[e],title:ot(t)}).then(function(){m.innerHTML=ut("공유했습니다.")},function(t){t&&"AbortError"!==t.name&&(m.innerHTML=ut("공유하지 못했습니다 — 「파일로 저장」을 쓰세요.",!0))}):m.innerHTML=ut("이 브라우저는 파일 공유를 지원하지 않습니다 — 「파일로 저장」을 쓰세요.",!0)}),s.querySelector(".mm-save-ld").onclick=function(){!function(t,e){Array.prototype.forEach.call(document.querySelectorAll("input.mm-save-pick"),function(t){t.remove()});var n=document.createElement("input");n.type="file",n.className="mm-save-pick",n.accept=".json,application/json",n.style.display="none",document.body.appendChild(n),n.addEventListener("cancel",function(){n.remove()}),n.onchange=function(){if(n.isConnected){var a=n.files&&n.files[0];if(n.remove(),a)if(a.size>u)t.innerHTML=ut("파일이 너무 큽니다(200 KB 넘음) — MANMIN 저장 파일이 아닙니다.",!0);else{var o=new FileReader;o.onerror=function(){t.innerHTML=ut("파일을 읽지 못했습니다.",!0)},o.onload=function(){var n;try{n=JSON.parse(String(o.result||""))}catch(e){return void(t.innerHTML=ut("JSON 파일이 아니거나 깨져 있습니다.",!0))}var a=F(n);a?t.innerHTML=ut(a,!0):(e.close(),function(t){var e=t.project&&"object"==typeof t.project?t.project:{},n=l.filter(function(t){return null!=e[t]&&""!==String(e[t]).trim()&&"object"!=typeof e[t]}),a=lt("파일 불러오기",'<h3>📂 파일 불러오기</h3><div class="mm-save-note">저장 시각 · '+T(L(t.saved))+(t.ver?" · 저장한 판 "+T(t.ver):"")+(e["사업명"]?"<br>사업명 · <b>"+T(e["사업명"])+"</b>":"")+"<br>지금 화면의 입력값은 파일 값으로 바뀝니다.</div>"+(n.length?'<div class="mm-save-note"><label><input type="checkbox" class="mm-save-pj"> 건물개요(모든 MANMIN 도구 공통 — '+T(n.join(" · "))+")도 이 파일 값으로 바꾸기</label></div>":"")+'<div class="mm-save-say" role="alert"></div><div class="mm-save-foot"><button type="button" class="mm-save-close">닫기</button><button type="button" class="mm-save-main mm-save-go">불러오기</button></div>');a.el.querySelector(".mm-save-go").onclick=function(){var o,i=a.el.querySelector(".mm-save-say");try{o=$(t)}catch(t){return void(i.innerHTML=ut("불러오지 못했습니다 — "+T(t&&t.message||t),!0))}var s=a.el.querySelector(".mm-save-pj"),u="";if(s&&s.checked){var l={};n.forEach(function(t){l[t]=String(e[t]).trim().slice(0,200)}),l.updated=L((new Date).toISOString()),l.from=r+" 저장 파일",u=P(c,JSON.stringify(l))?" · 건물개요도 바꿈":" · 건물개요는 저장하지 못함"}a.close(),st("불러왔습니다"+u+at(o,t))}}(n))},o.readAsText(a)}}},n.click()}(m,i)},s.querySelector(".mm-save-add").onclick=function(){var t=s.querySelector(".mm-save-nm").value.trim();if(t){var e;try{e=U()}catch(t){return void(m.innerHTML=ut("저장하지 못했습니다 — "+T(t&&t.message||t),!0))}e.title=t.slice(0,60);var n=it(),r=null;n.unshift(e),n.length>10&&(r=n.splice(10)),P(o,JSON.stringify(n))?(i.close(),st("「"+t+"」 저장"+(r?" · 가장 오래된 "+r.length+"건은 지웠습니다(최근 10건만 남김)":""))):m.innerHTML=ut("이 브라우저 저장소가 가득 찼거나 막혀 있습니다 — 「파일로 저장」을 쓰세요.",!0)}else m.innerHTML=ut("저장 이름을 적으세요.",!0)},Array.prototype.forEach.call(s.querySelectorAll("[data-o]"),function(t){t.onclick=function(){var e=it()[+t.getAttribute("data-o")];if(e)try{var n=$(e);i.close(),st("「"+(e.title||"")+"」을 열었습니다"+at(n,e))}catch(t){m.innerHTML=ut("열지 못했습니다 — "+T(t&&t.message||t),!0)}}}),Array.prototype.forEach.call(s.querySelectorAll("[data-d]"),function(t){t.onclick=function(){var e=it(),n=+t.getAttribute("data-d"),r=e[n];if(r){if("1"!==t.getAttribute("data-sure"))return t.setAttribute("data-sure","1"),void(t.textContent="정말 지우기");e.splice(n,1),P(o,JSON.stringify(e)),i.close(),st("「"+(r.title||"")+"」을 지웠습니다"),dt()}}}),s.querySelector(".mm-save-rs").onclick=function(){i.close(),nt()};var v=s.querySelector(".mm-save-un");v&&(v.onclick=function(){i.close(),rt()});var g=s.querySelector(".mm-save-meok");g&&(g.onclick=function(){var t=s.querySelector(".mm-save-me").value.trim().slice(0,80),e=X(),n=G("author");if(t)if(P(b,JSON.stringify({author:t,updated:(new Date).toISOString()}))){if(n){var r=String(n.value||"").trim();(""===r||r===f||e&&r===e||y.author.indexOf(r)>=0)&&J(n,t)}Q(),vt(),m.innerHTML=ut("등록했습니다 — 이 브라우저의 MANMIN 도구에서 작성자가 「"+T(t)+"」로 시작합니다.")}else m.innerHTML=ut("저장하지 못했습니다(이 브라우저 저장 공간).",!0);else m.innerHTML=ut("작성자 이름을 입력하세요.",!0)});var h=s.querySelector(".mm-save-mex");h&&(h.onclick=function(){var t=X(),e=G("author");V(b),e&&t&&String(e.value||"").trim()===t&&J(e,f),Q(),vt(),m.innerHTML=ut("내 정보를 지웠습니다 — 작성자는 처음 값으로 시작합니다.")}),s.querySelector(".mm-save-clr").onclick=function(){V(a),m.innerHTML=ut("이 도구의 자동 임시 저장을 지웠습니다.")}}}else st("화면을 준비하는 중입니다 — 잠시 뒤 다시 누르세요")}function pt(){if(w=0,!x&&C()){var t;try{t=U()}catch(t){return}JSON.stringify(t.data)!==S?P(a,JSON.stringify(t)):V(a)}}function vt(){clearTimeout(w),w=0,x||(w=setTimeout(pt,2e3))}function ft(){w&&(clearTimeout(w),pt())}function bt(){var t;(function(){try{var t=z();if("function"!=typeof t.migrate||D(s))return;var o=t.migrate();if(P(s,(new Date).toISOString()),!o||!o.data||"object"!=typeof o.data||Array.isArray(o.data)||D(a))return;P(a,JSON.stringify({manmin:"tool-save",v:1,sv:e,tool:n,name:r,ver:String(t.ver||""),saved:"string"==typeof o.saved?o.saved:(new Date).toISOString(),project:R(),data:_(H(o.data))}))}catch(t){}}(),t=!1,["name","author"].forEach(function(e){var n=G(e);if(n){var r=String(n.value||"").trim(),a=B(e);r===a||""!==r&&!E(e,r)&&r!==f||(J(n,a),t=!0)}}),Q(),t)?setTimeout(yt,250):yt()}function yt(){try{k=H(z().collect()),S=JSON.stringify(_(H(k)))}catch(t){S="",k=null}var t=null;try{t=JSON.parse(D(a)||"null")}catch(e){t=null}t&&!F(t)&&JSON.stringify(t.data)!==S?function(t){var e=ct("div","mm-save-ui mm-save-bar no-print");e.setAttribute("role","status"),e.innerHTML="<span>💾 저장 안 된 작업이 있습니다 — "+T(L(t.saved))+(t.project&&t.project["사업명"]?" · "+T(t.project["사업명"]):"")+'</span><button type="button" class="mm-save-main">되살리기</button><button type="button" class="mm-save-x">버리기</button>',document.body.appendChild(e),e.querySelector(".mm-save-main").onclick=function(){var n;try{n=$(t)}catch(t){return void st("되살리지 못했습니다")}e.remove(),x=!1,st("되살렸습니다"+at(n,t))},e.querySelector(".mm-save-x").onclick=function(){V(a),e.remove(),x=!1}}(t):(t&&V(a),x=!1)}function gt(){if(z()){var t=ct("style");t.id="mm-save-style",t.textContent=N,document.head.appendChild(t);var e=ct("button","mm-save-ui mm-save-btn no-print","💾 저장");if(e.type="button",e.title="입력값 저장 · 불러오기",e.setAttribute("aria-label","입력값 저장 · 불러오기"),e.onclick=dt,document.body.appendChild(e),d.make){var n=ct("button",String(d.make).replace(/[^\w -]/g,"")+" mm-reset-btn no-print",d.html||'<span style="font-size:20px;line-height:1">🔄</span><span style="font-size:11px;font-weight:800">초기화</span><span style="font-size:11px;opacity:.8">전체</span>');n.type="button",n.title="입력 초기화",n.setAttribute("aria-label","입력 전체 초기화"),n.onclick=nt,document.body.appendChild(n)}d.sel&&document.addEventListener("click",function(t){var e=t.target&&t.target.closest&&t.target.closest(d.sel);e&&!e.closest(".mm-save-ui")&&(t.preventDefault(),t.stopImmediatePropagation(),nt())},!0),(p.name||p.author)&&(["input","change","click"].forEach(function(t){document.addEventListener(t,function(e){"input"===t&&e.isTrusted&&A&&(clearTimeout(A),A=0),Q()},!1)}),document.addEventListener("focusin",function(t){var e=t.target;e&&e.hasAttribute&&e.hasAttribute("data-mm-ex")&&e.select&&setTimeout(function(){try{e.select()}catch(t){}},0)},!0),document.addEventListener("click",function(t){if(!j){var e=t.target&&t.target.closest&&t.target.closest(p.out||".mm-btn-print,.mm-btn-pdf,.mm-btn-jpg");e&&!e.closest(".mm-save-ui")&&function(t){var e=[];if(p.name&&Y("name",K("name"))&&e.push("공사명"),p.author&&Y("author",K("author"))&&e.push("작성자"),!e.length||document.querySelector(".mm-save-back"))return!1;var n=lt("공사명 · 작성자 확인",'<h3>🖨️ 처음 값 그대로입니다</h3><div class="mm-save-note"><b>'+e.join(" · ")+"</b> 칸이 처음 값("+T(e.map(function(t){return"공사명"===t?v:f}).join(" · "))+") 그대로입니다. 이 현장 값으로 고친 뒤 출력하세요."+(p.author&&!X()?"<br>작성자는 「💾 저장」 창의 「👤 내 정보」에 한 번 등록하면 모든 도구에서 그 이름으로 시작합니다.":"")+'</div><div class="mm-save-foot"><button type="button" class="mm-save-close mm-save-pgo">그대로 출력</button><button type="button" class="mm-save-main mm-save-fix">✏️ 고치기</button></div>');n.el.querySelector(".mm-save-fix").onclick=function(){n.close();var t=G("공사명"===e[0]?"name":"author");if(t&&null!==t.offsetParent)try{t.scrollIntoView({block:"center"}),t.focus(),t.select()}catch(t){}else st("입력 화면의 "+e.join(" · ")+" 칸을 고쳐 주세요")},n.el.querySelector(".mm-save-pgo").onclick=function(){n.close(),j=!0;try{t.click()}finally{j=!1}};var r=n.el.querySelector(".mm-save-fix");return r&&r.focus(),!0}(e)&&(t.preventDefault(),t.stopImmediatePropagation())}},!0));var r=0;!function t(){C()?setTimeout(bt,300):++r<100&&setTimeout(t,100)}()}}}();</script>
+
+<script id="mm-project-js" data-tool="흙막이" data-pos="bottom:110px;right:18px" data-map="{&quot;사업명&quot;:&quot;#projectName&quot;,&quot;위치&quot;:&quot;#siteLoc&quot;,&quot;발주처&quot;:&quot;#client&quot;,&quot;작성자&quot;:&quot;#author&quot;,&quot;연면적&quot;:&quot;-&quot;,&quot;지상층&quot;:&quot;-&quot;,&quot;지하층&quot;:&quot;-&quot;,&quot;높이&quot;:&quot;-&quot;,&quot;구조&quot;:&quot;-&quot;}">!function(){var t=document.currentScript;if(t&&!window.MMProject){var e="MANMIN_PROJECT_V1",r=["사업명","위치","발주처","작성자","연면적","지상층","지하층","높이","구조"],n={"연면적":1,"지상층":1,"지하층":1,"높이":1},o={"사업명":[/공사\s*\(?현장\)?\s*명|공사명|현장명|용역명|프로젝트명|사업명|건물명|건축물명/],"위치":[/대지\s*위치|건축\s*위치|공사\s*위치|현장\s*위치|건설\s*위치|소재지|현장\s*주소|대지\s*주소/],"발주처":[/발주처|발주자|발주기관|건축주/],"작성자":[/작성자/],"연면적":[/연면적/],"지상층":[/지상\s*층/],"지하층":[/지하\s*층/],"높이":[/(건물|건축물)?\s*높이/,/처마|층고|천장|반자|난간|담장|옹벽|파라펫|기준|판독/],"구조":[/구조\s*형식|구조\s*종류|주\s*구조|구조\s*방식/]},a={};try{a=JSON.parse(t.getAttribute("data-map")||"{}")}catch(t){a={}}var i=t.getAttribute("data-tool")||(document.title||"").split(/[·|—-]/)[0].trim(),p=t.getAttribute("data-pos")||"top:10px;right:12px",u=p.replace(/(top|bottom)\s*:\s*(\d+)px/,function(t,e,r){return e+":"+(+r+34)+"px"}),l=(document.querySelector("meta[name=theme-color]")||{}).content||"#334155",c='.mm-proj-ui{font-family:"Pretendard Variable",Pretendard,"Malgun Gothic",sans-serif;color:#1f2937;line-height:1.45;letter-spacing:0}.mm-proj-btn{position:fixed;'+p+";z-index:2147483000;display:inline-flex;align-items:center;gap:4px;padding:4px 10px;font-size:12px;font-weight:600;border-radius:999px;border:1px solid "+l+";color:"+l+";background:rgba(255,255,255,.94);box-shadow:0 1px 4px rgba(0,0,0,.12);cursor:pointer;white-space:nowrap}.mm-proj-btn:hover{background:#fff}.mm-proj-menu{position:fixed;"+u+";z-index:2147483001;background:#fff;border:1px solid #d1d5db;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.16);padding:6px;min-width:190px}.mm-proj-menu button{display:block;width:100%;text-align:left;padding:8px 10px;font-size:13px;border:0;background:none;border-radius:6px;cursor:pointer;color:#1f2937}.mm-proj-menu button:hover{background:#f3f4f6}.mm-proj-menu .mm-proj-sub{font-size:11px;color:#6b7280;padding:4px 10px 6px;border-bottom:1px solid #eee;margin-bottom:4px}.mm-proj-back{position:fixed;inset:0;z-index:2147483002;background:rgba(15,23,42,.45);display:flex;align-items:center;justify-content:center;padding:12px}.mm-proj-dlg{background:#fff;border-radius:12px;max-width:560px;width:100%;max-height:calc(100vh - 24px);overflow:auto;box-shadow:0 12px 40px rgba(0,0,0,.25)}.mm-proj-dlg h3{margin:0;padding:14px 16px 4px;font-size:16px;color:"+l+"}.mm-proj-dlg .mm-proj-note{padding:0 16px 8px;font-size:12px;color:#6b7280}.mm-proj-dlg table{width:100%;min-width:0;max-width:100%;table-layout:auto;border-collapse:collapse;font-size:13px}.mm-proj-dlg th,.mm-proj-dlg td{padding:6px 8px;border-top:1px solid #eef0f3;text-align:left;vertical-align:top;white-space:normal;word-break:break-all}.mm-proj-dlg th{font-weight:600;color:#374151;white-space:nowrap;background:#f9fafb}.mm-proj-dlg td.mm-proj-old{color:#9ca3af}.mm-proj-dlg .mm-proj-warn{color:#b45309;font-size:11px}.mm-proj-foot{display:flex;gap:8px;justify-content:flex-end;padding:12px 16px}.mm-proj-foot button{padding:7px 14px;font-size:13px;border-radius:8px;border:1px solid #d1d5db;background:#fff;cursor:pointer}.mm-proj-foot button.mm-proj-ok{background:"+l+";border-color:"+l+";color:#fff;font-weight:600}.mm-proj-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:2147483003;background:#111827;color:#fff;padding:8px 14px;border-radius:8px;font-size:13px;max-width:calc(100vw - 32px)}.mm-proj-dlg tr{background:transparent!important}.mm-proj-dlg td{background:#fff!important;color:#1f2937!important;font-size:13px!important;text-transform:none!important;letter-spacing:normal!important}.mm-proj-dlg td.mm-proj-old{color:#9ca3af!important}.mm-proj-dlg th{background:#f9fafb!important;color:#374151!important;font-size:13px!important;font-weight:600!important;text-transform:none!important;letter-spacing:normal!important}@media (max-width:480px){.mm-proj-dlg th,.mm-proj-dlg td{padding:5px 6px;font-size:12px!important}}@media print{.mm-proj-ui{display:none!important}}";"loading"===document.readyState?document.addEventListener("DOMContentLoaded",z):z(),window.MMProject={version:"v1.3",key:e,keys:r,fields:m,collect:y,read:x,save:T,load:A,plan:L,exportFile:C,importText:M}}function d(t,e,r){return Array.prototype.filter.call(document.querySelectorAll("input,select,textarea"),function(o){if(function(t){return t.closest&&t.closest(".mm-proj-ui")}(o)||!function(t,e){var r=e.tagName,o=(e.type||"text").toLowerCase();return"TEXTAREA"===r?!n[t]:"SELECT"===r?"구조"===t:"INPUT"===r&&(n[t]?"number"===o||"text"===o:"text"===o||"search"===o)}(t,o))return!1;var a=function(t){for(var e=(t.placeholder||"")+" "+(t.getAttribute("aria-label")||"")+" "+(t.labels&&t.labels[0]?t.labels[0].innerText:""),r=t.parentElement,n=0;n<3&&r;n++,r=r.parentElement){var o=Array.prototype.filter.call(r.childNodes,function(e){return!(e===t||3!==e.nodeType&&e.querySelector&&e.querySelector("input,select,textarea"))}).map(function(t){return t.textContent}).join(" ").trim();if(o){e+=" "+o.slice(0,40);break}}return e}(o);return e.test(a)&&!(r&&r.test(a))})}function m(t){var e=a[t];if("-"===e)return[];if(e&&0===e.indexOf("re:"))return d(t,new RegExp(e.slice(3)));if(e)try{return Array.prototype.slice.call(document.querySelectorAll(e))}catch(t){return[]}var n=r.filter(function(e){return e!==t&&a[e]&&"-"!==a[e]&&0!==a[e].indexOf("re:")});return d(t,o[t][0],o[t][1]).filter(function(t){return!n.some(function(e){try{return t.matches(a[e])}catch(t){return!1}})})}function s(t){if("SELECT"===t.tagName){var e=t.options[t.selectedIndex];return e&&""!==t.value?(e.text||"").trim():""}return(t.value||"").trim()}function f(t,e){var r="SELECT"===t.tagName?HTMLSelectElement.prototype:"TEXTAREA"===t.tagName?HTMLTextAreaElement.prototype:HTMLInputElement.prototype,n=Object.getOwnPropertyDescriptor(r,"value");n&&n.set?n.set.call(t,e):t.value=e,t.dispatchEvent(new Event("input",{bubbles:!0})),t.dispatchEvent(new Event("change",{bubbles:!0}))}function g(t,e){var r=String(e).replace(/\s+/g,""),n=null;return Array.prototype.forEach.call(t.options,function(t){n||""===t.value||(t.text||"").replace(/\s+/g,"")!==r&&t.value!==e||(n=t)}),n}function b(t,e){return"number"!==(t.type||"").toLowerCase()||/^-?\d+(\.\d+)?$/.test(String(e))}function x(){try{var t=localStorage.getItem(e);return t?JSON.parse(t):null}catch(t){return null}}function h(t){try{return localStorage.setItem(e,JSON.stringify(t)),!0}catch(t){return!1}}function v(t){var e={};return t&&"object"==typeof t?(r.forEach(function(r){null!=t[r]&&""!==String(t[r]).trim()&&(e[r]=String(t[r]).trim().slice(0,200))}),e.updated="string"==typeof t.updated?t.updated.slice(0,40):"",e.from="string"==typeof t.from?t.from.slice(0,60):"",e):null}function j(){var t=new Date,e=function(t){return(t<10?"0":"")+t};return t.getFullYear()+"-"+e(t.getMonth()+1)+"-"+e(t.getDate())+" "+e(t.getHours())+":"+e(t.getMinutes())}function y(){var t={};return r.forEach(function(e){var r=function(t){var e=m(t),r="";return e.forEach(function(t){var e=s(t);e&&!r&&function(t){return!!t.getClientRects().length}(t)&&(r=e)}),r||e.forEach(function(t){var e=s(t);e&&!r&&(r=e)}),r}(e);r&&(t[e]=r)}),t}function k(t,e,r){var n=document.createElement(t);for(var o in e||{})n.setAttribute(o,e[o]);return null!=r&&(n.innerHTML=r),n}function w(t){return String(t).replace(/[&<>"]/g,function(t){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[t]})}function E(t){var e=k("div",{class:"mm-proj-ui mm-proj-toast no-print",role:"status"});e.textContent=t,document.body.appendChild(e),setTimeout(function(){e.remove()},2600)}function S(t,e,r,n,o){var a=k("div",{class:"mm-proj-ui mm-proj-back no-print"}),i=k("div",{class:"mm-proj-dlg",role:"dialog","aria-modal":"true","aria-label":t});function p(){a.remove(),document.removeEventListener("keydown",u)}function u(t){"Escape"===t.key&&p()}return i.innerHTML="<h3>"+w(t)+'</h3><div class="mm-proj-note">'+e+"</div>"+r+'<div class="mm-proj-foot"><button type="button" class="mm-proj-no">닫기</button>'+(n?'<button type="button" class="mm-proj-ok">'+w(n)+"</button>":"")+"</div>",a.appendChild(i),document.body.appendChild(a),document.addEventListener("keydown",u),a.addEventListener("click",function(t){t.target===a&&p()}),i.querySelector(".mm-proj-no").onclick=p,n&&(i.querySelector(".mm-proj-ok").onclick=function(){!1!==o(i)&&p()}),i}function T(){var t=y(),e=v(x())||{},n=Object.keys(t);n.length?S("건물개요 저장","지금 도구의 값을 이 기기 브라우저에 담습니다. 다른 MANMIN 도구에서 「불러오기」로 씁니다. 작성일 · 용도는 담지 않습니다.","<table><tr><th>항목</th><th>담을 값</th><th>저장돼 있던 값</th></tr>"+r.map(function(r){var n=t[r],o=e[r]||"";return n||o?"<tr><th>"+r+"</th><td>"+(n?w(n):'<span class="mm-proj-old">(이 도구에 없음 — 그대로 둠)</span>')+'</td><td class="mm-proj-old">'+w(o||"—")+"</td></tr>":""}).join("")+"</table>","저장",function(){var o={};r.forEach(function(r){var n=t[r]||e[r];n&&(o[r]=n)}),o.updated=j(),o.from=i,h(o)?E("건물개요를 저장했습니다 · "+n.length+"개 항목"):E("저장하지 못했습니다(브라우저 저장소 막힘) — 「파일로 내보내기」를 쓰세요")}):E("이 화면에서 담을 건물개요 값이 없습니다 — 입력 칸(프로젝트 · 공사 정보)이 있는 탭을 연 뒤 다시 저장하세요")}function L(t){return r.map(function(e){var r=t[e];if(!r)return null;var n=m(e).filter(function(t){return function(t,e){return"SELECT"!==t.tagName||!!g(t,e)}(t,r)&&b(t,r)});if(!n.length)return null;var o="",a=!0;return n.forEach(function(t){var e=s(t);e&&!o&&(o=e),e===String(r)||"SELECT"===t.tagName&&e.replace(/\s+/g,"")===String(r).replace(/\s+/g,"")||(a=!1)}),{k:e,v:r,fs:n,cur:o,same:a,on:!o}}).filter(Boolean)}function A(t){if((t=v(t||x()))&&r.some(function(e){return t[e]})){var e=L(t),n=e.filter(function(t){return!t.same}),o=(t.updated?"저장 "+w(t.updated):"저장값")+(t.from?" · "+w(t.from):"");if(n.length)S("건물개요 불러오기",o+"<br>체크한 항목만 채웁니다. 이미 입력된 칸은 체크가 꺼져 있습니다.","<table><tr><th></th><th>항목</th><th>불러올 값</th><th>지금 값</th></tr>"+n.map(function(t,e){return'<tr><td><input type="checkbox" data-i="'+e+'"'+(t.on?" checked":"")+' aria-label="'+t.k+' 채우기"></td><th>'+t.k+"</th><td>"+w(t.v)+(t.fs.length>1?' <span class="mm-proj-warn">(칸 '+t.fs.length+"곳)</span>":"")+'</td><td class="mm-proj-old">'+(t.cur?w(t.cur)+'<br><span class="mm-proj-warn">입력돼 있음 — 체크해야 덮어씀</span>':"(비어 있음)")+"</td></tr>"}).join("")+"</table>","채우기",function(t){var e=0;Array.prototype.forEach.call(t.querySelectorAll("input[type=checkbox]"),function(t){if(t.checked){var r=n[+t.getAttribute("data-i")];r.fs.forEach(function(t){(function(t,e){if("SELECT"===t.tagName){var r=g(t,e);return!!r&&(f(t,r.value),!0)}return!!b(t,e)&&(f(t,String(e)),!0)})(t,r.v)&&e++})}}),E(e?"건물개요 "+e+"칸을 채웠습니다":"채운 칸이 없습니다")});else S("건물개요 불러오기",o+"<br>"+(e.length?"이미 같은 값입니다.":"이 화면에서 채울 칸을 찾지 못했습니다. 입력 칸(프로젝트 · 공사 정보)이 있는 탭을 연 뒤 다시 불러오세요."),"","",null)}else E("저장된 건물개요가 없습니다 — 다른 도구에서 먼저 「저장」하거나 파일을 가져오세요")}function C(){var t=v(x());if(!t||!r.some(function(e){return t[e]})){var n=y();if(!Object.keys(n).length)return void E("내보낼 건물개요가 없습니다");(t=n).updated=j(),t.from=i}t.format=e;var o,a,p=["건물개요",(t.사업명||"").replace(/[\\\/:*?"<>|]/g,"").replace(/\s+/g,""),(o=new Date,a=function(t){return(t<10?"0":"")+t},o.getFullYear()+a(o.getMonth()+1)+a(o.getDate()))].filter(Boolean).join("_")+".json",u=new Blob([JSON.stringify(t,null,2)],{type:"application/json"}),l=k("a",{href:URL.createObjectURL(u),download:p});document.body.appendChild(l),l.click(),setTimeout(function(){URL.revokeObjectURL(l.href),l.remove()},1e3),E("파일로 내보냈습니다 · "+p)}function M(t){var e;try{e=v(JSON.parse(t))}catch(t){e=null}return e&&r.some(function(t){return e[t]})?(h(e),A(e),e):(E("건물개요 파일이 아닙니다"),null)}function N(){var t=k("input",{type:"file",accept:".json,application/json",class:"mm-proj-ui",style:"display:none"});t.onchange=function(){var e=t.files&&t.files[0];if(e){var r=new FileReader;r.onload=function(){M(String(r.result)),t.remove()},r.readAsText(e,"utf-8")}},document.body.appendChild(t),t.click()}function z(){if(!document.querySelector(".mm-proj-btn")){var t=k("style",{id:"mm-project-style"});t.textContent=c,document.head.appendChild(t);var e=k("button",{type:"button",class:"mm-proj-ui mm-proj-btn no-print",title:"같은 현장의 표지 정보 · 건물 수치를 저장하고 다른 MANMIN 도구에서 불러옵니다","aria-haspopup":"menu"},"🏢 건물개요");e.onclick=function(){!function(t){var e=document.querySelector(".mm-proj-menu");if(e)e.remove();else{var r=v(x()),n=k("div",{class:"mm-proj-ui mm-proj-menu no-print",role:"menu"});n.innerHTML='<div class="mm-proj-sub">'+(r&&r.사업명?"저장됨: "+w(r.사업명)+"<br>"+w(r.updated||""):"저장된 건물개요 없음")+'</div><button type="button" data-a="save" role="menuitem">💾 저장 — 지금 값 담기</button><button type="button" data-a="load" role="menuitem">📥 불러오기</button><button type="button" data-a="exp" role="menuitem">⬇ 파일로 내보내기(.json)</button><button type="button" data-a="imp" role="menuitem">⬆ 파일 가져오기</button>',document.body.appendChild(n),n.onclick=function(t){var e=t.target.closest("button");e&&(n.remove(),{save:T,load:function(){A()},exp:C,imp:N}[e.getAttribute("data-a")]())},setTimeout(function(){document.addEventListener("click",function e(r){n.contains(r.target)||r.target===t||n.remove(),document.removeEventListener("click",e)})},0)}}(e)},document.body.appendChild(e)}}}();</script>
+
+<style id="mm-print-css">
+
+@media print{
+  @page{size:A4 portrait;margin:14mm 12mm 22mm 14mm}
+  html,body{background:#fff!important}            
+  .mm-deco{display:none!important}                 
+  thead{display:table-header-group}                
+  tfoot{display:table-footer-group}
+  tr{break-inside:avoid;page-break-inside:avoid}   
+}
+</style>
+<script id="mm-print-js" data-name="가설흙막이구조계산서" data-pageno="0" data-foot-l="가설흙막이 구조계산서" data-foot-c="KDS 21 30 00 · 건축법 시행규칙 제26조">!function(){var t,e=window.html2canvas;function n(t){if(!t||t.__mm)return t;function e(e,n){document.querySelectorAll("style,link[rel=stylesheet]").forEach(function(t){t.setAttribute("data-mm-own","1")});var r=(n=Object.assign({},n||{})).onclone;return n.onclone=function(t,e){return t.querySelectorAll("style,link[rel=stylesheet]").forEach(function(t){!t.hasAttribute("data-mm-own")&&(t.textContent||"").indexOf("___html2canvas___")<0&&t.remove()}),r?r(t,e):void 0},t(e,n)}e.__mm=1;try{Object.keys(t).forEach(function(n){e[n]=t[n]})}catch(t){}return e}t=e?n(e):function e(n,r){return new Promise(function(o,a){var l=document.createElement("script");l.src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js",l.integrity="sha384-ZZ1pncU3bQe8y31yfZdMFdSpttDoPmOZg2wguVK9almUodir1PghgT0eY7Mrty8H",l.crossOrigin="anonymous",l.onload=function(){t&&t!==e?o(t(n,r)):a(new Error("html2canvas 초기화 실패"))},l.onerror=function(){a(new Error("html2canvas 로드 실패 — 네트워크·차단 확인"))},document.head.appendChild(l)})};try{Object.defineProperty(window,"html2canvas",{configurable:!0,get:function(){return t},set:function(e){t=n(e)}})}catch(e){window.html2canvas=t}}(),function(){var t=document.currentScript;if(t&&!window.__mmMeta){window.__mmMeta=1;var e=t.getAttribute("data-name")||"",n=t.getAttribute("data-alt")||"",r=t.getAttribute("data-proj")||"";if("1"===t.getAttribute("data-pageno")&&!t.getAttribute("data-foot-l")){var o=document.createElement("style");o.id="mm-pageno",o.textContent='@page{@bottom-center{content:counter(page) " / " counter(pages);font-family:"Pretendard Variable",Pretendard,"Malgun Gothic",sans-serif;font-size:8pt;color:#555;vertical-align:top;padding-top:5mm}}',document.head.appendChild(o)}var a=/공사\s*\(?현장\)?\s*명|공사명|현장명|용역명|프로젝트명|사업명|건물명|건축물명/,l=/^(공사\s*\(?현장\)?\s*명|공\s*사\s*명|현장명|용역명|프로젝트명|사업명)\s*[:：]?\s*/,i=null,c=null;addEventListener("beforeprint",function(){var t,r,o=e;n.split(";").forEach(function(t){var e=t.lastIndexOf("=");if(e>0)try{document.querySelector(t.slice(0,e))&&(o=t.slice(e+1))}catch(t){}}),null===i&&(i=document.title),c=document.title=o?[o,u(),(t=new Date,r=function(t){return(t<10?"0":"")+t},t.getFullYear()+r(t.getMonth()+1)+r(t.getDate()))].filter(Boolean).map(function(t){return t.replace(/[\\\/:*?"<>|]/g,"").replace(/\s+/g,"")}).join("_"):" "}),addEventListener("afterprint",function(){null!==i&&document.title===c&&(document.title=i),i=c=null})}function u(){var t=r?document.querySelectorAll(r):Array.prototype.filter.call(document.querySelectorAll("input[type=text],input:not([type])"),function(t){return a.test(function(t){for(var e=(t.placeholder||"")+" "+(t.getAttribute("aria-label")||"")+" "+(t.labels&&t.labels[0]?t.labels[0].innerText:""),n=t.parentElement,r=0;r<3&&n;r++,n=n.parentElement){var o=Array.prototype.filter.call(n.childNodes,function(e){return!(e===t||3!==e.nodeType&&e.querySelector&&e.querySelector("input,select,textarea"))}).map(function(t){return t.textContent}).join(" ").trim();if(o){e+=" "+o.slice(0,40);break}}return e}(t))}),e=null,n=null;return Array.prototype.forEach.call(t,function(t){var r=(t.value||"").trim();r&&(n||(n=r),!e&&t.getClientRects().length&&(e=r))}),e||n||function(){for(var t=document.querySelectorAll("td,th,dt,dd,div,span,b,strong,p,li,label"),e="",n=0;n<t.length&&!e;n++){var r=t[n],o=(r.textContent||"").replace(/\s+/g," ").trim();if(!(!o||o.length>70||!l.test(o)||r.children.length>3)){var a=o.replace(l,"").split(/\s*(설계자|작성자|작성일|발주처|대지위치|위치|날짜|일자|용도)\s*[:：]/)[0].trim();!a&&r.nextElementSibling&&(a=(r.nextElementSibling.textContent||"").replace(/\s+/g," ").trim()),a&&a.length<=60&&!/^(\(미입력\)|미입력|[-—–·]+)$/.test(a)&&!/^[·\/|(]/.test(a)&&!/작성자|설계자|입력|카드|선택|예\)|예:/.test(a)&&(e=a)}}return e}()}}(),function(){if(!window.__mmCrisp){window.__mmCrisp=1;var t=["Pretendard Variable","Pretendard","Noto Sans KR","Noto Sans KR Local"],e=["JetBrains Mono","DM Mono","Noto Sans Mono","Source Code Pro","D2Coding"],n=/^["']?(JetBrains Mono|DM Mono|Noto Sans Mono|Source Code Pro|D2Coding|Consolas|monospace)["']?$/i,r="";[100,200,300,400,500,600,700,800,900].forEach(function(n){var o=n>=600;t.forEach(function(t){r+=l(t,o?"local('Malgun Gothic Bold'),local('MalgunGothic-Bold')":"local('Malgun Gothic'),local('MalgunGothic')",n,"ascent-override:95.2%;descent-override:24.1%;line-gap-override:0%")}),e.forEach(function(t){r+=l(t,o?"local('Consolas Bold'),local('Consolas-Bold')":"local('Consolas')",n,"ascent-override:102%;descent-override:30%;line-gap-override:0%")})});var o=null,a=new Map;addEventListener("afterprint",f),"complete"===document.readyState?setTimeout(p,0):addEventListener("load",function(){setTimeout(p,0)}),window.__mmCrispRun=s,window.__mmCrispUndo=f}function l(t,e,n,r){return"@font-face{font-family:'"+t+"';src:"+e+";font-weight:"+n+";"+r+"}"}function i(t){var e=/rgba?\(([^)]+)\)/.exec(t||"");if(!e)return null;var n=e[1].split(/[\s,\/]+/).filter(Boolean).map(parseFloat);return{r:n[0],g:n[1],b:n[2],a:n.length>3?n[3]:1}}function c(t){return(.299*t.r+.587*t.g+.114*t.b)/255}function u(t,e){var n=e/c(t);return"rgb("+Math.round(t.r*n)+","+Math.round(t.g*n)+","+Math.round(t.b*n)+")"}function d(t,e,n){var r=a.get(t);r||(r={a:t.getAttribute("style"),p:[]},a.set(t,r));var o=[e,t.style.getPropertyValue(e),t.style.getPropertyPriority(e)];t.style.setProperty(e,n,"important"),o.push(t.style.getPropertyValue(e)),r.p.push(o)}function s(){if(!window.MM_CRISP_OFF){(o=document.createElement("style")).id="mm-print-crisp-ff",o.textContent=r,document.head.appendChild(o);var t=new Map;document.body.querySelectorAll("*").forEach(function(t){var r=t.tagName;if(!("SCRIPT"===r||"STYLE"===r||t instanceof SVGElement)){var o=getComputedStyle(t);if("none"!==o.display){"600"===o.fontWeight&&n.test(o.fontFamily.split(",")[0])&&d(t,"font-weight","400");var a=e(t)>.75,l=i(o.color);if(l&&l.a>.3&&a&&t.firstChild){var s=c(l),f=function(t){return(Math.max(t.r,t.g,t.b)-Math.min(t.r,t.g,t.b))/255}(l);f<.22&&s>.52?d(t,"color","#4B5563"):f>=.22&&s>.6&&d(t,"color",u(l,.48))}["top","right","bottom","left"].forEach(function(e){var n=parseFloat(o["border-"+e+"-width"]),r=o["border-"+e+"-style"];if(n&&"none"!==r&&"hidden"!==r){var l=i(o["border-"+e+"-color"]);l&&l.a>0&&c(l)>.72&&a&&d(t,"border-"+e+"-color",u(l,.72)),n<.66&&d(t,"border-"+e+"-width","0.5pt")}})}}})}function e(n){if(!n||1!==n.nodeType)return 1;if(t.has(n))return t.get(n);var r=i(getComputedStyle(n).backgroundColor),o=r&&r.a>.5?c(r):e(n.parentElement);return t.set(n,o),o}}function f(){o&&(o.remove(),o=null),a.forEach(function(t,e){if(t.p.every(function(t){return e.style.getPropertyValue(t[0])===t[3]}))null===t.a?e.removeAttribute("style"):e.setAttribute("style",t.a);else for(var n=t.p.length-1;n>=0;n--){var r=t.p[n];e.style.getPropertyValue(r[0])===r[3]&&(""===r[1]?e.style.removeProperty(r[0]):e.style.setProperty(r[0],r[1],r[2]))}}),a=new Map}function p(){addEventListener("beforeprint",function(){f(),s()})}}(),function(){var t=document.currentScript;if(t&&!window.__mmFoot){var e=t.getAttribute("data-foot-l"),n=t.getAttribute("data-foot-c")||"";if(e){window.__mmFoot=1;var r="MANMIN-Ver6.1",o='"Malgun Gothic","맑은 고딕","Pretendard Variable",sans-serif',a="font-family:"+o+";font-size:7pt;line-height:1.3;color:#333;border-top:0.75pt solid #475569;vertical-align:top;padding-top:1.4mm;margin-top:8mm;height:8mm;",l=document.createElement("style");l.id="mm-foot-page",l.textContent=u(),document.head.appendChild(l),addEventListener("beforeprint",function(){l.textContent=u()}),window.mmFootJpg=function(t,a,l,c){c=c||{};var u=function(t){return 96*t/25.4},d=document.createElement("div");return d.className="mm-foot-jpg",d.style.cssText="position:absolute;left:"+(null!=c.pl?c.pl:u(14))+"px;right:"+(null!=c.pr?c.pr:u(12))+"px;bottom:"+u(6)+"px;height:"+u(8)+"px;border-top:1px solid #475569;padding-top:"+u(1.4)+"px;box-sizing:border-box;display:grid;grid-template-columns:1fr auto 1fr;column-gap:"+u(4)+"px;font-family:"+o+";font-size:7pt;font-weight:400;line-height:1.3;color:#333;white-space:nowrap;letter-spacing:0",[e+" · "+r,n,"작성일 "+i()+" · "+(a+1)+" / "+l].forEach(function(t,e){var n=document.createElement("span");n.textContent=t,n.style.textAlign=["left","center","right"][e],n.style.overflow="hidden",n.style.textOverflow="ellipsis",d.appendChild(n)}),t.appendChild(d),d},window.mmFootCanvas=function(t,a,l,c){var u=function(t){return 96*t/25.4},d=(c=c||{}).s||1,s=c.w||794,f=c.h||1123,p=null!=c.pl?c.pl:u(14),m=s-(null!=c.pr?c.pr:u(12)),g=f-u(14);t.save(),t.fillStyle="#475569",t.fillRect(Math.round(p*d),Math.round(g*d),Math.round((m-p)*d),Math.max(1,Math.round(d))),t.fillStyle="#333",t.font="400 "+672/72*d+"px "+o,t.textBaseline="top";var h=Math.round((g+u(1.4)+1)*d);t.textAlign="left",t.fillText(e+" · "+r,p*d,h),t.textAlign="center",t.fillText(n,(p+m)/2*d,h),t.textAlign="right",t.fillText("작성일 "+i()+" · "+(a+1)+" / "+l,m*d,h),t.restore()}}}function i(){var t=new Date,e=function(t){return(t<10?"0":"")+t};return t.getFullYear()+"-"+e(t.getMonth()+1)+"-"+e(t.getDate())}function c(t){return'"'+String(t).replace(/(["\\])/g,"\\$1")+'"'}function u(){return"@page{@bottom-left{content:"+c(e+" · "+r)+";"+a+"text-align:left}@bottom-center{content:"+c(n)+";"+a+"text-align:center}@bottom-right{content:"+c("작성일 "+i()+" · ")+' counter(page) " / " counter(pages);'+a+"text-align:right}}"}}();</script>
+
+<script id="mm-pq2-hl">!function(){function e(e){return e?e.textContent.replace(/\s+/g," ").trim():""}function t(){var t=document.getElementById("a4Page");if(t){var n=t.querySelector(".a4-title"),r=t.querySelector(".a4-info-tbl");if(n&&r){var a=t.querySelector(":scope > .mm-hl"),o=t.querySelector(":scope > table.mm-ov"),l=t.querySelector(":scope > .mm-sl");a||((a=document.createElement("div")).className="mm-hl",a.appendChild(document.createElement("b")),a.appendChild(document.createElement("span")),n.after(a)),o||((o=document.createElement("table")).className="mm-ov",a.after(o)),l||((l=document.createElement("div")).className="mm-sl",o.after(l));var c=e(document.getElementById("r-projectName")),d=t.querySelector(".a4-sign-date"),m=document.getElementById("r-date"),i=function(e){var t=/(\d{4})\s*[.\-\/년]\s*(\d{1,2})\s*[.\-\/월]\s*(\d{1,2})/.exec(e||"");return t?t[1]+"-"+("0"+t[2]).slice(-2)+"-"+("0"+t[3]).slice(-2):e||""}(e(m)&&"-"!==e(m)?e(m):e(d)),u=e(t.querySelector(".a4-sign-supervisor .hint")),s=[];r.querySelectorAll("td.a4-th").forEach(function(t){var n=e(t).replace(/\s+/g,"");if(!/사업명|작성일/.test(n)){var r=e(t.nextElementSibling);s.push([n,r&&"-"!==r?r:"—"])}});for(var h=[],p=0;p<s.length;){var f=s[p],v=s[p+1];f[1].length>26||!v||v[1].length>26?(h.push([f]),p+=1):(h.push([f,v]),p+=2)}var C=JSON.stringify(h);if(o.getAttribute("data-k")!==C&&(o.setAttribute("data-k",C),o.textContent="",h.length)){var g=document.createElement("tbody");h.forEach(function(e){var t=document.createElement("tr");e.forEach(function(n){var r=document.createElement("th"),a=document.createElement("td");r.textContent=n[0],a.textContent=n[1],1===e.length&&(a.colSpan=3),t.appendChild(r),t.appendChild(a)}),g.appendChild(t)}),o.appendChild(g)}var E=e(t.querySelector(".a4-footer-ver")).replace(/^.*?\[MANMIN-Ver6\.1\]\s*·?\s*/,""),y="작성일 : "+(i&&"-"!==i?i:"—")+"   작성자 : "+(u||"—"),S=E?"자료 기준 : "+E:"";a.firstChild.textContent!==(c||"—")&&(a.firstChild.textContent=c||"—"),a.lastChild.textContent!==y&&(a.lastChild.textContent=y),l.textContent!==S&&(l.textContent=S)}}}function n(){var e=document.getElementById("a4Page");e&&(t(),new MutationObserver(t).observe(e,{subtree:!0,childList:!0,characterData:!0}))}window.__mmPq2M=1,"loading"===document.readyState?document.addEventListener("DOMContentLoaded",n):n(),window.__mmHlSync=t}();</script>
+<script id="mm-pq2-noicon">!function(){var e=/(?:[\u2600-\u2604\u2607-\u260F\u2613-\u27BF\u2B00-\u2BFF\u25A0\u25A2-\u25B2\u25B4-\u25BC\u25BE-\u25C5\u25C8-\u25CA\u25CC\u25CD\u25D0-\u25FF\uFE0F\u200D\u20E3]|\uD83C[\uDC00-\uDFFF]|\uD83D[\uDC00-\uDFFF]|\uD83E[\uDC00-\uDEFF])+[ \u00a0]?|^\s*[\u2605\u2606]+[ \u00a0]+(?=\S)/g;function n(){return document.querySelectorAll("#a4Page,#a4-page,#a4-print-target")}function t(){window.__mmHlSync&&window.__mmHlSync(),n().forEach(function(n){!function(n){for(var t,u=document.createTreeWalker(n,NodeFilter.SHOW_TEXT,null),o=[];t=u.nextNode();)o.push(t);o.forEach(function(n){var t=n.nodeValue;e.lastIndex=0,e.test(t)&&(e.lastIndex=0,n.nodeValue=t.replace(e,""))})}(n),n.querySelectorAll('.a4-tit + div[style*="space-between"] > div:last-child, .a4-meta, .mm-projline .a4-company, #a4Body > div:first-child[style*="space-between"]').forEach(function(e){for(var n,t=document.createTreeWalker(e,NodeFilter.SHOW_TEXT,null),u=[];n=t.nextNode();)u.push(n);u.forEach(function(e){var n=e.nodeValue,t=n.replace(/(작성[일자])\s*[:：]\s*/g,"$1 : ").replace(/(\d{4})\s*[년.\/-]\s*(\d{1,2})\s*[월.\/-]\s*(\d{1,2})\s*일?/g,function(e,n,t,u){return n+"-"+("0"+t).slice(-2)+"-"+("0"+u).slice(-2)});t!==n&&(e.nodeValue=t)})}),function(e){e.querySelectorAll('.a4-head2 .a4-proj, #a4Body > div:first-child[style*="space-between"] > span:first-child').forEach(function(e){for(var n,t=document.createTreeWalker(e,NodeFilter.SHOW_TEXT,null);n=t.nextNode();){var u=n.nodeValue.replace(/^\s*공사명\s*[:：]\s*/,"");u!==n.nodeValue&&(n.nodeValue=u)}})}(n)})}var u,o,a={childList:!0,subtree:!0,characterData:!0};function r(){n().forEach(function(e){u.observe(e,a)})}function c(e){if("function"!=typeof e||e.mmNoIcon)return e;var n=function(){return t(),e.apply(this,arguments)};return n.mmNoIcon=1,n}if(document.addEventListener("DOMContentLoaded",function(){u=new MutationObserver(function(){u.disconnect(),t(),r()}),t(),r()}),"function"==typeof window.html2canvas)window.html2canvas=c(window.html2canvas);else try{Object.defineProperty(window,"html2canvas",{configurable:!0,get:function(){return o},set:function(e){o=c(e)}})}catch(e){}window.addEventListener("beforeprint",t),window.mmStripIcons=t}();</script>
+</body>
+</html>
